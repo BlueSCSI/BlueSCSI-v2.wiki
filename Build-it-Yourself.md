@@ -10,7 +10,8 @@ https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware
 
 ### Through hole
 
-* Pico or Pico-W
+* Pico or Pico-W. 
+ - Note if you get a Pico H (headers) you may need to snip the plastic cross bars off to fit.
 * Headers for the Pico (the usually do not come with them)
 * 50 pin right angle connector(2x25, 2.54 pitch)
 * Right angle berg connector
