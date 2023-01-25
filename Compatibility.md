@@ -15,7 +15,7 @@ See the speed of your Macintosh's bus here https://support.apple.com/kb/TA29470?
 
 (not exhaustive)
 
-SE, Color Classic, Quadra 700, 6100
+SE, Color Classic, Quadra 700, 6100, 7300, 7600, 9600
 
 ### 10 MB/sec Bus Macs
 
