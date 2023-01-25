@@ -1,4 +1,4 @@
-As you test, please add any machines missing here.
+We expect compatibility to be very universal - as you test, please add any machines missing here. We've just released so reports are still coming in!
 
 ## Macintosh
 
@@ -7,9 +7,9 @@ See the speed of your Macintosh's bus here https://support.apple.com/kb/TA29470?
 ### Working
 
 * Mac Plus
-- Requires some special configuration. Goto https://ini.bluescsi.com and click Mac Plus
-- The Plus does not have an internal 50 pin SCSI bus. DB25 only.
-- The Mac Plus does not provide term power. You will have to provide power via USB or do the diode mod.
+  - Requires some special configuration. Goto https://ini.bluescsi.com and click `Mac Plus`
+  - The Plus does not have an internal 50 pin SCSI bus. DB25 only.
+  - The Mac Plus does not provide term power. You will have to provide power via USB or do the diode mod.
 
 ### Working no caveats
 
