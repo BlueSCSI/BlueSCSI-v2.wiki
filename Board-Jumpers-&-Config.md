@@ -16,7 +16,7 @@ Reset the SCSI Bus - not normally needed by and end user.
 
 ## PWR_ON
 
-On if you you would like power from the Berg connector.
+Normally on, for power between berg/term power.
 
 ## BACK_FEED
 
