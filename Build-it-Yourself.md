@@ -16,6 +16,8 @@ https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware
 * 50 pin right angle connector(2x25, 2.54 pitch)
 * Right angle berg connector
 
-### SMD
+### Surface Mount
 
-/coming/
+While it is possible to hand assemble them, we recommend having a vendor like JLCPCB assemble them for you.
+
+The BOM(Bill of Materials) and PNP(Pick and Place) files for each board are in the `cc-nc-hardware` folder as well.
