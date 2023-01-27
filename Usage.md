@@ -6,10 +6,10 @@ The naming convention is as follows (file name max 64 characters). Note you may 
 
 `HDxy_512.hda`, `CDxy_2048.iso`
 ```
-HD - Hard Disk, CD - Optical
+HD - Hard Disk, CD - Optical, FD - Floppy, MO - Magneto Optical, RE - Removable, TP - Sequential Tape
 x - SCSI ID to attach to. 0-7 (though 7 on a Macintosh is the System)
 y - LUN ID - Optional but always 0.
-512 - Sector size. Optional - only set if you need to change. Defaults to 512 if unsure. 256, 512, 1024, & 2048 supported.
+512 - Sector size. Optional - only set if you need to change. Defaults to 512 if unsure. 256, 512, 1024, 2048, 4096, & 8192 supported.
 ```
 
 ### Examples
