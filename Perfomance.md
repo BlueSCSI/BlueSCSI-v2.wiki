@@ -1,0 +1,22 @@
+BlueSCSI supports Fast SCSI up to 10MB/sec synchronous.
+
+When tuning for performance there are a few factors to keep in mind:
+
+* The rating, brand, and wear of your SD card can significantly impact performance.
+* The SCSI drivers (especially on a Mac) can make a huge difference. FWB has the best performance on Power Macs, but is not universal so is not included on pre made images.
+* If an image file is fragmented on the SD card performance will be much slower. You will see a warning in the log file.
+
+# Results 
+
+If you are adding your own result to this page you MUST include the SD Card brand/rating and testing tool. Ones that don't will be removed.
+
+| Machine | Drivers | SD | Tool | Read | Write | Notes |
+| -- | -- | -- | -- | -- | -- | -- | 
+| PowerMac 9600 | FWB | SanDisk Extreme 32GB A1  | FWB Bench | 8.6 MB/s| 7.3 MB/s| On internal Fast Bus |
+| Performa 575 | 7.3.5 | SanDisk Extreme 32GB A1  | SCSI Dir 4 |  5.1 MB/s| 3.5MB/s* | 5MB Bus DB25, SD Card may be having issue |
+| Quadra 700 | 7.3.5 | SanDisk Extreme 32GB A1  | SCSI Dir 4 | 4.3 MB/s | 4 MB/s | 5MB Bus, DB25 | 
+| SGI O2 | IRIX | WD Purple U1 | diskperf | 9.52 MB/s | 6.89 MB/s | External SCSI-2 | 
+
+# Seek
+
+Note that seek numbers are meaningless in a SD solution - they wait 10ns then return good as there is no actual head to move.
