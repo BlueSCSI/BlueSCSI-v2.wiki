@@ -28,7 +28,7 @@ http://chrislawson.net/writing/macdaniel/2k1120cl.shtml
 ## Apple II
 
 ### Working
-Apple IIGS - /RAMFast Rev C SCSI Card, Apple Hi-Speed SCSI Card, CMS II SCSI Card, GG Labs SCSI Card
+Apple IIGS - RAMFast Rev C SCSI Card, Apple Hi-Speed SCSI Card, CMS II SCSI Card, GG Labs SCSI Card
 
 ## SGI
 
