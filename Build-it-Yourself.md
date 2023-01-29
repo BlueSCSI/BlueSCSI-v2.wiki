@@ -21,3 +21,30 @@ https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware
 While it is possible to hand assemble them, we recommend having a vendor like JLCPCB assemble them for you.
 
 The BOM(Bill of Materials) and PNP(Pick and Place) files for each board are in the `cc-nc-hardware` folder as well.
+
+## Assembly Desktop 50 pin
+
+Flash the Pico
+
+Solder the 50 pin connector and 4 pin berg. 
+
+Solder the headers to the Pico.
+
+**Optional** Solder sockets to the BlueSCSI board if you would like to remove the Pico.
+
+Solder the Pico or Sockets to the board. The Pico's USB port should be facing toward the BlueSCSI logo.
+TIP: To get alignment correct, tack on the four corners of the Pico first. Heat up one corner and push down to ensure it is snug and straight. Repeate for the botton pins.
+
+Install pins for jumpers. You should at min install and add jumpers to PWR_ON, TRM_ON and S1/S2. A full list of all board level options can be found here.
+
+Inspect your work. Look for any solder balls, bridges, or poor/missed connections.
+
+### Test
+
+Power it via USB with no SD Card. The power LED should be lit and the Pico's LED should be flashing 5x.
+
+Insert an SD card with. If the flashing changes to 3x you have no images on the card but it was able to read it. If the flashing stops it found a valid image.
+
+Now try booting it in your vintage computer!
+
+
