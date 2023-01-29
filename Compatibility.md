@@ -25,8 +25,13 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 http://chrislawson.net/writing/macdaniel/2k1120cl.shtml
 
+## Apple II
+
+### Working
+Apple IIGS w/RAMFast Rev C
+
 ## SGI
 
 ### Working
 
-O2
+O2, Fuel
