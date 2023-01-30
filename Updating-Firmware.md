@@ -6,7 +6,7 @@ Download the latest `.bin` from the [releases page](https://github.com/BlueSCSI/
 ### USB Method
 Download the latest `.uf2` from the [releases page](https://github.com/BlueSCSI/BlueSCSI-v2/releases). Hold the button on the Pico module while connecting the USB cable to your computer. 
 
-![BlueSCSIv2_Pico_button](https://user-images.githubusercontent.com/79212210/215590851-fab5f598-503d-46d5-96e9-367ead1a2051.jpg)
+![BlueSCSIv2_Pico_button|500](https://user-images.githubusercontent.com/79212210/215590851-fab5f598-503d-46d5-96e9-367ead1a2051.jpg)
 
 The Pico will appear as a USB drive labeled "RPI-RP2" or similar. Copy the `.uf2` file to Pico's mounted USB drive. After the file has been copied the Pico will automatically eject and restart. You can verify it has the new version by looking at the `log.txt` on the SD card.
 
