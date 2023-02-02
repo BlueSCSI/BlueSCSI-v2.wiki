@@ -22,4 +22,4 @@ If you are adding your own result to this page you MUST include the SD Card bran
 
 # Seek
 
-Note that seek numbers are meaningless in a SD solution - they wait 10ns then return good as there is no actual head to move.
+Note that seek numbers are meaningless in a SD solution - they wait 10ns (10ms on SCSI-1 bus) then return good as there is no actual head to move.
