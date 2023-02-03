@@ -38,5 +38,13 @@ Apple IIGS - RAMFast Rev C SCSI Card, Apple Hi-Speed SCSI Card, CMS II SCSI Card
 O2, Fuel
 
 ## HP / Agilent
+
 ### Working
+
 HP / Agilent 16702B
+
+## Amiga
+
+## Working
+
+Amiga 4000
