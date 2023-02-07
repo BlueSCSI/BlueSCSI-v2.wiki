@@ -18,8 +18,15 @@ To clear the ROM drive create file on the root of the SD card called `CLEAR_ROM`
 ### Creating an unformatted ROM drive via Terminal
 These steps will instruct you on how to create an empty, unformatted ROM file via the Terminal on MacOS. Open `Terminal.app` on your Mac (located under Applications > Utilities). Type `cd Documents` and press return to change the working directory to your Documents folder. Type `dd if=/dev/zero of=ROM.hda bs=1k count=1692` and press return to create a `ROM.hda` file in your Documents folder. This `ROM.hda` file will need to be formatted for your host system (like a vintage Macintosh).
 
-### Formatting and preparing a ROM Drive for vintage Macintosh systems
-The following steps assume you have a Macintosh with a bootable copy of System 6 or 7 on your BlueSCSI v2.
+### Preparing an unformatted ROM Drive for vintage Macintosh systems
+The following steps were tested with System 7.1 on a Macintosh LC, it assumes you have a bootable Macintosh disk on your BlueSCSI already and the Apple SC HD disk utility.
+
+1. Create or download an unformatted ROM file. Copy the file to your SD card using a free SCSI ID, for example `HD20_512 ROMunformatted.hda`
+2. Connect the BlueSCSI to your Mac and boot into System 7.1.
+3. Open Apple SC HD software and use the `Drive` button until the SCSI ID of your blank ROM file is selected. Click the `Initialize` button, you will be asked to confirm you want to erase the disk, choose `Init`. It will erase the disk and may prompt you to name the disk.
+4. Now that the ROM disk has been formatted you can copy files to it. This will be your only chance to write data to the disk before you flash it to the Pico's memory to act as a ROM drive. Shutdown your Macintosh when you are finished.
+5. Open the SD card on your modern system and rename the `HD20_512 ROMunformatted.hda` to `HD1.rom`. Ensure the file extension is correct and you don't have double extensions (.hda.rom, etc.).
+6. You can now set the ROM drive by flashing the ROM file to the Pico's memory.
 
 **NOTE**: Some odd behavior with System 6 and 7 have been observed once a .HDA file has been renamed and flashed onto the Pico. A ROM Drive image formatted using Apple SC HD (v7.1) on System 7.1 will not work or mount with System 6.0.8. In addition, a ROM drive image formatted using System 6.0.8's built in erase disk function will not work on System 7.1. Opening the drive will generate -127 errors and eject the disk. We recommend [using](https://mega.nz/folder/A6JgxSgC#TtGXqkmvvGmXP-AYqNYUnA) an appropriate pre-formatted ROM file for your Macintosh system and being aware of these issues.
 
