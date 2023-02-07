@@ -38,12 +38,12 @@ The following steps were tested with System 7.1 on a Macintosh LC, it assumes yo
 2. Connect the BlueSCSI to your Mac and boot into System 7.1.
 3. Open Apple SC HD software and use the `Drive` button until the SCSI ID of your blank ROM file is selected. Click the `Initialize` button, you will be asked to confirm you want to erase the disk, choose `Init`. It will erase the disk and may prompt you to name the disk.
 4. Now that the ROM disk has been formatted you can copy files to it. This will be your only chance to write data to the disk before you flash it to the Pico's memory to act as a ROM drive. Shutdown your Macintosh when you are finished.
-5. Open the SD card on your modern system and rename the `HD20_512 ROMunformatted.hda` to `HD1.rom`. Ensure the file extension is correct and you don't have double extensions (.hda.rom, etc.).
+5. Open the SD card on your modern system and rename the `HD20_512 ROMunformatted.hda` to `HD1.rom`. (The `1` defines the SCSI ID, you can change this as needed.) As always, your SCSI ID must be unique and not conflict with any other SCSI drive images or devices. Check to ensure the file extension is correct (`.rom`) and you don't have double extensions (such as .hda.rom, etc.).
 6. You can now set the ROM drive by flashing the ROM file to the Pico's memory.
 
 **NOTE**: Some odd behavior with System 6 and 7 have been observed once a `.HDA` file has been made a ROM and flashed onto the Pico. For example, a ROM Drive image formatted using Apple SC HD (v7.1) on System 7.1 will not work or mount with System 6.0.8. In addition, a ROM drive image formatted using System 6.0.8's built in erase disk function will not work on System 7.1. Opening the drive under System 7.1 will generate -127 errors and eject the disk from the system. We recommend [using](https://mega.nz/folder/A6JgxSgC#TtGXqkmvvGmXP-AYqNYUnA) an already formatted ROM file for your Macintosh system and being aware of these issues.
 
-### Creating a ROM Drive file using Disk Jockey
+### Creating a ROM Drive file using Disk Jockey (Mac)
 You can create a ROM Drive using [Disk Jockey](https://diskjockey.onegeekarmy.eu/) version 2.5.2 or later (currently this feature only on the Mac version). 
 
 1. Open Disk Jockey, while creating a standard HD image be sure to select the "Also include ROM drive" checkbox. This will create an HD image file and a ROM drive file titled `HD0.rom`. You can ignore the HD image file if you don't need one. 
