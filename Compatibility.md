@@ -48,3 +48,12 @@ HP / Agilent 16702B
 ### Working
 
 Amiga 4000
+
+
+## NeXT
+
+### Working
+
+NeXTstation
+
+The [ROM Drive](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive) feature of the BlueSCSI can prevent the system from booting. Be sure to disable this functionality before using it on a NeXT system.
