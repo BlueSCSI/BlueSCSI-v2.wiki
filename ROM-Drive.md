@@ -15,7 +15,11 @@ You can use a ROM drive as a small boot disk or to store a set of key applicatio
 To disable the ROM drive set `DisableROMDrive=1` in the `[SCSI]` section of the `bluescsi.ini` file.
 
 ### Erasing the ROM Drive
-To clear the ROM drive create file on the root of the SD card called `CLEAR_ROM`. Insert the SD card into the BlueSCSI v2 and connect a USB cable to provide power. The Pico's LED will briefly flash, the `log.txt` on the SD card will be updated with the line `Cleared ROM drive`. In addition, the ROM Drive section of the log will display `ROM drive image not detected`.
+You can remove the ROM drive and erase the Pico's memory using the following steps.
+
+1. Create an empty file on the root of the SD card called `CLEAR_ROM`. 
+2. Insert the SD card into the BlueSCSI v2 and connect a USB cable to provide power. 
+3. The Pico's LED will briefly flash, the `log.txt` on the SD card will be updated with the line `Cleared ROM drive`. In addition, the ROM Drive section of the log will display `ROM drive image not detected`.
 
 ### Creating an unformatted ROM drive via Terminal
 These steps will instruct you on how to create an empty, unformatted ROM file via the Terminal on MacOS. 
