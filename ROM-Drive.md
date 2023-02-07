@@ -3,9 +3,11 @@ You can create a ROM Drive by using the Pico’s flash memory to act as a read o
 You can use a ROM drive as a small boot disk or to store a set of key applications. It is similar to an HD image, but it cannot be written to.
 
 ### Setting the ROM Drive
-Locate or [download](https://mega.nz/folder/A6JgxSgC#TtGXqkmvvGmXP-AYqNYUnA) a ROM drive file and place it on the root of the SD card. Name the file `HD1.rom`, the `1` sets the SCSI ID, you can change this to any ID you wish.
-
-Insert the SD card into the BlueSCSI v2 and connect a USB cable to provide power. The Pico's LED will flash quickly while the ROM is being programmed, this can take up to 10 seconds. In the `log.txt` on the SD card you will see a message indicating success and the original `HD1.rom` file will be renamed to `HD1.rom_loaded`. You can now delete this file from the SD card. The ROM Drive will automatically be loaded each time the BlueSCSI is powered on, regardless of any SD card inserted.
+1. Locate or [download](https://mega.nz/folder/A6JgxSgC#TtGXqkmvvGmXP-AYqNYUnA) a ROM drive file and place it on the root of the SD card.
+2. Name the file `HD1.rom`, the `1` sets the SCSI ID, you can change this to any ID you wish.
+3. Insert the SD card into the BlueSCSI v2 and connect a USB cable to provide power. The Pico's LED will flash quickly while the ROM is being programmed, this can take up to 10 seconds. 
+3. In the `log.txt` on the SD card you will see a message indicating success and the original `HD1.rom` file will be renamed to `HD1.rom_loaded`. You can now delete this file from the SD card. 
+4. The ROM Drive will automatically be loaded each time the BlueSCSI is powered on, regardless of any SD card inserted.
 
 **NOTE**: MacOS does not honor the lock flag used for the ROM drive, so it will still appear as writable to the system, but will fail if you attempt to write data to it.
 
