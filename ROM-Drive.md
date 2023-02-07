@@ -16,7 +16,14 @@ To disable the ROM drive set `DisableROMDrive=1` in the `[SCSI]` section of the 
 To clear the ROM drive create file on the root of the SD card called `CLEAR_ROM`. Insert the SD card into the BlueSCSI v2 and connect a USB cable to provide power. The Pico's LED will briefly flash, the `log.txt` on the SD card will be updated with the line `Cleared ROM drive`. In addition, the ROM Drive section of the log will display `ROM drive image not detected`.
 
 ### Creating an unformatted ROM drive via Terminal
-These steps will instruct you on how to create an empty, unformatted ROM file via the Terminal on MacOS. Open `Terminal.app` on your Mac (located under Applications > Utilities). Type `cd Documents` and press return to change the working directory to your Documents folder. Type `dd if=/dev/zero of=ROM.hda bs=1k count=1692` and press return to create a `ROM.hda` file in your Documents folder. This `ROM.hda` file will need to be formatted for your host system (like a vintage Macintosh).
+These steps will instruct you on how to create an empty, unformatted ROM file via the Terminal on MacOS. 
+
+1. Open `Terminal.app` on your Mac (located under Applications > Utilities). 
+2. Type `cd Documents` and press return to change the working directory to your Documents folder. 
+3. Type `dd if=/dev/zero of=ROM.hda bs=1k count=1692` and press return to create a `ROM.hda` file in your Documents folder. 
+4. Please note, this `ROM.hda` file is blank! It must be formatted for your host system (like a vintage Macintosh) in order to use it properly. Use your vintage host system (or an emulator) to format the `.hda` file and copy any desired files onto the image before you flash the ROM drive image file to the Pico's memory.
+
+**NOTE**: Some emulators (like the Macintosh emulator Mini vMac or Basilisk II) may not format the .hda file in a way that can be used on a real vintage Macintosh.
 
 ### Preparing an unformatted ROM Drive for vintage Macintosh systems
 The following steps were tested with System 7.1 on a Macintosh LC, it assumes you have a bootable Macintosh disk on your BlueSCSI already and the Apple SC HD disk utility.
