@@ -18,5 +18,8 @@ To clear the ROM drive create file on the root of the SD card called `CLEAR_ROM`
 ### Creating an unformatted ROM drive via Terminal
 These steps will instruct you on how to create an empty, unformatted ROM file via the Terminal on MacOS. Open `Terminal.app` on your Mac (located under Applications > Utilities). Type `cd Documents` and press return to change the working directory to your Documents folder. Type `dd if=/dev/zero of=ROM.hda bs=1k count=1692` and press return to create a `ROM.hda` file in your Documents folder. This `ROM.hda` file will need to be formatted for your host system (like a vintage Macintosh).
 
+### Formatting and preparing a ROM Drive for vintage Macintosh systems
+The following steps assume you have a Macintosh with a bootable copy of System 6 or 7 on your BlueSCSI v2.
+
 ### Creating a ROM drive using Disk Jockey
 You can create a ROM Drive using [Disk Jockey](https://diskjockey.onegeekarmy.eu/) version 2.5.2 or later (currently this feature only on the Mac version). Open Disk Jockey, while creating a standard HD image be sure to select the "Also include ROM drive" checkbox. This will create an HD image file and a ROM drive file titled `HD0.rom`. You can ignore the HD image file if you don't need one. The ROM drive includes the Apple CD-ROM v.5.3.1 extension, the BlueSCSI SD Transfer utility, and the SCSI Director Pro 4.0 application.
