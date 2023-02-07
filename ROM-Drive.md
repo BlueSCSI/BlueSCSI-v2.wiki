@@ -1,4 +1,6 @@
-You can create a ROM Drive by using the Pico’s flash memory to act as a read only device. This can be handy as the ROM drive is stored on the Pico and is independent of any disk images on the SD card. For example, you can create a ROM drive with small boot disk or with a set of key applications. The ROM drive is assigned a SCSI ID and can store an image up to `1692kb` in size. It is similar to an HD image, but it cannot be written to.
+You can create a ROM Drive by using the Pico’s flash memory to act as a read only device. This can be handy as the ROM drive is stored on the Pico and is independent of any disk images on the SD card.
+
+For example, you can use a ROM drive as a small boot disk or to store a set of key applications. The ROM drive is assigned a SCSI ID and can store an image up to `1692kb` in size. It is similar to an HD image, but it cannot be written to.
 
 ### Setting the ROM Drive
 Download or create a ROM Drive file and place it on the root of the SD card. Name the file `HD1.rom`, the `1` sets the SCSI ID, you can change this to any ID you wish. Follow these steps if you need to create or download a ROM drive file.
