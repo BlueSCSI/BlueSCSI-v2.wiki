@@ -16,7 +16,9 @@ See the speed of your Macintosh's bus here https://support.apple.com/kb/TA29470?
 
 (not exhaustive)
 
-SE, LC, Color Classic, IIci, Quadra 700, 575, 6100, 7300, 7600, 8600, 9600, PowerBook 180
+SE, LC, LC II, LC III, Color Classic, IIci, Quadra 700, 575, 6100, 7300, 7600, 8600, 9600
+
+PowerBook 180, 520/540
 
 ### 10 MB/sec Bus Macs
 
