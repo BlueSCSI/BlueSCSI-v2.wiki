@@ -6,19 +6,23 @@ See the speed of your Macintosh's bus here https://support.apple.com/kb/TA29470?
 
 ### Working
 
+(not exhaustive)
+
+SE, LC, LC II, LC III, Color Classic, IIci, Quadra 700, 575, 6100, 7300, 7600, 8600, 9600
+
+PowerBook 180, 520/540
+
+### Working with caveats
+
 * Macintosh Plus
   - Requires some special configuration. Go to https://ini.bluescsi.com and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
   - The Plus does not have an internal 50 pin SCSI bus. DB25 only.
   - The Mac Plus does not provide term power. You will have to provide power via USB or do the diode mod.
   - SCSI upgrade cards for the Macintosh 128K and 512K, like the Dove MacSnap, use Macintosh Plus ROMs and will work with the appropriate Mac Plus `.ini` configuration file
 
-### Working no caveats
-
-(not exhaustive)
-
-SE, LC, LC II, LC III, Color Classic, IIci, Quadra 700, 575, 6100, 7300, 7600, 8600, 9600
-
-PowerBook 180, 520/540
+* Macintosh Portable
+  - Requires some special configuration. Go to https://ini.bluescsi.com and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
+  - Requires a 34 pin adapter.
 
 ### 10 MB/sec Bus Macs
 
