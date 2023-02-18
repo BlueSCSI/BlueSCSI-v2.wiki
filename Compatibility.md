@@ -12,6 +12,9 @@ SE, LC, LC II, LC III, Color Classic, IIci, Quadra 700, 575, 6100, 7300, 7600, 8
 
 PowerBook 180, 520/540
 
+NuBus SCSI Cards:
+PLI QuickSCSI-F
+
 ### Working with caveats
 
 * Macintosh Plus
