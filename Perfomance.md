@@ -18,6 +18,7 @@ If you are adding your own result to this page you MUST include the SD Card bran
 | Quadra 700 | 7.3.5 | SanDisk Extreme 32GB A1  | SCSI Dir 4 | 4.3 MB/s | 4 MB/s | 5MB Bus, DB25 | 
 | PowerBook 180 | Mac OS 8 (driver only, not OS) | WD Purple 32GB UHS-1  | SCSI Dir 4 | 1.9 MB/s | 1.5 MB/s | Internal Narrow Bus | 
 | PowerBook 180 | Mac OS 7.5.3 | WD Purple 32GB UHS-1  | SCSI Dir 4 | 0.7 MB/s | 0.8 MB/s | Internal Narrow Bus | 
+| PowerBook 170 | Mac OS 7.5.3 | Gigastone 32GG A1  | FWB Bench | 1.7 MB/s | 1.4 MB/s | DB25 | 
 | SGI O2 | IRIX | WD Purple U1 | diskperf | 9.52 MB/s | 6.89 MB/s | External SCSI-2 | 
 | NeXTstation | NeXT | PNY Elite-X U3 | Drive Performance | 2.29 MB/s | 1.11 MB/s | Internal 50-pin (bus limited to 5MB) | 
 
