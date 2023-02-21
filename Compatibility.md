@@ -56,8 +56,8 @@ HP / Agilent 16702B
 
 ### Working
 
-Amiga 4000
-
+Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
+Amiga 500 GVP HD8
 
 ## NeXT
 
