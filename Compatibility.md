@@ -67,3 +67,9 @@ Amiga 500 GVP HD8
 NeXTstation
 
 The [ROM Drive](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive) feature of the BlueSCSI can prevent the system from booting. Be sure to disable this functionality before using it on a NeXT system.
+
+## Acorn 
+
+### Working 
+
+Acorn AKA31/AKA32, Power-Tec/AlSystems SCSI/1/2/3 v 2.01, Cumana 16/32bit SCSI II
