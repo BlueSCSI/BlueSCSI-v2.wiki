@@ -68,6 +68,14 @@ NeXTstation
 
 The [ROM Drive](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive) feature of the BlueSCSI can prevent the system from booting. Be sure to disable this functionality before using it on a NeXT system.
 
+NeXTStep 3.3 required some physical geometry to be set. For example if you had an image on SCSI ID 0:
+
+```ini
+[SCSI0]
+SectorsPerTrack=139
+HeadsPerCylinder=4
+```
+
 ## Acorn 
 
 ### Working 
