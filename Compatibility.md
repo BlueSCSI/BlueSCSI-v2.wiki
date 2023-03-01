@@ -72,8 +72,6 @@ The [ROM Drive](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive) feature 
 
 ### Working 
 
-Acorn AKA31/AKA32, Power-Tec/AlSystems SCSI/1/2/3 v 2.01, Cumana 16bit, Cumana 16/32bit SCSI II
+Acorn AKA31/AKA32, Power-Tec/AlSystems SCSI/1/2/3 v 2.01, Cumana 16bit, Cumana 16/32bit SCSI II, Morley 16bit uncached, Morley 16bit cached
 
-### Working with caveats
-
-Morley 16bit uncached, Morley 16bit cached - these work on 8MHz-bus machines, but on 12MHz or faster (A5000/RiscPC) have some issues.
+Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sorts of errors (not BlueSCSI-specific).
