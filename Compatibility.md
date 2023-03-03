@@ -75,6 +75,7 @@ NeXTStep 3.3 required some physical geometry to be set. For example if you had a
 SectorsPerTrack=139
 HeadsPerCylinder=4
 ```
+25MHz 68040 NeXTStation Color
 
 ## Acorn 
 
