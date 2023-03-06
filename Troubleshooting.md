@@ -1,4 +1,4 @@
-What to try first:
+# What to try first:
 
 * Check for any known issues or gotchas on the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page.
 * Format with [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) Chose the "Overwrite format" option.
@@ -8,7 +8,7 @@ What to try first:
 * Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases)
 * Review your [board jumpers and config](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
 
-When reporting an issue:
+# When reporting an issue:
 
 * Include the full `log.txt` and if present `err.txt`
 * Enable debug in `bluescsi.ini` on the SD Card:
@@ -16,3 +16,17 @@ When reporting an issue:
 [SCSI]
 Debug=1
 ```
+
+# Specific Issues
+## The SD card is not recognized
+The status LED on the Pico flashes 5 times even though a card is inserted.
+* Solution 1
+  * Use a tool such as SD Memory Card Formatter (see above) to completely zero out the card.
+* Solution 2
+  * Use a different SD card
+## The activity LED does not light up
+When the computer accesses the emulated disk drive, the activity LED remains dark
+* Solution 1
+  * Confirm the polarity of the LED
+* Solution 2
+  * The computer may not be providing enough TERM power on the SCSI bus. Measure voltage on the PWR_ON header. If it measures below 4V try supplying external power through the berg connector on the BlueSCSI.
