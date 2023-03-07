@@ -84,3 +84,9 @@ HeadsPerCylinder=4
 Acorn AKA31/AKA32, Power-Tec/AlSystems SCSI/1/2/3 v 2.01, Cumana 16bit, Cumana 16/32bit SCSI II, Morley 16bit uncached, Morley 16bit cached
 
 Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sorts of errors (not BlueSCSI-specific).
+
+## Samplers
+
+## Working
+
+* EMU ESI-4000
