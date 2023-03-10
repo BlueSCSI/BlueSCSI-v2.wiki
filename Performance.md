@@ -14,6 +14,7 @@ If you are adding your own result to this page you MUST include the SD Card bran
 | -- | -- | -- | -- | -- | -- | -- | 
 | PowerMac 9600 | FWB | SanDisk Extreme 32GB A1  | FWB Bench | 8.6 MB/s| 7.3 MB/s| On internal Fast Bus |
 | Beige G3 | FWB | WD Purple 32GB UHS-1  | SCSI Dir 4 | 3.3 MB/s| 2.9 MB/s| Internal Narrow Bus |
+| Beige G3 | v8.1.4 | Sandisk Extreme Pro 64 GB UHS-3 | SCSI Dir 4 | 9.5 MB/s | 6.1 MB/s | Adaptec AVA-2906 PCI |
 | Performa 575 | 7.3.5 | Samsung Pro Endurance 256GB U3  | SCSI Dir 4 |  5.1 MB/s| 3.6MB/s | 5MB Bus, DB25 |
 | Quadra 700 | 7.3.5 | SanDisk Extreme 32GB A1  | SCSI Dir 4 | 4.3 MB/s | 4 MB/s | 5MB Bus, DB25 | 
 | PowerBook 180 | Mac OS 8 (driver only, not OS) | WD Purple 32GB UHS-1  | SCSI Dir 4 | 1.9 MB/s | 1.5 MB/s | Internal Narrow Bus | 
