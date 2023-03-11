@@ -56,6 +56,13 @@ HP / Agilent 16702B
 
 ### Working
 
+Amiga 3000 - Motherboard SCSI
+1. Set EnableSCSI2=0 in `bluescsi.ini`
+2. If BlueSCSI is not your lowest ID drive, boot from another disk to HDToolBox and save config. After that the Amiga will find it on boot.
+3. Download [SCSI-Prefs](http://m68k.aminet.net/package/disk/misc/SCSI-Prefs) and enable Synchronous Transfer. You need a clock battery to save settings. 
+
+Commodore CDTV (Original or Matze clone SCSI card) - Same as 1&2 for Amiga 3000.
+
 Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
 
 Amiga 500 GVP HD8
