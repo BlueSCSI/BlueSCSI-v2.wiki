@@ -52,6 +52,8 @@ O2, Fuel
 
 HP / Agilent 16702B
 
+HP Apollo 9000/735 PA-RISC Workstation
+
 ## Amiga
 
 ### Working
