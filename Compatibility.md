@@ -68,6 +68,9 @@ Amiga 3000 - Motherboard SCSI
 Commodore CDTV (Original or Matze clone SCSI card) - Same as 1&2 for Amiga 3000.
 
 Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
+- Use RDBFlags on Aminet to set synchronous mode for a speed boost. Do not use the P5 tools as they do not understand large disks.
+Example: RDBFlags Device cybscsi.device UNIT 1 SYNC
+- Set your Mask in HDToolBox to 0xFFFFFFFE. This is not the default setting.
 
 Amiga 500 GVP HD8
 
