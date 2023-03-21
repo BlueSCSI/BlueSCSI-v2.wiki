@@ -108,6 +108,6 @@ Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sort
 ## PC Expansion Cards
 ### Working
 
-Zoom Zip SCSI Accelerator Card Iomega 16-bit ISA (only tested in DOS/Windows 3.11)
+Iomega Zoom Zip SCSI Accelerator Card 16-bit ISA card (only tested in DOS/Windows 3.11)
 
 Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. 
