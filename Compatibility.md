@@ -110,4 +110,4 @@ Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sort
 
 Iomega Zoom Zip SCSI Accelerator 16-bit ISA Card (only tested in DOS/Windows 3.11)
 
-Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. 
+Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
