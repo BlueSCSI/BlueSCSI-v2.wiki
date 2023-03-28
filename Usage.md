@@ -42,7 +42,7 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 * A collection of blanks and premade images - https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg
 
-* Premade for RaSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - https://macintoshgarden.org/apps/rascsi-reloaded
+* Premade for RaSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - https://macintoshgarden.org/apps/piscsi-rascsi
 
 * A nice image that works with the **Mac Plus** with 1000 apps/games - https://archive.org/details/macpack-20211212
 
