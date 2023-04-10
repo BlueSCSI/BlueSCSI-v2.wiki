@@ -45,6 +45,8 @@ Power it via USB with no SD Card. The power LED should be lit and the Pico's LED
 
 Insert an SD card with. If the flashing changes to 3x you have no images on the card but it was able to read it. If the flashing stops it found a valid image.
 
+Make sure your computer passes the compatibility requirements (may or may not require a special .ini file in the root of the SD card) by reading here: https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility
+
 Now try booting it in your vintage computer!
 
 
