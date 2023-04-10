@@ -22,7 +22,7 @@ PLI QuickSCSI-F
 * Macintosh Plus
   - Requires some special configuration. Go to https://ini.bluescsi.com and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
   - The Plus does not have an internal 50 pin SCSI bus. DB25 only.
-  - The Mac Plus does not provide term power. You will have to provide power via USB or do the diode mod.
+  - The Mac Plus does not provide term power. You will have to provide power via USB or do the [diode mod](https://tinkerdifferent.com/resources/mac-plus-scsi-term-power-mod.123/).
   - SCSI upgrade cards for the Macintosh 128K and 512K, like the Dove MacSnap, use Macintosh Plus ROMs and will work with the appropriate Mac Plus `.ini` configuration file
 
 * Macintosh Portable
