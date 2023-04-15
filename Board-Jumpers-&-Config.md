@@ -25,3 +25,12 @@ Reset the SCSI Bus - not normally needed by an end user.
 ## SDBG
 
 (Desktop design only) For Serial debugging. Not normally needed, because USB debugging is available.
+
+## External LED Brightness Adjustment (Desktop Version 2023.03a and later)
+To increase external LED brightness a little, bridge solder jumper JP1.
+
+To increase brightness a lot, bridge solder jumper JP2.
+
+**Do not bridge both solder jumpers! This will cause LED damage.**
+
+![image](https://user-images.githubusercontent.com/3105206/232251645-eb9ddf8b-bc64-4c0e-bdfa-69a13252b189.png)
