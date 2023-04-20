@@ -117,7 +117,7 @@ Install Zip Tools software in DOS and Windows to install all SCSI drivers, then 
 ### Working
 * Turn termination off on the board
 * Use the following bluescsi.ini file settings
-```
+```ini
 [SCSI]
 Debug = 0
 SelectionDelay = 0
