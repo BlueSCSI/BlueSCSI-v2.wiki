@@ -112,3 +112,20 @@ Iomega Zoom Zip SCSI Accelerator 16-bit ISA Card (only tested in DOS/Windows 3.1
 Adaptec AHA-2930CU (using term/bus power, tested in DOS, Win98SE, Win XP)
 
 Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
+
+## X68000
+### Working
+* Turn termination off on the board
+* Use the following bluescsi.ini file settings
+```
+[SCSI]
+Debug = 0
+SelectionDelay = 0
+PhyMode = 0
+Quirks = 0
+EnableUnitAttention = 0
+EnableSCSI2 = 0
+EnableSelLatch = 0
+MapLunsToIDs = 0
+MaxSyncSpeed = 5
+```
