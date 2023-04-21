@@ -105,6 +105,11 @@ Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sort
 
 * EMU ESI-4000
 
+## IBM PS/2
+### Working
+
+IBM PS/2 Model 56SX type 8556
+
 ## PC Expansion Cards
 ### Working
 
