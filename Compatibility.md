@@ -108,15 +108,15 @@ Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sort
 ## IBM PS/2
 ### Working
 
-IBM PS/2 Model 56SX type 8556
+IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/bus power. <br>
 
 ## PC Expansion Cards
 ### Working
+Adaptec AHA-2930CU 32-bit PCI card (term/bus power, tested in DOS, Win98SE, Win XP)<br>
+Future Domain TMC-850 8-bit ISA card (term/bus power, tested in DOS)<br>
+Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <sup>1</sup><br>
 
-Iomega Zoom Zip SCSI Accelerator 16-bit ISA Card (only tested in DOS/Windows 3.11)<br>
-Adaptec AHA-2930CU (using term/bus power, tested in DOS, Win98SE, Win XP)
-
-Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
+<sup>1</sup> Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
 
 ## X68000
 ### Working
