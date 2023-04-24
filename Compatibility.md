@@ -110,7 +110,7 @@ Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sort
 
 IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/bus power. <br>
 
-<b>Please Note!</b> The booting drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. The <i>System Partition</i> on the boot drive appears to have some kind of check that makes the drive setup hardware specific. Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, <b>never ever</b> open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
+<b>Please Note!</b> The boot drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. The <i>System Partition</i> on the boot drive appears to have some kind of check that makes the drive setup hardware specific. Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, <b>never ever</b> open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
 
 ## PC Expansion Cards  
 ### Working
