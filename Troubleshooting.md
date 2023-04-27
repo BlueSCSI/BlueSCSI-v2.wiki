@@ -8,6 +8,8 @@
 * Try a different SD card (different brand)
 * Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases)
 * Review your [board jumpers and config](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
+  - Is termination off? Turn it on. Is it on? turn it off. (Usually on is correct)
+  - Is `PWR_ON` jumper on? 
 
 # When reporting an issue:
 
