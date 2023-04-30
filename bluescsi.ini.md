@@ -127,3 +127,17 @@ Affects only `INQUIRY` response.
 > The device-type modifier field was defined in SCSI-1 to permit vendor- specific qualification codes of the device type. This field is retained for compatibility with SCSI-1. Targets that do not support this field should return a value of zero. 
 
 https://www.staff.uni-mainz.de/tacke/scsi/SCSI2-08.html
+
+### Raw
+
+Raw sector range from SD card can be passed through
+
+Format is `RAW:first_sector:last_sector` where sector numbers can be decimal or hex.
+If end sector is beyond end of SD card, it will be adjusted automatically.
+
+Only useful for migrating a SD card from SCSI2SD v5/6.
+
+```ini
+[SCSI4]
+IMG0 = RAW:0x00000000:0xFFFFFFFF # Whole SD card
+```
