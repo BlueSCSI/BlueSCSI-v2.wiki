@@ -1,0 +1,129 @@
+The `bluescsi.ini` file is for setting advanced configuration. NOTE: Most users will NOT need to create this file, and should not unless they have a reason to. If your system requires specific settings you can find notes on the [Compatibility ](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page.
+
+You can find an `bluescsi.ini` file generator at https://ini.bluescsi.com
+
+# Options
+
+## Sections
+
+### Global
+
+* `[SCSI]` is applied to all drives and global configuration.
+
+## Per Device
+
+* eg: `[SCSI3]` settings are only applied to ID 3.
+
+## Settings
+
+### System
+
+Select a system preset to apply default settings
+Known systems: "Generic", "MacPlus", "MegaSTE"
+```ini
+System="MacPlus"
+```
+
+### Debug
+
+Enable or disable Debug logs, `0` off, `1` on.
+
+### SelectionDelay 
+
+Millisecond delay after selection, 255 = automatic, 0 = no delay
+
+### Quirks
+
+`0`: Standard, `1`: Apple (Default), `2`: OMTI, `4`: Xebec, `8`: VMS
+
+### Dir
+
+Optionally look for image files in subdirectory
+
+### Dir1...Dir9
+
+Multiple directories can be specified Dir1...Dir9, eg 
+```ini
+Dir2="/CDs"
+```
+
+### EnableUnitAttention
+
+Post `UNIT_ATTENTION` status on power-on or SD card hotplug
+
+### EnableSCSI2
+
+Enable faster speeds of SCSI2 - Default on
+
+### EnableSelLatch
+
+For Philips P2000C and other devices that release `SEL` signal before `BSY`
+
+### EnableParity
+
+Enable parity checks on platforms that support it.
+
+### MapLunsToIDs
+
+For Philips P2000C or MegaSTE to simulate multiple LUNs on one SCSI ID
+
+### MaxSyncSpeed
+
+Set to 5 or 10 to enable synchronous SCSI mode, 0 to disable
+
+### SCSI Vendor Information
+
+Can be set per device:
+
+```ini
+Vendor = "QUANTUM"
+Product = "FIREBALL1"
+Version = "1.0"
+Serial = "0123456789ABCDEF"
+```
+
+### SectorsPerTrack 
+
+### HeadsPerCylinder
+
+### RightAlignStrings
+
+Right-align SCSI vendor / product strings, defaults on if Quirks = 1 (Apple)
+
+### PrefetchBytes
+
+Maximum number of bytes to prefetch after a read request, 0 to disable
+
+### ReinsertCDOnInquiry
+
+Reinsert any ejected CD-ROM image on Inquiry command, 1 to enable
+
+## ROM settings
+
+For more ROM Drive details see [ROM Drive ](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive).
+
+### DisableROMDrive 
+
+Disable the ROM drive if it has been loaded to flash
+
+`1` - Disabled 
+
+### ROMDriveSCSIID
+
+Override ROM drive's SCSI ID
+
+## Less common
+
+### Type
+
+Use file name conventions instead of type. See [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage).
+
+0: Fixed, 1: Removable, 2: Optical, 3: Floppy, 4: Mag-optical, 5: Tape
+
+### TypeModifier 
+
+Affects only `INQUIRY` response.
+
+> The device-type modifier field was defined in SCSI-1 to permit vendor- specific qualification codes of the device type. This field is retained for compatibility with SCSI-1. Targets that do not support this field should return a value of zero. 
+
+https://www.staff.uni-mainz.de/tacke/scsi/SCSI2-08.html
