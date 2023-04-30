@@ -5,6 +5,8 @@ Note: BlueSCSI images are compatible with the [PiSCSI](https://piscsi.com) and B
 The naming convention is as follows (file name max 64 characters). Note you may use multiple images at a time with different SCSI ID's.
 
 `HDxy_512.hda`, `CDxy_2048.iso`
+
+Image Type (required):
 ```
 HD - Hard Disk
 CD - Optical
@@ -12,9 +14,18 @@ FD - Floppy
 MO - Magneto Optical
 RE - Removable
 TP - Sequential Tape
-x - SCSI ID to attach to. 0-7 (though 7 on a Macintosh is the System)
-y - LUN ID - Optional but always 0.
-512 - Sector size. Optional - only set if you need to change. Defaults to 512 if unsure. 256, 512, 1024, 2048, 4096, & 8192 supported.
+```
+Image SCSI ID - optional, if not provided defaults to `1`. `0-7`. Supports up to 7 devices at a time.
+```
+x 
+```
+LUN(Logical Unit Number) - (Optional, defaults to `0`, currently only supports `0`)
+```
+y
+```
+Sector size. Optional - only set if you need to change. Defaults to `512` if unsure. `256`, `512`, `1024`, `2048`, `4096`, & `8192` supported.
+```
+512
 ```
 
 ### Examples
