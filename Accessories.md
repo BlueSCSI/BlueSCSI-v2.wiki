@@ -17,7 +17,7 @@
 
 * https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware/Centronics_50Pin/PrintedCase
 
-* Stock 
+* Stock https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware/Centronics_50Pin/PrintedCase
 
 
 # Other
