@@ -21,4 +21,7 @@
 
 
 # Other
- 
+
+## Noise Maker
+
+https://tinkerdifferent.com/threads/smc-presents-beleths-drum-bluescsi-hdd-sound-emulator.1124/
