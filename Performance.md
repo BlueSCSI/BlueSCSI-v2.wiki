@@ -29,7 +29,7 @@ If you are adding your own result to this page you MUST include the SD Card bran
 | Classic | Mac OS 7.1.1 | Kioxia 32GB Exceria U1 | SCSI Dir 4 | 0.68 MB/s | 0.59 MB/s | Internal Bus - exFat | 
 | SGI O2 | IRIX | WD Purple U1 | diskperf | 9.52 MB/s | 6.89 MB/s | External SCSI-2 | 
 | NeXTstation | NeXT | PNY Elite-X U3 | Drive Performance | 2.29 MB/s | 1.11 MB/s | Internal 50-pin (bus limited to 5MB) | 
-| PS/2 8556 | IBM | Sandisk Extreme Pro 64 GB UHS-3 | Norton System Info 6.0 | 2.8 MB/s | - | Internal (5Mb/s) | 
+| PS/2 8556 | FAT16B | Sandisk Extreme Pro 64 GB UHS-3 | Norton System Info 6.0 | 2.8 MB/s | - | Internal (5Mb/s) | 
 
 <sup>1</sup> This PowerBook is badged 140 on the display but SCSI Director reports it as a 170.
 
