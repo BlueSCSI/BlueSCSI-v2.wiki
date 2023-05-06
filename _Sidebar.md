@@ -3,7 +3,7 @@
 * Getting Started
   * [Build It Yourself](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Build-it-Yourself)
   * [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage)
-  * [Trouble Shooting](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting)
+  * [**Trouble Shooting**](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting)
   * [Accessories](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Accessories)
   * [Performance](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Performance)
   * [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility)
