@@ -24,7 +24,7 @@ Reset the SCSI Bus - not normally needed by an end user.
 
 ## SDBG
 
-(Desktop design only) For Serial debugging. Not normally needed, because USB debugging is available.
+(Desktop design only) For Serial debugging. Not normally needed, because [USB debugging](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) is available.
 
 ## External LED Brightness Adjustment (Desktop Version 2023.03a and later)
 To increase external LED brightness a little, bridge solder jumper JP1.
