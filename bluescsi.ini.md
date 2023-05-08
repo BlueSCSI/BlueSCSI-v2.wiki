@@ -38,7 +38,7 @@ Millisecond delay after selection, 255 = automatic, 0 = no delay
 
 ### Quirks
 
-`0`: Standard, `1`: Apple (Default), `2`: OMTI, `4`: Xebec, `8`: VMS
+`0`: Standard, `**1`: Apple (Default)**, `2`: OMTI, `4`: Xebec, `8`: VMS
 
 ### Dir
 
@@ -57,7 +57,9 @@ Post `UNIT_ATTENTION` status on power-on or SD card hotplug
 
 ### EnableSCSI2
 
-Enable faster speeds of SCSI2 - Default on
+Enable SCSI2 - Default on
+
+Sends seek reply in 10ns vs 10ms.
 
 ### EnableSelLatch
 
