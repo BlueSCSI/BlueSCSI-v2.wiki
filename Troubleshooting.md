@@ -27,9 +27,14 @@ The status LED on the Pico flashes 5 times even though a card is inserted.
   * Use a tool such as SD Memory Card Formatter (see above) to completely zero out the card.
 * Solution 2
   * Use a different SD card
+
 ## The activity LED does not light up
 When the computer accesses the emulated disk drive, the activity LED remains dark
 * Solution 1
   * Confirm the polarity of the LED
 * Solution 2
   * The computer may not be providing enough TERM power on the SCSI bus. Measure voltage on the PWR_ON header. If it measures below 4V try supplying external power through the berg connector on the BlueSCSI.
+
+## scsi_accel_rp2040_finishRead timeout
+
+Your SD Card may be too old/slow to keep up with your SCSI bus. Try a newer, higher rated SD card. Use the SD Card Formatter as well.
