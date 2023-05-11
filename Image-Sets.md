@@ -1,7 +1,7 @@
 ### Hard Disk Image Sets
 
 * Any hard disk images should be placed in root dir / of SD card or Dir2 ... Dir9 defined in [SCSI] Global config
-* Rename every hard disk image as HD#0-XXXX.IMG or HD#0-XXXX.HDA to specfie SCSI ID # ( # should be 0 - 7 )
+* Rename every hard disk image as CD#0-XXXX.IMG or CD#0-XXXX.HDA to specfie SCSI ID # ( # should be 0 - 7 )
 
 ### CD-ROM Image Sets
 
