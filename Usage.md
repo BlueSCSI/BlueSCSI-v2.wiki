@@ -100,9 +100,9 @@ Good at quick setup for single image:
 **Loop mode (recommended)**  
 Multiple CD-ROM images can be cycled automatically when CD-ROM drive is ejected (dragged to trash), it should be defined in bluescsi.ini as below:
 * Define a SCSI ID # for CD-ROM drive in [SCSI#] ( # = 0 - 7 and keep unique, 3 is default for Macintosh CD-ROM drive)
-* Put all CD-ROM images into a <imagedir> such as /CDImages, the <imagedir> should not defined in [SCSI] Global config
+* Put all CD-ROM images into a `IMAGEDIR` such as /CDImages, the `IMAGEDIR` should not defined in [SCSI] Global config
 * Use TYPE = 2 to define all images as CD-ROM drive, no need to format the name of image anymore
-* Define IMG0 ... IMG9 for every CD-ROM image one by one as IMG# = <imagedir><imagename>
+* Define IMG0 ... IMG9 for every CD-ROM image one by one as IMG# = `IMAGEDIR``IMAGENAME`
   
 The sample of bluescsi.ini :
   
