@@ -51,6 +51,18 @@ Multiple directories can be specified Dir1...Dir9, eg
 Dir2="/CDs"
 ```
 
+### IMG0...IMG9
+
+Specify multiple files to back a particular drive. eg: multiple ISO's for switching between them on eject.
+
+```ini
+[SCSI3]
+Type=2 # CD
+IMG0=System 7.6.iso
+IMG1=SuperWingCommander.toast
+IMG2=Ultimate Doom.toast
+``` 
+
 ### EnableUnitAttention
 
 Post `UNIT_ATTENTION` status on power-on or SD card hotplug
