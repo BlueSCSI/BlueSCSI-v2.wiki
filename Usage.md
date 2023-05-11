@@ -85,11 +85,6 @@ The following instructions demonstrates the process using [dd](https://ss64.com/
 NOTE: You can use an emulator such as [Basilisk II](https://www.emaculation.com/doku.php/basiliskii_osx_setup) to move files to the image to prepare your installation, but not to format.
 5. After booting into your target machine with the working Mac OS disk image on your BlueSCSI from step 3, format the blank disk.
 
-### Hard Disk Image Sets  
-  
-* Any hard disk images should be placed in root dir / of SD card or Dir2 ... Dir9 defined by [SCSI] Global config
-* Format the name of every image as HD#0-XXXX.IMG or HD#0-XXXX.HDA to secified hard disk type and SCSI ID # ( # = 0 - 7 and keep unique )
-
 ### CD-ROM Image Sets
 
 Multiple CD-ROM images can be cycled automatically when CD-ROM drive is ejected (dragged to trash), it should be defined in `bluescsi.ini` as below:
