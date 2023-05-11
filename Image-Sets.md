@@ -1,1 +1,1 @@
-Hardware image sets function (coming soon)
+Hardware feature using hardware switches (coming soon)
