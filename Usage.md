@@ -110,7 +110,6 @@ The sample of bluescsi.ini :
 `ReinsertCDOnInquiry = 1`  
   
 `[SCSI3]`  
-`Product = "CD-ROM Drive"`  
 `Type = 2`  
 `IMG0 = /CDImages/OS761S_CH691-1634A.iso`  
 `IMG1 = /CDImages/OS753S_CH006-0125.iso`  
