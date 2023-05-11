@@ -38,7 +38,7 @@ Millisecond delay after selection, 255 = automatic, 0 = no delay
 
 ### Quirks
 
-`0`: Standard, `**1`: Apple (Default)**, `2`: OMTI, `4`: Xebec, `8`: VMS
+`0`: Standard, **`1`: Apple (Default)**, `2`: OMTI, `4`: Xebec, `8`: VMS
 
 ### Dir
 
@@ -87,7 +87,7 @@ For Philips P2000C or MegaSTE to simulate multiple LUNs on one SCSI ID
 
 ### MaxSyncSpeed
 
-Set to 5 or 10 to enable synchronous SCSI mode, 0 to disable
+Set to `5` or `10` to enable synchronous SCSI mode, `0` to disable
 
 ### SCSI Vendor Information
 
@@ -136,7 +136,7 @@ Override ROM drive's SCSI ID
 
 Use file name conventions instead of type. See [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage).
 
-0: Fixed, 1: Removable, 2: Optical, 3: Floppy, 4: Mag-optical, 5: Tape
+`0`: Fixed, `1`: Removable, `2`: Optical, `3`: Floppy, `4`: Mag-optical, `5`: Tape
 
 ### TypeModifier 
 
