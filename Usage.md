@@ -106,3 +106,5 @@ IMG4=/CDImages/StuffIt Deluxe 5.5 CD.toast
 IMG5=/CDImages/MacBench 5.0 CD.toast  
 IMG6=/CDImages/MacBench 4.0 CD.toast
 ```
+
+**Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry)
