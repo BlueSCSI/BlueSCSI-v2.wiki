@@ -8,7 +8,8 @@
 
 ## DB25
 
-* Stock https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware/Desktop_50_Pin/PrintedBracket
+* Stock https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware/DB25_External/PrintedCase
+* Alternative sturdier Case https://www.thingiverse.com/thing:6020294
 
 ## PowerBook
 
