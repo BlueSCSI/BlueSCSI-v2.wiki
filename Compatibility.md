@@ -56,6 +56,12 @@ HP / Agilent 16702B
 
 HP Apollo 9000/735 PA-RISC Workstation
 
+## DEC (Compaq)
+
+### Working
+
+DEC Alpha PWS a-series, later revision (MiataGL) with onboard QLogic 1040 controller (tested in SRM)
+
 ## Amiga
 
 ### Working
