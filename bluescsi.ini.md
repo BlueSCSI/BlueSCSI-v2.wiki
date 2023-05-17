@@ -65,7 +65,7 @@ IMG2=Ultimate Doom.toast
 
 ### EnableUnitAttention
 
-Post `UNIT_ATTENTION` status on power-on or SD card hotplug
+Post `UNIT_ATTENTION` status on power-on or SD card hotplug, default off.
 
 ### EnableSCSI2
 
