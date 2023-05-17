@@ -6,11 +6,11 @@ See the speed of your Macintosh's bus here https://support.apple.com/kb/TA29470?
 
 ### Working
 
-(not exhaustive)
+(not exhaustive, assume all work)
 
-SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, Quadra 700, Performa 575
+SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, Quadra 700, Performa 575
 
-Power Machintosh 6100, 7300, 7600, 8600, 9600, G3
+Power Macintosh 6100, 7300, 7600, 8100, 8500, 8600, 9600, G3
 
 PowerBook 140/170, 180, 520/540
 
