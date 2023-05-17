@@ -75,7 +75,7 @@ Sends seek reply in 10ns vs 10ms.
 
 ### EnableSelLatch
 
-For Philips P2000C and other devices that release `SEL` signal before `BSY`
+For Philips P2000C and other devices that release `SEL` signal before `BSY`, default off.
 
 ### EnableParity
 
