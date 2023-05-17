@@ -30,7 +30,7 @@ System="MacPlus"
 
 ### Debug
 
-Enable or disable Debug logs, `0` off, `1` on.
+Enable or disable Debug logs, `0` off (default) or `1` on.
 
 ### SelectionDelay 
 
@@ -69,7 +69,7 @@ Post `UNIT_ATTENTION` status on power-on or SD card hotplug, default off.
 
 ### EnableSCSI2
 
-Enable SCSI2 - Default on
+Enable SCSI2, default on
 
 Sends seek reply in 10ns vs 10ms.
 
@@ -79,15 +79,15 @@ For Philips P2000C and other devices that release `SEL` signal before `BSY`, def
 
 ### EnableParity
 
-Enable parity checks on platforms that support it.
+Enable parity checks on platforms that support it, default on.
 
 ### MapLunsToIDs
 
-For Philips P2000C or MegaSTE to simulate multiple LUNs on one SCSI ID
+For Philips P2000C or MegaSTE to simulate multiple LUNs on one SCSI ID, default off.
 
 ### MaxSyncSpeed
 
-Set to `5` or `10` to enable synchronous SCSI mode, `0` to disable
+Set to `5` or **`10` default** to enable synchronous SCSI mode, `0` to disable
 
 ### SCSI Vendor Information
 
@@ -100,9 +100,13 @@ Version = "1.0"
 Serial = "0123456789ABCDEF"
 ```
 
-### SectorsPerTrack 
+### SectorsPerTrack
+
+How many sectors per track the disk has, default 63.
 
 ### HeadsPerCylinder
+
+How many HeadsPerCylinder the disk has, default 255.
 
 ### RightAlignStrings
 
@@ -114,7 +118,7 @@ Maximum number of bytes to prefetch after a read request, 0 to disable
 
 ### ReinsertCDOnInquiry
 
-Reinsert any ejected CD-ROM image on Inquiry command, 1 to enable
+Reinsert any ejected CD-ROM image on Inquiry command, 1 to enable, default off.
 
 ## ROM settings
 
@@ -122,13 +126,13 @@ For more ROM Drive details see [ROM Drive ](https://github.com/BlueSCSI/BlueSCSI
 
 ### DisableROMDrive 
 
-Disable the ROM drive if it has been loaded to flash
+Disable the ROM drive if it has been loaded to flash, default enabled.
 
 `1` - Disabled 
 
 ### ROMDriveSCSIID
 
-Override ROM drive's SCSI ID
+Override ROM drive's SCSI ID, default 2.
 
 ## Less common
 
