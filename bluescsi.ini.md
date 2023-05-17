@@ -83,7 +83,7 @@ Enable parity checks on platforms that support it, default on, `0` to disable.
 
 ### MapLunsToIDs
 
-For Philips P2000C or MegaSTE to simulate multiple LUNs on one SCSI ID, default off.
+For Philips P2000C or MegaSTE to simulate multiple LUNs on one SCSI ID, default off, `1` to enable.
 
 ### MaxSyncSpeed
 
@@ -110,7 +110,7 @@ How many HeadsPerCylinder the disk has, default `255`.
 
 ### RightAlignStrings
 
-Right-align SCSI vendor / product strings, defaults on if `Quirks=1` (Apple)
+Right-align SCSI vendor / product strings, defaults on if `Quirks=1` (Apple), otherwise off.
 
 ### PrefetchBytes
 
@@ -118,7 +118,7 @@ Maximum number of bytes to prefetch after a read request, `0` to disable. Defaul
 
 ### ReinsertCDOnInquiry
 
-Reinsert any ejected CD-ROM image on Inquiry command, 1 to enable, default off.
+Reinsert any ejected CD-ROM image on Inquiry command, `1` to enable, default off.
 
 ## ROM settings
 
@@ -126,9 +126,7 @@ For more ROM Drive details see [ROM Drive ](https://github.com/BlueSCSI/BlueSCSI
 
 ### DisableROMDrive 
 
-Disable the ROM drive if it has been loaded to flash, default enabled.
-
-`1` - Disabled 
+Disable the ROM drive if it has been loaded to flash, default enabled. `1` to disable.
 
 ### ROMDriveSCSIID
 
