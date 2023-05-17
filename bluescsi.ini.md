@@ -30,11 +30,11 @@ System="MacPlus"
 
 ### Debug
 
-Enable or disable Debug logs, `0` off (default) or `1` on.
+Enable or disable Debug logs, **`0` off (default)** or `1` on.
 
 ### SelectionDelay 
 
-Millisecond delay after selection, 255 = automatic, 0 = no delay
+Millisecond delay after selection, **`255` = automatic (default)**, `0` = no delay
 
 ### Quirks
 
@@ -65,7 +65,7 @@ IMG2=Ultimate Doom.toast
 
 ### EnableUnitAttention
 
-Post `UNIT_ATTENTION` status on power-on or SD card hotplug, default off.
+Post `UNIT_ATTENTION` status on power-on or SD card hotplug, default off, `1` to enable.
 
 ### EnableSCSI2
 
@@ -75,11 +75,11 @@ Sends seek reply in 10ns vs 10ms.
 
 ### EnableSelLatch
 
-For Philips P2000C and other devices that release `SEL` signal before `BSY`, default off.
+For Philips P2000C and other devices that release `SEL` signal before `BSY`, default off, `1` to enable.
 
 ### EnableParity
 
-Enable parity checks on platforms that support it, default on.
+Enable parity checks on platforms that support it, default on, `0` to disable.
 
 ### MapLunsToIDs
 
@@ -102,19 +102,19 @@ Serial = "0123456789ABCDEF"
 
 ### SectorsPerTrack
 
-How many sectors per track the disk has, default 63.
+How many sectors per track the disk has, default `63`.
 
 ### HeadsPerCylinder
 
-How many HeadsPerCylinder the disk has, default 255.
+How many HeadsPerCylinder the disk has, default `255`.
 
 ### RightAlignStrings
 
-Right-align SCSI vendor / product strings, defaults on if Quirks = 1 (Apple)
+Right-align SCSI vendor / product strings, defaults on if `Quirks=1` (Apple)
 
 ### PrefetchBytes
 
-Maximum number of bytes to prefetch after a read request, 0 to disable
+Maximum number of bytes to prefetch after a read request, `0` to disable. Default `8192`
 
 ### ReinsertCDOnInquiry
 
@@ -132,7 +132,7 @@ Disable the ROM drive if it has been loaded to flash, default enabled.
 
 ### ROMDriveSCSIID
 
-Override ROM drive's SCSI ID, default 2.
+Override ROM drive's SCSI ID, default `2`.
 
 ## Less common
 
