@@ -129,16 +129,12 @@ Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <s
 ## X68000
 ### Working
 * Turn termination off on the board
-* Use the following bluescsi.ini file settings
+* Use the following `bluescsi.ini` file settings
+
 ```ini
 [SCSI]
-Debug = 0
 SelectionDelay = 0
-PhyMode = 0
 Quirks = 0
-EnableUnitAttention = 0
 EnableSCSI2 = 0
-EnableSelLatch = 0
-MapLunsToIDs = 0
 MaxSyncSpeed = 5
 ```
