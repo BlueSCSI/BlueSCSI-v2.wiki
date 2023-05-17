@@ -11,7 +11,8 @@ https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware
 ### Through hole
 
 * Pico or Pico-W. 
-  - Note if you get a Pico H (headers) you may need to snip the plastic cross bars off to fit, or raise it slightly before soldering so the cross bars have a gap between them and the components below.
+  - Note if you get a Pico H (headers) you may need to snip the plastic cross bars off to fit, or raise it slightly before soldering so the cross bars have a gap between them and the components below. You also might need to snip off a small portion of the button leg on the 3D printed case as the Pico button is raised when soldering a Pico H.
+<img src="https://bluescsi.flamelily.co.uk/assets/img/Picoheaders.jpg" width=50%>
 * Headers for the Pico (the usually do not come with them)
 * 50 pin right angle connector(2x25, 2.54 pitch)
 * Right angle berg connector
