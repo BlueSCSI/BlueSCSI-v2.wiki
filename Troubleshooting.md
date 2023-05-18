@@ -21,14 +21,19 @@ Debug=1
 ```
 
 # Specific Issues
-## The SD card is not recognized
+## The SD card is not recognized (LED Flashes 5x, repeating)
 The status LED on the Pico flashes 5 times even though a card is inserted.
 * Solution 1
   * Use a tool such as SD Memory Card Formatter (see above) to completely zero out the card.
 * Solution 2
   * Use a different SD card
 
-## The activity LED does not light up
+## No images found (LED Flashes 3x, repeating)
+The status LED on the Pico flashes 3 times indicating there are no valid images found.
+* Solution 1
+  * Verify you are using the correct naming for images. See the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page for proper naming.
+
+## The external activity LED does not light up
 When the computer accesses the emulated disk drive, the activity LED remains dark
 * Solution 1
   * Confirm the polarity of the LED
