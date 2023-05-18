@@ -40,6 +40,11 @@ When the computer accesses the emulated disk drive, the activity LED remains dar
 * Solution 2
   * The computer may not be providing enough TERM power on the SCSI bus. Measure voltage on the PWR_ON header. If it measures below 4V try supplying external power through the berg connector on the BlueSCSI.
 
+## [Mac] LED flashes on the Pico and flashing question mark is on the screen.
+This usually indicates you have an image that does not have an operating system on it, or you are using an image meant only for an emulator. 
+* Solution 1
+  * Use a pre-made image, pre-made blank, or Disk Jockey to create your image. This will ensure it's a drive image.
+
 ## scsi_accel_rp2040_finishRead timeout
 
 Your SD Card may be too old/slow to keep up with your SCSI bus. Try a newer, higher rated SD card. Format with [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) Chose the "Overwrite format" option.
