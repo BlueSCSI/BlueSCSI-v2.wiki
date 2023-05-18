@@ -21,6 +21,12 @@ You can remove any loaded ROM drives from the BlueSCSI and erase the Pico's memo
 2. Insert the SD card into the BlueSCSI v2 and connect a USB cable to provide power. 
 3. The Pico's LED will briefly flash, the `log.txt` on the SD card will be updated with the line `Cleared ROM drive`. In addition, the ROM Drive section of the log will display `ROM drive image not detected`.
 
+### Creating a ROM Drive file using Disk Jockey (Mac)
+You can create a ROM Drive using [Disk Jockey](https://diskjockey.onegeekarmy.eu/) version 2.5.2 or later (currently this feature only on the Mac version). 
+
+1. Open Disk Jockey, while creating a standard HD image be sure to select the "Also include ROM drive" checkbox. This will create an HD image file and a ROM drive file titled `HD0.rom`. You can ignore the HD image file if you don't need one. 
+2. The ROM drive includes the Apple CD-ROM v.5.3.1 extension, the BlueSCSI SD Transfer utility, and the SCSI Director Pro 4.0 application.
+
 ### Creating an unformatted ROM Drive file via Terminal
 These steps will instruct you on how to create an empty, unformatted ROM file via the Terminal on MacOS. 
 
@@ -31,7 +37,7 @@ These steps will instruct you on how to create an empty, unformatted ROM file vi
 
 **NOTE**: Some emulators (like the Macintosh emulator Mini vMac or Basilisk II) may not format the `.hda` file in a way that can be used on a real vintage Macintosh. However, you can [download](https://mega.nz/folder/A6JgxSgC#TtGXqkmvvGmXP-AYqNYUnA) a pre-formatted ROM drive image for System 6 or System 7 and use an emulator to write files to it before you flash it to the Pico's memory.
 
-### Preparing an unformatted ROM Drive for vintage Macintosh systems
+#### Preparing an unformatted ROM Drive for vintage Macintosh systems
 The following steps were tested with System 7.1 on a Macintosh LC, it assumes you have a bootable Macintosh disk on your BlueSCSI already and the Apple SC HD disk utility.
 
 1. Create or download an unformatted ROM file. Copy the file to your SD card using a free SCSI ID, for example `HD20_512 ROMunformatted.hda`
@@ -43,8 +49,3 @@ The following steps were tested with System 7.1 on a Macintosh LC, it assumes yo
 
 **NOTE**: Some odd behavior with System 6 and 7 have been observed once a `.HDA` file has been made a ROM and flashed onto the Pico. For example, a ROM Drive image formatted using Apple SC HD (v7.1) on System 7.1 will not work or mount with System 6.0.8. In addition, a ROM drive image formatted using System 6.0.8's built in erase disk function will not work on System 7.1. Opening the drive under System 7.1 will generate -127 errors and eject the disk from the system. We recommend [using](https://mega.nz/folder/A6JgxSgC#TtGXqkmvvGmXP-AYqNYUnA) an already formatted ROM file for your Macintosh system and being aware of these issues.
 
-### Creating a ROM Drive file using Disk Jockey (Mac)
-You can create a ROM Drive using [Disk Jockey](https://diskjockey.onegeekarmy.eu/) version 2.5.2 or later (currently this feature only on the Mac version). 
-
-1. Open Disk Jockey, while creating a standard HD image be sure to select the "Also include ROM drive" checkbox. This will create an HD image file and a ROM drive file titled `HD0.rom`. You can ignore the HD image file if you don't need one. 
-2. The ROM drive includes the Apple CD-ROM v.5.3.1 extension, the BlueSCSI SD Transfer utility, and the SCSI Director Pro 4.0 application.
