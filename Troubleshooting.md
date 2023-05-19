@@ -32,6 +32,8 @@ The status LED on the Pico flashes 5 times even though a card is inserted.
 The status LED on the Pico flashes 3 times indicating there are no valid images found.
 * Solution 1
   * Verify you are using the correct naming for images. See the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page for proper naming.
+* Solution 2
+  * Check soldering to pins on the SD card socket. JLPCB and other board producers are known to sometimes be a bit lax on their quality control. 
 
 ## The external activity LED does not light up
 When the computer accesses the emulated disk drive, the activity LED remains dark
