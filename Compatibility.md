@@ -62,6 +62,8 @@ HP Apollo 9000/735 PA-RISC Workstation
 
 DEC Alpha PWS a-series, later revision (MiataGL) with onboard QLogic 1040 controller (tested in SRM)
 
+DEC AlphaServer 800, tested Windows NT 4 aswell as OpenVMS 8.4
+
 ## Amiga
 
 ### Working
