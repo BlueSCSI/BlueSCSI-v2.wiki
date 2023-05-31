@@ -95,6 +95,19 @@ Version=1.0
 SectorsPerTrack=32
 HeadsPerCylinder=1
 
+Amiga 500 Boil 3 Kickstart 1.3 & 3.2
+[SCSI]
+System="Generic"
+Quirks=0 ; Standard
+EnableSCSI2=0 ; Off
+PrefetchBytes=0
+[SCSI0]
+Vendor=Blue
+Product=Bluedrive
+Version=1.0
+SectorsPerTrack=32
+HeadsPerCylinder=1
+
 ## NeXT
 
 ### Working
