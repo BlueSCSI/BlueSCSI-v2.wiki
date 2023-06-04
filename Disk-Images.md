@@ -1,16 +1,16 @@
 ## Macintosh
 
-There are two types of images you'll come across on the internet. **Drive** and **Volume**. Only Drive images will work with a BlueSCSI.
+There are two types of images you'll come across on the internet. **Device** and **Volume**. Only Drive images will work with a BlueSCSI.
 
-### Drive Image
+### Device Image
 
-Drive images are byte for byte what is on a real SCSI hard drive. They contain a Partition Map, SCSI Driver, and one or many HFS partitions. 
+Device images are byte for byte what is on a real SCSI hard drive. They contain a Partition Map, SCSI Driver, and one or many HFS partitions. 
 
 These images are what you use in a BlueSCSI. 
 
 You can find pre-made blanks & pre-made installed on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page - or use [Disk Jockey](https://diskjockey.onegeekarmy.eu/) to create them.
 
-They will work in emulators such as Basilisk ii, MAME, and Sheep Shaver. Note: Just because an image boots in a supported emulator does not mean it's a Drive image.
+They will work in emulators such as Basilisk II, MAME, and Sheep Shaver. Note: Just because an image boots in a supported emulator does not mean it's a Device image.
 
 ### Volume Image
 
