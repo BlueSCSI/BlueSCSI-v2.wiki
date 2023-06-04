@@ -1,6 +1,6 @@
 ## Macintosh
 
-There are two types of images you'll come across on the internet. **Device** and **Volume**. Only Drive images will work with a BlueSCSI.
+There are two types of images you'll come across on the internet. **Device** and **Volume**. Only Device images will work with a BlueSCSI.
 
 ### Device Image
 
