@@ -45,7 +45,7 @@ If you'd like a video walk through of these steps here are a few:
 * [Getting your BlueSCSI working on your classic Mac is WAY easier than you think (Rons Computer Videos)](https://www.youtube.com/watch?v=szXAcwyee9g)
 * [Tutorial - SD Card Prep BlueSCSI (GeekyBit)](https://youtu.be/WuXM1oGt8cE)
 * [Tutorial - Blank Image BlueSCSI (GeekyBit)](https://youtu.be/2O-2HR9pJlI)
-
+* [Giving a Mac Plus a hard drive with Disk Jockey and BlueSCSI (One Geek Army)](https://youtu.be/iYZ_fzYy1yY)
 #### Bad 
 
 `HD99_712 foo bar fizz buzz buzz buzz foo bar fizz buzz bang.hda` Over 64 chars and invalid SCSI/LUN/Block size
