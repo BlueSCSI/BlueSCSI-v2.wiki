@@ -23,12 +23,12 @@ REASSIGN BLOCKS | 07h | Optional | 9.2.10 | N | N | Y
 WRITE LONG | 3Fh | Optional | 9.2.23 | N | N | Y
 READ LONG | 3Eh | Optional | 9.2.9 | N | N | Y
 READ TOC | 43h | ? |   | N | N | Y
-GET EVENT STATUS NOTIFICATION | 4ah | ? |   | N | N | Y
+GET EVENT STATUS NOTIFICATION | 4Ah | ? |   | N | N | Y
 READ 16 | 88h | ? |   | N | N | Y
-WRITE 16 | 8ah | ? |   | N | N | Y
-VERIFY 16 | 8fh | ? |   | N | N | Y
+WRITE 16 | 8Ah | ? |   | N | N | Y
+VERIFY 16 | 8Fh | ? |   | N | N | Y
 SYNC CACHE 16 | 91h | ? |   | N | N | Y
-READ CAPACITY 16 | 9eh | ? |   | N | N | Y
+READ CAPACITY 16 | 9Eh | ? |   | N | N | Y
 REPORT LUNS | A0h | ? |   | N | N | Y
 RECEIVE DIAGNOSTICS RESULTS | 1Ch | Optional  | 8.2.13 | N | Y | N
 SEEK6 | 0Bh | Optional  | 9.2.15 | N | Y | N
