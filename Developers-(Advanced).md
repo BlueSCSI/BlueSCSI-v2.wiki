@@ -50,7 +50,7 @@ SEND DIAGNOSTIC | 1Dh | Mandatory | 8.2.15 | Y | Y | Y
 INQUIRY | 12h | Mandatory | 8.2.5 | Y | Y | Y
 READ6 | 08h | Mandatory | 9.2.5 | Y | Y | Y
 READ10 | 28h | Mandatory | 9.2.6 | Y | Y | Y
-READ CAPACITY | 28h | Mandatory | 9.2.7 | Y | Y | Y
+READ CAPACITY | 25h | Mandatory | 9.2.7 | Y | Y | Y
 REQUEST SENSE | 03h | Mandatory | 8.2.14 | Y | Y | Y
 TEST UNIT READY | 00h | Mandatory | 8.2.16 | Y | Y | Y
 MODE SELECT6 | 15h | Optional | 8.2.9 | Y | Y | Y
