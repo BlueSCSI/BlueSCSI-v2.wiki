@@ -61,3 +61,5 @@ VERIFY 16 | 8Fh | ? |   | N | N | Y
 SYNC CACHE 16 | 91h | ? |   | N | N | Y
 READ CAPACITY 16 | 9Eh | ? |   | N | N | Y
 REPORT LUNS | A0h | ? |   | N | N | Y
+SKIP READ | E8h | IBM proprietary, e.g. AS/400 | [IBM Enterprise Storage Server SCSI Command Reference](http://ps-2.kev009.com/rs6000/manuals/SAN/ESS/2105_Model_ExxFxx/ESS_SCSI_Command_Reference_ExxFxx_SC26-7297-01.PDF#page=86) | N | N | N
+SKIP WRITE | EAh | IBM proprietary, e.g. AS/400 | [IBM Enterprise Storage Server SCSI Command Reference](http://ps-2.kev009.com/rs6000/manuals/SAN/ESS/2105_Model_ExxFxx/ESS_SCSI_Command_Reference_ExxFxx_SC26-7297-01.PDF#page=87) | N | N | N
