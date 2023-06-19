@@ -1,7 +1,7 @@
 <a href="https://scsi.blue"><img src="https://scsi.blue/assets/bluescsi.45ffc49b.png" alt="BlueSCSI Logo" width="200"/></a>
 * [Home](/BlueSCSI/BlueSCSI-v2/wiki)
 * Getting Started
-  * [Build It Yourself](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Build-it-Yourself)
+  * [Build It Yourself](Build-it-Yourself)
   * [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage)
   * [**Trouble Shooting**](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting)
   * [Accessories](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Accessories)
