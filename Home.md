@@ -2,8 +2,6 @@ BlueSCSI is an open source, open hardware, and open design SCSI solution for vin
 
 Checkout the announcement at [https://bluescsi.com/v2](https://bluescsi.com/v2)
 
-Use the navigation on the right to find the docs.
-
 ## Looking for Support?
 
 * Try the [[Troubleshooting]] guide first.
