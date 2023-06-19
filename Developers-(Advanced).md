@@ -4,7 +4,7 @@ Connect the Pico via USB to your computer. Use a terminal program like [Terra Te
 
 ## List of SCSI Commands implemented
 
-I wrote this up quite a while ago, so may be outdated. Clause sections are in https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html
+I wrote this up quite a while ago, so may be outdated. Clause sections are in [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html](https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html)
 
 Command | OpCode | Type | Clause | BlueSCSI v1 | BlueSCSI v2 | PiSCSI
 -- | -- | -- | -- | -- | -- | --
