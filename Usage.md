@@ -56,11 +56,11 @@ If no image files are found, the green LED on the Pico module will pulse on and 
 
 Premade images are handy to just drop onto your SD card and go. Use [one of these methods](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)) on your modern machine to transfer files & software from places like the [Macintosh Garden](https://macintoshgarden.org) to your vintage mac.
 
-* A collection of blanks and premade images - https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg
+* A collection of blanks and premade images - [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg)
 
-* Premade for PiSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - https://macintoshgarden.org/apps/piscsi-rascsi
+* Premade for PiSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - [https://macintoshgarden.org/apps/piscsi-rascsi](https://macintoshgarden.org/apps/piscsi-rascsi)
 
-* A nice image that works with the **Mac Plus** with 1000 apps/games - https://archive.org/details/macpack-20211212
+* A nice image that works with the **Mac Plus** with 1000 apps/games - [https://archive.org/details/macpack-20211212](https://archive.org/details/macpack-20211212)
 
 * Create your own custom disk images with [Disk Jockey](https://bluescsi.onegeekarmy.eu/diskjockey/)
 
