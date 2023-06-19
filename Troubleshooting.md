@@ -1,10 +1,10 @@
 # What to try first:
 
-* Check for any known issues or gotchas on the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page.
+* Check for any known issues or gotchas on the [[Compatibility]] page.
 * Format with [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) Chose the "Overwrite format" option.
 * Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases)
 * Power the device via USB.
-* Use only ONE image on the SD card, Use one from the Mega drive under the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
+* Use only ONE image on the SD card, Use one from the Mega drive under the [[Usage]] page.
 * Remove all other SCSI devices on the chain.
 * Try a different SD card (different brand)
 * Review your [board jumpers and config](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
@@ -31,7 +31,7 @@ The status LED on the Pico flashes 5 times even though a card is inserted.
 ## No images found (LED Flashes 3x, repeating)
 The status LED on the Pico flashes 3 times indicating there are no valid images found.
 * Solution 1
-  * Verify you are using the correct naming for images. See the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page for proper naming.
+  * Verify you are using the correct naming for images. See the [[Usage]] page for proper naming.
 * Solution 2
   * Check soldering to pins on the SD card socket. JLPCB and other board producers are known to sometimes be a bit lax on their quality control. 
 
