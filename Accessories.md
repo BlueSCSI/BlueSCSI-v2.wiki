@@ -4,7 +4,7 @@
 
 * [Nice option from PotatoFi](https://www.printables.com/model/436327-bluescsi-v2-hard-drive-bay-bracket)
 * [Front plate for PowerMac 9600 by Action Retro](https://www.thingiverse.com/thing:5904294)
-* [Stock](https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware/Desktop_50_Pin/PrintedBracket_
+* [Stock](https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware/Desktop_50_Pin/PrintedBracket)
 
 ## DB25
 
