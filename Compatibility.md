@@ -2,7 +2,7 @@ We expect compatibility to be very universal - as you test, please add any machi
 
 ## Macintosh
 
-See the speed of your Macintosh's bus here https://support.apple.com/kb/TA29470?locale=en_US
+See the speed of your Macintosh's bus [here](https://support.apple.com/kb/TA29470?locale=en_US)
 
 ### Working
 
@@ -35,11 +35,12 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 > Among the Power Macintosh series, the 7300, 7500, 7600, 8100, 8500, 8600, 9500, and 9600 all have 5 MBps narrow SCSI-2 on their external bus and a second internal bus (with no external connector) that runs Fast SCSI at 10 MBps
 
-http://chrislawson.net/writing/macdaniel/2k1120cl.shtml
+[http://chrislawson.net/writing/macdaniel/2k1120cl.shtml](http://chrislawson.net/writing/macdaniel/2k1120cl.shtml)
 
 ## Apple II
 
 ### Working
+
 Apple IIGS - RAMFast Rev C SCSI Card, Apple Hi-Speed SCSI Card, CMS II SCSI Card, GG Labs SCSI Card
 
 ## SGI
@@ -69,7 +70,7 @@ DEC AlphaServer 800, tested Windows NT 4 aswell as OpenVMS 8.4
 ### Working
 
 Amiga 3000 - Motherboard SCSI
-1. Set EnableSCSI2=0 in `bluescsi.ini`
+1. Set `EnableSCSI2=0` in `bluescsi.ini`
 2. If BlueSCSI is not your lowest ID drive, boot from another disk to HDToolBox and save config. After that the Amiga will find it on boot.
 3. Download [SCSI-Prefs](http://m68k.aminet.net/package/disk/misc/SCSI-Prefs) and enable Synchronous Transfer. You need a clock battery to save settings. 
 
@@ -78,11 +79,12 @@ Commodore CDTV (Original or Matze clone SCSI card) - Same as 1&2 for Amiga 3000.
 Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
 - Use RDBFlags on Aminet to set synchronous mode for a speed boost. Do not use the P5 tools as they do not understand large disks.
 Example: RDBFlags Device cybscsi.device UNIT 1 SYNC
-- Set your Mask in HDToolBox to 0xFFFFFFFE. This is not the default setting.
+- Set your Mask in HDToolBox to `0xFFFFFFFE`. This is not the default setting.
 
 Amiga 500 GVP HD8
 
 Amiga 500 A590 Rom V.7 Kickstart 1.3 & 3.2
+```ini
 [SCSI]
 System="Generic"
 Quirks=0 ; Standard
@@ -94,8 +96,11 @@ Product=Bluedrive
 Version=1.0
 SectorsPerTrack=32
 HeadsPerCylinder=1
+```
 
 Amiga 500 Boil 3 Kickstart 1.3 & 3.2
+
+```ini
 [SCSI]
 System="Generic"
 Quirks=0 ; Standard
@@ -107,6 +112,7 @@ Product=Bluedrive
 Version=1.0
 SectorsPerTrack=32
 HeadsPerCylinder=1
+```
 
 ## NeXT
 
@@ -123,6 +129,7 @@ NeXTStep 3.3 required some physical geometry to be set. For example if you had a
 SectorsPerTrack=139
 HeadsPerCylinder=4
 ```
+
 25MHz 68040 NeXTStation Color
 
 ## Acorn 
@@ -131,7 +138,7 @@ HeadsPerCylinder=4
 
 Acorn AKA31/AKA32, Power-Tec/AlSystems SCSI/1/2/3 v 2.01, Cumana 16bit, Cumana 16/32bit SCSI II, Morley 16bit uncached, Morley 16bit cached
 
-Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sorts of errors (not BlueSCSI-specific).
+Ensure `SCSIFSBuffers` is configured to 0 for Morley cards, or they throw all sorts of errors (not BlueSCSI specific).
 
 ## Samplers
 
@@ -140,14 +147,17 @@ Ensure SCSIFSBuffers is configured to 0 for Morley cards, or they throw all sort
 * EMU ESI-4000
 
 ## IBM PS/2
+
 ### Working
 
 IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/bus power. <br>
 
-<b>Please Note!</b> The boot drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. The <i>System Partition</i> on the boot drive appears to have some kind of check that makes the drive setup hardware specific. Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, <b>never ever</b> open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
+**Please Note!** The boot drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. The _System Partition_ on the boot drive appears to have some kind of check that makes the drive setup hardware specific. Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, **never ever** open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
 
-## PC Expansion Cards  
+## PC Expansion Cards 
+ 
 ### Working
+
 Adaptec AHA-2930CU 32-bit PCI card (term/bus power, tested in DOS, Win98SE, Win XP)<br>
 Future Domain TMC-850 8-bit ISA card (term/bus power, tested in DOS)<br>
 Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <sup>1</sup><br>
@@ -155,7 +165,9 @@ Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <s
 <sup>1</sup> Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
 
 ## X68000
+
 ### Working
+
 * Turn termination off on the board
 * Use the following `bluescsi.ini` file settings
 
