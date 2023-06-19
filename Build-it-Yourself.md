@@ -4,7 +4,7 @@ BlueSCSI v2 is based on surface mount components. We suggest having a board hous
 
 The gerbers listed in this repo are under a non-commercial license. Meaning you may build a few for yourself and your friends, but you may not build them for sale or put them on ebay.
 
-https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware
+[https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware](https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware)
 
 ## BOM
 
