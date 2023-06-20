@@ -8,7 +8,7 @@ See the speed of your Macintosh's bus [here](https://support.apple.com/kb/TA2947
 
 (not exhaustive, assume all work)
 
-SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, Quadra 700, Performa 575
+SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, IIcx, Quadra 700, Performa 575
 
 Power Macintosh 6100, 7300, 7600, 8100, 8500, 8600, 9600, G3
 
@@ -64,6 +64,8 @@ HP Apollo 9000/735 PA-RISC Workstation
 DEC Alpha PWS a-series, later revision (MiataGL) with onboard QLogic 1040 controller (tested in SRM)
 
 DEC AlphaServer 800, tested Windows NT 4 aswell as OpenVMS 8.4
+
+Compaq Alphaserver DS10 with OpenVMS 8.4
 
 ## Amiga
 
