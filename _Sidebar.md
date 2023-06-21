@@ -4,6 +4,7 @@
 * Getting Started
     * [Build It Yourself](Build-it-Yourself)
     * [Usage](Usage)
+    * [Images](BlueSCSI-Images)
     * [**Troubleshooting**](Troubleshooting)
     * [Accessories](Accessories)
     * [Performance](Performance)
