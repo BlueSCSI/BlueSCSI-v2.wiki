@@ -70,9 +70,13 @@ Need a good copy
 
 If you have other known good images that work with BlueSCSI please add them here!
 
+## Custom Disk Images with Disk Jockey
+
+[Disk Jockey](https://diskjockey.onegeekarmy.eu) is a free application for macOS and Windows that allows you to create disk images of any size. It can create simple disk images, and more complex ones with multiple partitions (HFS and ProDOS).
+
 ## Custom Disk Images (Advanced)
 
-This technique is useful when you would like a disk image larger than the pre-built images in the previous section.
+You can also create empty disk images on the command line.
 
 The following instructions demonstrates the process using [dd](https://ss64.com/osx/dd.html) on a modern Mac:
 
