@@ -17,7 +17,7 @@ If you are adding your own result to this page you MUST include the SD Card bran
 | Beige G3 | 8.1.4 | Sandisk Extreme Pro 64 GB UHS-3 | SCSI Dir 4 | 9.5 MB/s | 6.1 MB/s | Adaptec AVA-2906 PCI |
 | LC 475 | 7.3.5 | Sandisk Extreme Pro 64 GB UHS-3 | SCSI Dir 4 | 4.8 MB/s | 4.4 MB/s | Internal |
 | Performa 575 | 7.3.5 | Samsung Pro Endurance 256GB U3  | SCSI Dir 4 |  5.1 MB/s| 3.6MB/s | 5MB Bus, DB25 |
-| IIci | 7.3.5 | Sandisk Extreme Pro 64 GB UHS-3 | SCSI Dir 4 | 2.0 MB/s | 2.0 MB/s | Internal |
+| IIci | 7.3.5 | Sandisk Extreme Pro 64 GB UHS-3 | SCSI Dir 4 | 2.0 MB/s | 2.0 MB/s | Internal + cache card |
 | Quadra 700 | 7.3.5 | SanDisk Extreme 32GB A1  | SCSI Dir 4 | 4.3 MB/s | 4 MB/s | 5MB Bus, DB25 | 
 | PowerBook 180 | Mac OS 8 (driver only, not OS) | WD Purple 32GB UHS-1  | SCSI Dir 4 | 1.9 MB/s | 1.5 MB/s | Internal Narrow Bus | 
 | PowerBook 180 | Mac OS 7.5.3 | WD Purple 32GB UHS-1  | SCSI Dir 4 | 0.7 MB/s | 0.8 MB/s | Internal Narrow Bus | 
