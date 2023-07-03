@@ -23,7 +23,7 @@ You can find an `bluescsi.ini` file generator at [https://ini.bluescsi.com](http
 ### System
 
 Select a system preset to apply default settings
-Known systems: "Generic", "MacPlus", "MegaSTE"
+Known systems: "Generic", "MacPlus", "MegaSTE", "X68000"
 ```ini
 System="MacPlus"
 ```
