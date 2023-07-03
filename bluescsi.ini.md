@@ -108,6 +108,10 @@ How many sectors per track the disk has, default `63`.
 
 How many HeadsPerCylinder the disk has, default `255`.
 
+### BlockSize
+
+Set the blocksize for the drive. Defaults to 2048 for CD's and 512 for everything else. Normally not required.
+
 ### RightAlignStrings
 
 Right-align SCSI vendor / product strings, defaults on if `Quirks=1` (Apple), otherwise off.
@@ -133,6 +137,10 @@ Disable the ROM drive if it has been loaded to flash, default enabled. `1` to di
 Override ROM drive's SCSI ID, default `2`.
 
 ## Less common
+
+### DisableConfigHook
+
+Config Hooks can be provided to do some custom logic during device configuration. Currently the only one is run when Quirks is Apple to give the user guidance. You can skip these by setting your Quirks to Generic or completely skip them with `DisableConfigHook`.
 
 ### Type
 
