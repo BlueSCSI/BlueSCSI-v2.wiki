@@ -169,6 +169,7 @@ Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <s
 ## X68000
 
 ### Working
+For X68000 with SCSI interface
 
 * Turn termination off on the board
 * Use the following `bluescsi.ini` file settings
@@ -180,7 +181,7 @@ Quirks = 0
 EnableSCSI2 = 0
 MaxSyncSpeed = 5
 ```
-### For X68000 with SASI interface (original/ACE/PRO)
+For X68000 with SASI interface (original/ACE/PRO (centronics 50 pin connector marked as "HARD DISK"))
 
 * Turn termination off on the board
 * Install the SxSI bootloader (include in master disk V3)
