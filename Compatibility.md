@@ -8,7 +8,7 @@ See the speed of your Macintosh's bus [here](https://support.apple.com/kb/TA2947
 
 (not exhaustive, assume all work)
 
-SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, IIcx, Quadra 700, Performa 575
+SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, IIcx, Quadra 605, Quadra 700, Performa 575
 
 Power Macintosh 6100, 7300, 7600, 8100, 8500, 8600, 9600, G3
 
@@ -179,4 +179,19 @@ SelectionDelay = 0
 Quirks = 0
 EnableSCSI2 = 0
 MaxSyncSpeed = 5
+```
+### For X68000 with SASI interface (original/ACE/PRO)
+
+* Turn termination off on the board
+* Install the SxSI bootloader (include in master disk V3)
+* Use external power
+* Use the following `bluescsi.ini` file settings
+
+```ini
+[SCSI]
+SelectionDelay = 0
+Quirks = 0
+EnableSCSI2 = 0
+MaxSyncSpeed = 5
+EnableParity = 0
 ```
