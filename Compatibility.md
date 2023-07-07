@@ -176,10 +176,7 @@ For X68000 with SCSI interface
 
 ```ini
 [SCSI]
-SelectionDelay = 0
-Quirks = 0
-EnableSCSI2 = 0
-MaxSyncSpeed = 5
+System="X68000"
 ```
 For X68000 with SASI interface (original/ACE/PRO (centronics 50 pin connector marked as "HARD DISK"))
 
@@ -190,9 +187,6 @@ For X68000 with SASI interface (original/ACE/PRO (centronics 50 pin connector ma
 
 ```ini
 [SCSI]
-SelectionDelay = 0
-Quirks = 0
-EnableSCSI2 = 0
-MaxSyncSpeed = 5
+System="X68000"
 EnableParity = 0
 ```
