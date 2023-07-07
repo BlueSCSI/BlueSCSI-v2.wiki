@@ -89,7 +89,6 @@ Amiga 500 A590 Rom V.7 Kickstart 1.3 & 3.2
 ```ini
 [SCSI]
 System="Generic"
-Quirks=0 ; Standard
 EnableSCSI2=0 ; Off
 PrefetchBytes=0
 [SCSI0]
@@ -105,7 +104,6 @@ Amiga 500 Boil 3 Kickstart 1.3 & 3.2
 ```ini
 [SCSI]
 System="Generic"
-Quirks=0 ; Standard
 EnableSCSI2=0 ; Off
 PrefetchBytes=0
 [SCSI0]
