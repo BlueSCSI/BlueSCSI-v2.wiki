@@ -2,6 +2,24 @@
 
 Connect the Pico via USB to your computer. Use a terminal program like [Terra Term](https://ttssh2.osdn.jp/index.html.en) to view real time logs from the Pico. Note the first logs may go by faster than the USB Serial starts. You can start with the SD Card out then insert it to see the config log.
 
+## Setting up PicoProbe
+
+## Analyzing Crash
+
+`arm-none-eabi-addr2line` is needed and not installed by default on PlatformIO.
+ 
+```bash
+# Mac
+$ brew install gcc-arm-embedded
+```
+
+```
+# Usage:
+#    utils/analyze_crashlog.sh                # paste log to console, press ctrl-D to end
+#    utils/analyze_crashlog.sh log.txt        # read log from file
+#    utils/analyze_crashlog.sh log.txt path   # read log from file and find firmware at path
+```
+
 ## List of SCSI Commands implemented
 
 I wrote this up quite a while ago, so may be outdated. Clause sections are in [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html](https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html)
