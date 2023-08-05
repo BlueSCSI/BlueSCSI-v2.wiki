@@ -2,7 +2,7 @@
 
 BlueSCSI allows you to emulate at DaynaPORT SCSI network device using the Pico-W's WiFi interface. This feature is currently in beta.
 
-You will need a BlueSCSI with a Pico-W and to flash the beta WiFi firmware found here <coming>
+You will need a BlueSCSI with a Pico-W and to flash the beta WiFi firmware found here https://github.com/BlueSCSI/BlueSCSI-v2/pull/59
 
 Create a `bluescsi.ini` file in the root of the SD card
 
