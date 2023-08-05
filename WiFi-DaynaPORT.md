@@ -12,8 +12,9 @@ Put your WiFi Info:
 [SCSI]
 WiFiSSID=MyWiFi
 WiFiPassword=foobar123
-# Optional: If you have more than one BlueSCSI WiFi connected to the same network you will have to change your MAC address:
-WiFiMACAddress=01:23:45:67:89
+# Optional: If you have more than one BlueSCSI WiFi connected to 
+# the same network you will have to change your MAC address:
+# WiFiMACAddress=01:23:45:67:89 # Default is 00:80:19:C0:FF:EE
 ```
 
 To create the Network SCSI device create a file named `NE4.hda` - where the NE stands for Network and the number is the SCSI ID. Be sure to pick an unused SCSI ID.
