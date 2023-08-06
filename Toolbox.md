@@ -18,4 +18,4 @@ This utility allows you to select the next CD to be inserted when you eject the 
 
 ## WiFi Config (coming soon)
 
-Allows you to configure the WiFi interface.
+Allows you to configure the WiFi interface when using a Pico-W and DaynaPORT SCSI/Link emulation.
