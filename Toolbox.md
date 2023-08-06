@@ -6,11 +6,15 @@ BlueSCSI Toolbox is currently in **beta** and can be found here: https://github.
 
 ## Transfer Utility
 
-This utility allows you to transfer files from your SD card to and from your Mac.
+This utility allows you to transfer files from your SD card to and from your Mac. 
+
+* Create a folder on the root of the SD card called `shared`
+* Place files on the SD card here from your modern computer that you've downloaded from such sites as macintoshgarden.org
+* Use the Transfer Utility to copy them to your Vintage Computer.
 
 ## CD Switcher
 
-This utility allows you to select the next CD to be inserted when you eject the current CD.
+This utility allows you to select the next CD to be inserted when you eject the current CD. Place up to 100 images in a folder called `CDImages` in the root of your SD card.
 
 ## WiFi Config (coming soon)
 
