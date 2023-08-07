@@ -12,6 +12,9 @@ You can also upload files from your vintage Mac to your SD card to backup those 
 # Preparing your BlueSCSI
 <b>Caution!</b> This software is in beta. Backup your data before testing!!
 
-1. Grab the beta firmware [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases).
+To use the BlueSCSI Toolbox applications you'll need to first flash your BlueSCSI with the beta firmware. Then you can use the applications from the `BlueSCSI Toolbox Beta2.hda` file.
+
+1. Download the beta firmware from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases).
 2. Flash the firmware onto your BlueSCSI v2 by following [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
+3. Download the `BlueSCSI Toolbox Beta2.hda` file from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases). Rename the `.hda` file to include an unused SCSI ID and copy it to your BlueSCSI v2 SD card.
 
