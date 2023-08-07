@@ -35,7 +35,7 @@ These steps will instruct you on how to create an empty, unformatted ROM file vi
 3. Type `dd if=/dev/zero of=ROM.hda bs=1k count=1692` and press return to create a `ROM.hda` file in your Documents folder. 
 4. Please note, this `ROM.hda` file is blank! It must be formatted for your target system (like a vintage Macintosh) in order to use it properly. Use your vintage target system (or an emulator) to format the `.hda` file and copy any desired files onto the image before you flash the ROM drive image file to the Pico's memory.
 
-**NOTE**: Some emulators (like the Macintosh emulator Mini vMac or Basilisk II) may not format the `.hda` file in a way that can be used on a real vintage Macintosh. However, you can [download](https://mega.nz/folder/A6JgxSgC#TtGXqkmvvGmXP-AYqNYUnA) a pre-formatted ROM drive image for System 6 or System 7 and use an emulator to write files to it before you flash it to the Pico's memory.
+> **NOTE**: Some emulators (like the Macintosh emulator Mini vMac or Basilisk II) may not format the `.hda` file in a way that can be used on a real vintage Macintosh. However, you can [download](https://mega.nz/folder/A6JgxSgC#TtGXqkmvvGmXP-AYqNYUnA) a pre-formatted ROM drive image for System 6 or System 7 and use an emulator to write files to it before you flash it to the Pico's memory.
 
 #### Preparing an unformatted ROM Drive for vintage Macintosh systems
 The following steps were tested with System 7.1 on a Macintosh LC, it assumes you have a bootable Macintosh disk on your BlueSCSI already and the Apple SC HD disk utility.
