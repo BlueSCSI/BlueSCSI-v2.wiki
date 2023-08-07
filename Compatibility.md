@@ -35,7 +35,8 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 > Among the Power Macintosh series, the 7300, 7500, 7600, 8100, 8500, 8600, 9500, and 9600 all have 5 MBps narrow SCSI-2 on their external bus and a second internal bus (with no external connector) that runs Fast SCSI at 10 MBps
 
-[http://chrislawson.net/writing/macdaniel/2k1120cl.shtml](http://chrislawson.net/writing/macdaniel/2k1120cl.shtml)
+* [Mac SCSI Overview](http://chrislawson.net/writing/macdaniel/2k1120cl.shtml)
+* [Vintage Macintosh SCSI Data Transfer Rates](https://mac84.net/web/vintage-macintosh-scsi-data-transfer-rates/)
 
 ## Apple II
 
