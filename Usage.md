@@ -78,4 +78,4 @@ IMG5=/CDImages/MacBench 5.0 CD.toast
 IMG6=/CDImages/MacBench 4.0 CD.toast
 ```
 
-**Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry). You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/BlueSCSI-Toolbox-Apps) to switch CD images.
+> **Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry).<br>You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/BlueSCSI-Toolbox-Apps) to switch CD images.
