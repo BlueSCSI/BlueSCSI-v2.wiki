@@ -23,7 +23,7 @@ To use the BlueSCSI Toolbox applications you'll need to first flash your BlueSCS
 
 1. Download the beta firmware from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases).
 2. Flash the firmware onto your BlueSCSI v2 by following [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
-3. Download the `BlueSCSI Toolbox Beta2.hda` file from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases).
+3. Download the `BlueSCSI Toolbox Beta2.hda` file from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases). This contains both the `BlueSCSI SD Transfer` and `BlueSCSI CD Changer` applications, along with some other tools.
 
 ## Setting up your SD Card
 
