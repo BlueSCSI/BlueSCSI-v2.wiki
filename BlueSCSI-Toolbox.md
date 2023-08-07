@@ -35,7 +35,9 @@ You can use the Transfer Utility to <b>download</b> files from the `shared` dire
 3. Launch the SD Transfer application, the contents of the `shared` directory will be displayed.
 4. To <b>download</b> a file, select it from the list and choose the <b>Download</b> button.
 5. A progress bar will display the status of the download. When the file finishes transferring it can be found in the same folder as the SD Transfer application.
-6. You can also <b>upload</b>
+6. You can also <b>upload</b> a file from your vintage Mac to the `shared` directory on your SD card.
+
+> Note: If you upload a file that contains a resource fork to the SD card it will be lost. You can instead use a compression utility such as StuffIt Deluxe or DropStuff on the vintage Mac to compress the file and retain the resource fork.
 
 Note: 
 
