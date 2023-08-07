@@ -11,7 +11,7 @@ BlueSCSI allows you to emulate at DaynaPORT SCSI network device using the Pico-W
 
 1. Download the [beta firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/pull/59) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
 
-2. Create a new text file in the root of your SD card and name it **bluescsi.ini**
+2. Create a new text file in the root of your SD card and name it `bluescsi.ini`
 <br>Ensure the file extension is .ini and not .txt or anything else.
 
 3. Open this text file and enter the text shown below.
@@ -28,7 +28,7 @@ WiFiPassword=pass123
 # WiFiMACAddress=01:23:45:67:89 # Default is 00:80:19:C0:FF:EE
 ```
 
-4. Create another new text file and rename it to **NE4.hda**
+4. Create another new text file and rename it to `NE4.hda`
 <br>The ‘NE4’ stands for network and the SCSI ID (4 is used in this example). Be sure to choose an unused SCSI ID! This will reserve the SCSI ID and allow the WiFi DaynaPORT feature to work. 
 
 ## Software Configuration
