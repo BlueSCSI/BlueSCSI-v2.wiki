@@ -41,10 +41,11 @@ You’ll need **MacTCP** or **Open Transport** installed on your Mac so you can 
 ## Using MacTCP
 
 1. Load [this .HDA image](https://mega.nz/file/4kpDkQAb#-EEw3HZRrHOgDmK9qKRrM-zrh9OIg55gXgQn6T_JCXM) to your BlueSCSI, it has the following software installers:
-> * MacTCP 2.1
-> * DaynaPORT Drivers
-> * MacTCP Ping
-> * Various other Internet utilities
+
+ * MacTCP 2.1
+ * DaynaPORT Drivers
+ * MacTCP Ping
+ * Various other Internet utilities
 
 2. Install MacTCP 2.1 by dragging it to the System Folder in System 6. For System 7, drag it into the Control Panels folder. Restart your Mac.
 
