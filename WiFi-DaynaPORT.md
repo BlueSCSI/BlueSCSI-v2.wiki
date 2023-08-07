@@ -33,7 +33,9 @@ WiFiPassword=pass123
 
 ## Software Configuration
 
-You’ll need **MacTCP** or **Open Transport** installed on your Mac so you can connect to the internet. MacTCP will work on System 6 or System 7. Open Transport will work on System 7 or later. Open Transport gives you the option of configuring your IP address via DHCP. If you install Open Transport it will often disable MacTCP.
+You’ll need **MacTCP** or **Open Transport** installed on your Mac so you can connect to the internet.
+
+<br>MacTCP will work on System 6 or System 7. Open Transport will work on System 7 or later. Open Transport gives you the option of configuring your IP address via DHCP. If you install Open Transport it will often disable MacTCP.
 
 > Note: Open Transport was included by default in System 7.5.2 and later. You can install Open Transport manually on System 7.1 on Macs with a Motorola 68030 CPU or better and 5 MB of RAM. Version 1.1.2 or 1.3 of Open Transport are strongly recommended for this guide.
 
