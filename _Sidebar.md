@@ -15,7 +15,7 @@
     * [Updating Firmware](Updating-Firmware)
     * [Image Sets](Image-Sets)
     * [Transferring Files](Transferring-Files)
-    * [BlueSCSI Toolbox]
+    * [BlueSCSI Toolbox](https://github.com/erichelgeson/BlueSCSI-Toolbox )
     * [WiFi DaynaPORT](WiFi-DaynaPORT)
 * Developers
     * [Developer Notes](Developers-(Advanced))
