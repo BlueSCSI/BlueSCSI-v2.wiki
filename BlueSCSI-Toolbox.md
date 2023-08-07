@@ -11,7 +11,7 @@ As the name suggests, the BlueSCSI SD Transfer Utility allows you to place those
 You can also upload files from your vintage Mac to your SD card to backup those Claris documents or QuickTake images from the 90's.
 
 # About the CD Changer application
-<img src="http://mac84.net/images/bluescsi/CD_Changer_App.png" width=50% height=50%>
+<img src="http://mac84.net/images/bluescsi/CD_Changer_App.png" width=30% height=30%>
 
 The CD Changer application solves the problem of having to restart or shutdown your Macintosh every time you want to mount a different CD from an `.iso` or `.toast` disc image. It lets you place dozens of CDs in a special folder in the root of your SD card and use the CD Changer application to choose which disc to mount after the current disc is ejected.
 
