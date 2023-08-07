@@ -52,11 +52,11 @@ You’ll need **MacTCP** or **Open Transport** installed on your Mac so you can 
 
 3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. Restart your Mac.
 
-> Note: If you use the ‘Easy Install’ option the installer may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Open Transport or Apple networking software.
+> Note: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
 
 4. Now we’ll configure MacTCP. Open MacTCP and select “Ethernet Built-In”.
 
-You will need to set up a static IP of your wireless network. For example, my router is at 192.168.1.1. I chose a static IP of 192.168.3.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to check one as default.
+You will need to set up a static IP of your wireless network. For example, my router is at 192.168.1.1. I chose a static IP of 192.168.3.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to select one as default option.
 
 5. Now open MacTCP and try to ping `1.1.1.1` - if you get a success back, your vintage Mac is now online!
 
