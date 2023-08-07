@@ -15,7 +15,7 @@
     * [Updating Firmware](Updating-Firmware)
     * [Image Sets](Image-Sets)
     * [Transferring Files](Transferring-Files)
-    * [WiFi-DaynaPORT](WiFi-DaynaPORT)
+    * [WiFi DaynaPORT](WiFi-DaynaPORT)
 * Developers
     * [Developer Notes](Developers-(Advanced))
     * [bluescsi.ini](bluescsi.ini)
