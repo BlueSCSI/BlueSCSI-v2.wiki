@@ -28,10 +28,16 @@ To use the BlueSCSI Toolbox applications you'll need to first flash your BlueSCS
 5. Create a new folder titles `CDImages` in the root directory of your SD card. This will be used for the CD Changer application.
 
 # Using the Transfer Utility
-You can use the Transfer Utility to download files from the `shared` directory of your SD card to your vintage Macintosh.
+You can use the Transfer Utility to <b>download</b> files from the `shared` directory of your SD card to your vintage Macintosh. Use your modern computer to put files in the `shared` directory of the SD card. You can also <b>upload</b> files from your vintage Macintosh to the `shared` directory in the SD card.
 
 1. Ensure you have created the `shared` folder and have placed it in the root directory of your SD card.
-2. Launch the SD Transfer application.
+2. Boot your vintage Macintosh with a BlueSCSI v2 connected.
+3. Launch the SD Transfer application, the contents of the `shared` directory will be displayed.
+4. To <b>download</b> a file, select it from the list and choose the <b>Download</b> button.
+5. A progress bar will display the status of the download. When the file finishes transferring it can be found in the same folder as the SD Transfer application.
+6. You can also <b>upload</b>
+
+Note: 
 
 # Using the CD Changer
 The CD Changer application works by swapping out a mounted CD image with another CD image from the `CDImages` folder on your SD card.
