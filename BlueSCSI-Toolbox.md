@@ -16,22 +16,16 @@ The CD Changer application solves the problem of having to restart or shutdown y
 
 This lets you easily browse through multiple shareware CDs, play games or run applications that require multiple discs, or just keep a few handy disc images on standby.
 
-## Preparing your BlueSCSI
-<b>Caution!</b> This software is in beta. Backup your data before testing!!
+## Preparing your BlueSCSI and SD card
+<b><i>Caution!</i> This software is in beta. Backup your data before testing!!</b>
 
-To use the BlueSCSI Toolbox applications you'll need to first flash your BlueSCSI with the beta firmware. Then you can use the applications from the `BlueSCSI Toolbox Beta2.hda` file.
+To use the BlueSCSI Toolbox applications you'll need to first flash your BlueSCSI with the beta firmware. Your SD card also needs to have special folders created in order to work with these Toolbox applications. Once you've done that you can use the applications from the `BlueSCSI Toolbox Beta2.hda` file.
 
 1. Download the beta firmware from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases).
 2. Flash the firmware onto your BlueSCSI v2 by following [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
 3. Download the `BlueSCSI Toolbox Beta2.hda` file from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases). This contains both the `BlueSCSI SD Transfer` and `BlueSCSI CD Changer` applications, along with some other tools.
-
-## Setting up your SD Card
-
-Your SD card needs to have special folders created in order to work with the Toolbox applications.
-
-1. Create a new folder titled `shared` in the root directory of your SD card. This will be used for the Transfer Utility.
-
-2. Create a new folder titles `CDImages` in the root directory of your SD card. This will be used for the CD Changer application.
+4. Create a new folder titled `shared` in the root directory of your SD card. This will be used for the Transfer Utility.
+5. Create a new folder titles `CDImages` in the root directory of your SD card. This will be used for the CD Changer application.
 
 # Using the Transfer Utility
 You can use the Transfer Utility to download files from the `shared` directory of your SD card to your vintage Macintosh.
