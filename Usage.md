@@ -1,6 +1,6 @@
 Hard Disk image files are placed in the root directory of a `exFAT` (preferred, allows larger drive images) or `FAT32` formatted SD card . Use a premade or blank disk below. You can have up to 7 image files on one BlueSCSI.
 
-Note: BlueSCSI images are compatible with the [PiSCSI](https://piscsi.com) and Basilisk II emulator.
+> **Note**:  BlueSCSI images are compatible with the [PiSCSI](https://piscsi.com) and Basilisk II emulator.
 
 The naming convention is as follows (file name max 64 characters). Note you may use multiple images at a time with different SCSI ID's.
 
