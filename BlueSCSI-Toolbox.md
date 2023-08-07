@@ -1,0 +1,14 @@
+# Introducing the BlueSCSI Toolbox (Beta!)
+A set of 68k apps for Macintosh computers, including the BlueSCSI Transfer Utility and the BlueSCSI CD Changer.
+
+![BlueSCSI-Transfer-Window](https://github.com/erichelgeson/BlueSCSI-Toolbox/raw/main/images/screenshot.png)
+
+The BlueSCSI Transfer Utility solves an all too common problem - how do you get files from the Macintosh Garden or anywhere to your vintage Mac? Not everyone has a bridge machine, a network card, the ability to write disks, or the know how to get an emulator setup. They just want their Mac to work! We want to make the process of getting Oregon Trail onto your Mac Plus, or Open Transport to your Quadra as easy as drag and drop.
+
+As the name suggests, the BlueSCSI SD Transfer Utility allows you to place those files you download on your modern computer directly on the SD card in a shared directory. Once you boot up the vintage Mac you can then download files from the SD card to your Mac. We'll even try to fix the file type and creator for you.
+
+You can also upload files from your vintage Mac to your SD card to backup those Claris documents or QuickTake images from the 90's.
+
+# Preparing your BlueSCSI
+<br>Caution!</b> This software is in beta. Backup your data before testing!
+
