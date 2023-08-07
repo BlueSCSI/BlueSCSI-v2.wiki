@@ -9,12 +9,26 @@ As the name suggests, the BlueSCSI SD Transfer Utility allows you to place those
 
 You can also upload files from your vintage Mac to your SD card to backup those Claris documents or QuickTake images from the 90's.
 
-# Preparing your BlueSCSI
+## Preparing your BlueSCSI
 <b>Caution!</b> This software is in beta. Backup your data before testing!!
 
 To use the BlueSCSI Toolbox applications you'll need to first flash your BlueSCSI with the beta firmware. Then you can use the applications from the `BlueSCSI Toolbox Beta2.hda` file.
 
 1. Download the beta firmware from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases).
 2. Flash the firmware onto your BlueSCSI v2 by following [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
-3. Download the `BlueSCSI Toolbox Beta2.hda` file from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases). Rename the `.hda` file to include an unused SCSI ID and copy it to your BlueSCSI v2 SD card.
+3. Download the `BlueSCSI Toolbox Beta2.hda` file from [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases).
+
+## Setting up your SD Card
+
+Your SD card needs to have special folders created in order to work with the Toolbox applications.
+
+1. Create a new folder titled `shared` in the root directory of your SD card. This will be used for the Transfer Utility.
+
+2. Create a new folder titles `CDImages` in the root directory of your SD card. This will be used for the CD Changer application.
+
+# Using the Transfer Utility
+This section will show you how to use the Transfer Utility.
+
+# Using the CD Changer
+This section will show you how to use the CD Changer application.
 
