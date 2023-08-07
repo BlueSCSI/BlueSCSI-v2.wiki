@@ -13,7 +13,7 @@ You can also upload files from your vintage Mac to your SD card to backup those 
 # About the CD Changer application
 <img src="http://mac84.net/images/bluescsi/CD_Changer_App.png" width=30% height=30%>
 <br><br>
-The CD Changer application solves the problem of having to restart or shutdown your Macintosh every time you want to mount a different CD from an `.iso` or `.toast` disc image. It lets you place dozens of CDs in a special folder in the root of your SD card and use the CD Changer application to choose which disc to mount after the current disc is ejected.
+The CD Changer application solves the problem of having to restart or shutdown your Macintosh every time you want to mount a different CD from an .iso file. It lets you place dozens of CDs in a special folder in the root of your SD card and use the CD Changer application to choose which disc to mount after the current disc is ejected.
 <br><br>
 This lets you easily browse through multiple shareware CDs, play games or run applications that require multiple discs, or just keep a few handy disc images on standby.
 
