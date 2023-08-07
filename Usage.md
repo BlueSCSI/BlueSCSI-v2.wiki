@@ -32,11 +32,11 @@ Sector size. Optional - only set if you need to change. Defaults to `512` if uns
 
 `HD10_512.hda` - Hard Disk at SCSI ID 1, LUN 0, sector size of 512.
 
-`HD6 - System 7 Quada 700.hda` - CD at ID 6, LUN 0, and 512 sector size.
+`HD6 - System 7 Quada 700.hda` - CD at SCSI ID 6, LUN 0, and 512 sector size.
 
 `HD50_512 System 6.0.8L LC.hda` - Hard Disk at SCSI ID 5, LUN 0, sector size of 512. Text between block size and .hda is ignored.
 
-`CD3 Myst.iso` - CD at ID 3.
+`CD3 Myst.iso` - CD at SCSI ID 3.
 
 ### Video Tutorials
 
