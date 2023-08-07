@@ -2,9 +2,9 @@ The `bluescsi.ini` file is for setting advanced configuration.
 
 If your system requires specific settings you can find notes on the [[Compatibility]] page.
 
-**NOTE**: Most users will NOT need to create this file, **and should not unless you have a reason to**.
-
 You can find an `bluescsi.ini` file generator at [https://ini.bluescsi.com](https://ini.bluescsi.com)
+
+> `**NOTE**: Most users will NOT need to create this file, **and should not unless you have a reason to**.`
 
 # Options
 
