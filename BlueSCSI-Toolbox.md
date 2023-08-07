@@ -34,10 +34,15 @@ Your SD card needs to have special folders created in order to work with the Too
 2. Create a new folder titles `CDImages` in the root directory of your SD card. This will be used for the CD Changer application.
 
 # Using the Transfer Utility
-This section will show you how to use the Transfer Utility.
+You can use the Transfer Utility to download files from the `shared` directory of your SD card to your vintage Macintosh.
+
+1. Ensure you have created the `shared` folder and have placed it in the root directory of your SD card.
+2. Launch the SD Transfer application.
 
 # Using the CD Changer
+The CD Changer application works by swapping out a mounted CD image with another CD image from the `CDImages` folder on your SD card.
 
-1. You must have an initial CD set to be mounted with your BlueSCSI in the root directory of your SD card. For example `MacAddict_48.iso` should be in the root directory of your SD card. This disc image should <b>not</b> be in the `CDImages` folder. 
+1. Ensure you have created the `CDImages` folder and have placed it in the root directory of your SD card.
+2. You must have an initial CD set to be mounted with your BlueSCSI in the root directory of your SD card. For example `MacAddict_48.iso` should be in the root directory of your SD card. This disc image should <b>not</b> be in the `CDImages` folder. 
 > Note: In rare cases, some initial CD images may cause the CD Changer application to not work properly. Try choosing another initial CD image and try again.
 
