@@ -10,7 +10,8 @@ As the name suggests, the BlueSCSI SD Transfer Utility allows you to place those
 You can also upload files from your vintage Mac to your SD card to backup those Claris documents or QuickTake images from the 90's.
 
 # Preparing your BlueSCSI
-<br>Caution!</b> This software is in beta. Backup your data before testing!
+<b>Caution!</b> This software is in beta. Backup your data before testing!!
 
-Grab the beta firmware here.
+1. Grab the beta firmware [here](https://github.com/erichelgeson/BlueSCSI-Toolbox/releases).
+2. Flash the firmware onto your BlueSCSI v2 by following [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
 
