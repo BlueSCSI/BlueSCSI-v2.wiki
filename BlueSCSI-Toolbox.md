@@ -16,7 +16,7 @@ The CD Changer application solves the problem of having to restart or shutdown y
 
 This lets you easily browse through multiple shareware CDs, play games or run applications that require multiple discs, or just keep a few handy disc images on standby.
 
-## Preparing your BlueSCSI and SD card
+# Preparing your BlueSCSI and SD card for the BlueSCSI Toolbox applications
 <b><i>Caution!</i> This software is in beta. Backup your data before testing!!</b>
 
 To use the BlueSCSI Toolbox applications you'll need to first flash your BlueSCSI with the beta firmware. Your SD card also needs to have special folders created in order to work with these Toolbox applications. Once you've done that you can use the applications from the `BlueSCSI Toolbox Beta2.hda` file.
