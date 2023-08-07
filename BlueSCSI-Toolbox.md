@@ -2,7 +2,7 @@
 A set of 68k apps for Macintosh computers, including the BlueSCSI <b>Transfer Utility</b> and <b>CD Changer</b>.
 
 # About the Transfer Utility
-![BlueSCSI-Transfer-Window](https://github.com/erichelgeson/BlueSCSI-Toolbox/raw/main/images/screenshot.png)
+![BlueSCSI-Transfer-Utility](https://github.com/erichelgeson/BlueSCSI-Toolbox/raw/main/images/screenshot.png)
 
 The BlueSCSI Transfer Utility solves an all too common problem - how do you get files from the Macintosh Garden or anywhere to your vintage Mac? Not everyone has a bridge machine, a network card, the ability to write disks, or the know how to get an emulator setup. They just want their Mac to work! We want to make the process of getting Oregon Trail onto your Mac Plus, or Open Transport to your Quadra as easy as drag and drop.
 
@@ -11,6 +11,7 @@ As the name suggests, the BlueSCSI SD Transfer Utility allows you to place those
 You can also upload files from your vintage Mac to your SD card to backup those Claris documents or QuickTake images from the 90's.
 
 # About the CD Changer application
+<img src="http://mac84.net/images/bluescsi/CD_Changer_App.png" width=50% height=50%>
 
 The CD Changer application solves the problem of having to restart or shutdown your Macintosh every time you want to mount a different CD from an `.iso` or `.toast` disc image. It lets you place dozens of CDs in a special folder in the root of your SD card and use the CD Changer application to choose which disc to mount after the current disc is ejected.
 
