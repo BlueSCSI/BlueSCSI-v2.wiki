@@ -48,3 +48,7 @@ The CD Changer application works by swapping out a mounted CD image with another
 2. You must have an initial CD set to be mounted with your BlueSCSI in the root directory of your SD card. For example `MacAddict_48.iso` should be in the root directory of your SD card. This disc image should <b>not</b> be in the `CDImages` folder. 
 > Note: In rare cases, some initial CD images may cause the CD Changer application to not work properly. Try choosing another initial CD image and try again.
 
+> Limitations:
+> * A limit of 100 disc image files can be placed in the `CDImages` folder. We hope to bump this to 255 in the future.
+> * The directory and file name of the CD image must be less than 64 characters. We hope to bump this to 128 in the future.
+
