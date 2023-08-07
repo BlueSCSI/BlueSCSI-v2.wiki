@@ -1,5 +1,5 @@
 # Introducing the BlueSCSI Toolbox (Beta!)
-A set of 68k apps for Macintosh computers, including the BlueSCSI Transfer Utility and the BlueSCSI CD Changer.
+A set of 68k apps for Macintosh computers, including the BlueSCSI Transfer Utility and CD Changer.
 
 ![BlueSCSI-Transfer-Window](https://github.com/erichelgeson/BlueSCSI-Toolbox/raw/main/images/screenshot.png)
 
@@ -11,4 +11,6 @@ You can also upload files from your vintage Mac to your SD card to backup those 
 
 # Preparing your BlueSCSI
 <br>Caution!</b> This software is in beta. Backup your data before testing!
+
+Grab the beta firmware here.
 
