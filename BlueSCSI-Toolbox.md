@@ -32,11 +32,12 @@ To use the BlueSCSI Toolbox applications you'll need to first flash your BlueSCS
 You can use the Transfer Utility to <b>transfer</b> files to and from the `shared` directory of your SD card to your vintage Macintosh. Use your modern computer to put files in the shared directory. You can also <b>upload</b> files from your vintage Macintosh to the shared directory.
 
 1. Ensure you have created the `shared` folder and have placed it in the root directory of your SD card.
-2. Boot your vintage Macintosh with a BlueSCSI v2 connected.
-3. Launch the SD Transfer application, the contents of the `shared` directory will be displayed.
-4. To <b>download</b> a file, select it from the list and choose the <b>Download</b> button.
-5. A progress bar will display the status of the download. When the file finishes transferring it can be found in the same folder as the SD Transfer application.
-6. You can also <b>upload</b> a file from your vintage Mac to the `shared` directory on your SD card.
+2. Boot your vintage Macintosh with your BlueSCSI v2 connected and the `BlueSCSI Toolbox Beta2.hda` set to an unused SCSI ID.
+3. Copy the BlueSCSI Toolbox applications to your Mac's startup volume.
+4. Launch the SD Transfer application, the contents of the `shared` directory will be displayed.
+5. To <b>download</b> a file, select it from the list and choose the <b>Download</b> button.
+6. A progress bar will display the status of the download. When the file finishes transferring it can be found in the same folder as the SD Transfer application.
+7. You can also <b>upload</b> a file from your vintage Mac to the `shared` directory on your SD card.
 
 > Note: If you upload a file that contains a resource fork to the SD card it will be lost. You can instead use a compression utility such as StuffIt Deluxe or DropStuff on the vintage Mac to compress the file and retain the resource fork.
 
@@ -45,11 +46,12 @@ The CD Changer application works by swapping out a mounted CD image with another
 
 1. Ensure you have created the `CDImages` folder and have placed it in the root directory of your SD card.
 2. You must have an initial CD set to be mounted with your BlueSCSI in the root directory of your SD card. For example `MacAddict_48.iso` should be in the root directory of your SD card. This disc image should <b>not</b> be in the `CDImages` folder. 
-3. Boot your vintage Macintosh with a BlueSCSI v2 connected. The initial CD should mount automatically.
-4. Launch the <b>CD Changer</b> application, a list of disc images from the `CDImages` folder will be displayed.
-5. Select the disc you want to mount once the current disc has been ejected. Choose <b>Next</b> to set the disc. You can also choose multiple discs by holding down Shift.
-6. When you eject the initial CD, the next disc you set will be automatically mounted.
-7. If you selected multiple discs, they will mount once the next disc has been ejected.
+3. Boot your vintage Macintosh with your BlueSCSI v2 connected and the `BlueSCSI Toolbox Beta2.hda` set to an unused SCSI ID.
+4. Copy the BlueSCSI Toolbox applications to your Mac's startup volume.
+5. Launch the <b>CD Changer</b> application, a list of disc images from the `CDImages` folder will be displayed.
+6. Select the disc you want to mount once the current disc has been ejected. Choose <b>Next</b> to set the disc. You can also choose multiple discs by holding down Shift.
+7. When you eject the initial CD, the next disc you set will be automatically mounted.
+8. If you selected multiple discs, they will mount once the next disc has been ejected.
 
 > Note:
 > * There is a limit of 100 disc image files that can be placed in the `CDImages` folder.
