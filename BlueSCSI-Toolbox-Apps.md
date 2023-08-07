@@ -1,4 +1,4 @@
-# Introducing the BlueSCSI Toolbox (Beta!)
+# Introducing the BlueSCSI Toolbox Apps (Beta!)
 A set of 68k apps for Macintosh computers, including the <b>SD Transfer Utility</b> and <b>CD Changer</b>, for your BlueSCSI v2.
 
 # About the Transfer Utility
