@@ -1,5 +1,9 @@
 # Macintosh
 
+## Using the BlueSCSI SD Transfer Utility (Beta)
+
+You can use the SD Transfer Utility to transfer files to and from your SD card to your vintage Macintosh. Learn how to use the SD Transfer Utility [here.](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/BlueSCSI-Toolbox-Apps)
+
 ## Using an Emulator
 
 Emulators that support "drive" based images can mount BlueSCSI images as well! 
