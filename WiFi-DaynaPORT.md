@@ -15,7 +15,7 @@ BlueSCSI allows you to emulate at DaynaPORT SCSI network device using the Pico-W
 <br>Ensure the file extension is .ini and not .txt or anything else.
 
 3. Open this text file and enter the text shown below.
-<br>Replace _MyWiFI_ with your wireless network name and _pass123_ with your password. Save your file.
+<br>Replace _MyWiFi_ with your wireless network name and _pass123_ with your password. Save your file.
 
 _Your text file should look like the example below:_
 
