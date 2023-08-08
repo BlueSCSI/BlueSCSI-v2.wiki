@@ -1,6 +1,6 @@
-# BlueSCSI v2 WiFi Setup
+# BlueSCSI v2 Wi-Fi Setup
 
-BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the Pico-W's WiFi interface. This feature is currently in beta. You’ll need the following to get started:
+BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the Pico-W's Wi-Fi interface. This feature is currently in beta. You’ll need the following to get started:
 
 * A BlueSCSI v2 with a Pico W board already installed
 * The [beta firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/pull/59) to enable Wi-Fi functionality
@@ -29,7 +29,7 @@ WiFiPassword=pass123
 ```
 
 4. Create another new text file and rename it to `NE4.hda`
-<br>The ‘NE4’ stands for network and the SCSI ID (4 is used in this example). Be sure to choose an unused SCSI ID! This will reserve the SCSI ID and allow the WiFi DaynaPORT feature to work. 
+<br>The ‘NE4’ stands for network and the SCSI ID (4 is used in this example). Be sure to choose an unused SCSI ID! This will reserve the SCSI ID and allow the Wi-Fi DaynaPORT feature to work. 
 
 ## Software Configuration
 
