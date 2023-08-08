@@ -7,7 +7,7 @@ BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the P
 * A Macintosh with System 6 or 7 installed.
 
 
-## Hardware and WiFi Configuration
+## Hardware and Wi-Fi Configuration
 
 1. Download the [beta firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/pull/59) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
 
