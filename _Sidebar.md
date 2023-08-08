@@ -16,7 +16,7 @@
     * [Image Sets](Image-Sets)
     * [BlueSCSI Toolbox Apps](BlueSCSI-Toolbox-Apps)
     * [Transferring Files](Transferring-Files)
-    * [Wi‐Fi DaynaPORT](Wi‐Fi-DaynaPORT)
+    * [WiFi DaynaPORT](WiFi-DaynaPORT)
 * Developers
     * [Developer Notes](Developers-(Advanced))
     * [bluescsi.ini](bluescsi.ini)
