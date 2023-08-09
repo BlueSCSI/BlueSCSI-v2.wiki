@@ -2,7 +2,7 @@ We expect compatibility to be very universal - as you test, please add any machi
 
 ## Macintosh
 
-See the speed of your Macintosh's bus [here](https://support.apple.com/kb/TA29470?locale=en_US)
+See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macintosh-scsi-data-transfer-rates/)
 
 ### Working
 
