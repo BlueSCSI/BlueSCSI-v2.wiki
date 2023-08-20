@@ -66,7 +66,17 @@ Need a good copy
   - [http://macos9lives.com/smforum/index.php?topic=2109.0](http://macos9lives.com/smforum/index.php?topic=2109.0)
   - [https://macintoshgarden.org/apps/mac-os-922-universal](https://macintoshgarden.org/apps/mac-os-922-universal)
 
+
 ## Other Systems
+
+### A/UX
+
+#### A/UX 3.1.1
+
+* AUX_3_1_1GB_Use_In_Shoebill.zip 
+  - [https://macintoshgarden.org/apps/aux-apple-unix-68k-version-301-31-update](https://macintoshgarden.org/apps/aux-apple-unix-68k-version-301-31-update) #4
+  - Use the image found in the AUX_3_1_1GB_Use_In_Shoebill.zip download.  Rename the image file based on the BlueSCSI instructions.
+  - Note you must have a machine [compatible with A/UX](https://www.aux-penelope.com/hardware.htm)
 
 If you have other known good images that work with BlueSCSI please add them here!
 
