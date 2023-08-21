@@ -15,18 +15,11 @@ MO - Magneto Optical
 RE - Removable
 TP - Sequential Tape
 ```
-Image SCSI ID - optional, if not provided defaults to `1`. `0-7`. Supports up to 7 devices at a time.
-```
-x 
-```
-LUN(Logical Unit Number) - (Optional, defaults to `0`, currently only supports `0`)
-```
-y
-```
-Sector size. Optional - only set if you need to change. Defaults to `512` if unsure. `256`, `512`, `1024`, `2048`, `4096`, & `8192` supported.
-```
-512
-```
+`x` - Image SCSI ID - optional, if not provided defaults to `1`. `0-7`. Supports up to 7 devices at a time.
+
+`y` - LUN(Logical Unit Number) - (Optional, defaults to `0`, currently only supports `0`)
+
+`512` - Sector size. Optional - only set if you need to change. Defaults to `512` if unsure. `256`, `512`, `1024`, `2048`, `4096`, & `8192` supported.
 
 ### Examples
 
