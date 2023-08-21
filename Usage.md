@@ -58,24 +58,8 @@ You can find a list of pre-made, blanks, and more under the [[BlueSCSI Images]] 
 
 ### CD-ROM Image Sets
 
-Multiple CD-ROM images can be cycled automatically when CD-ROM drive is ejected (dragged to trash), it should be defined in `bluescsi.ini` as below:
-* Define a SCSI ID # for CD-ROM drive in `[SCSI#]` ( # = 0 - 7 and keep unique, 3 is default for Macintosh CD-ROM drive)
-* Put all CD-ROM images into a `IMAGEDIR` such as `/CDImages`, the `IMAGEDIR` should not defined in `[SCSI]` Global config
-* Use `Type=2` to define the ID as CD-ROM drive, no need to format the name of image anymore
-* Define `IMG0` ... `IMG9` for every CD-ROM image one by one as `IMG#=IMAGEDIR/IMAGENAME`
-  
-The sample of `bluescsi.ini`:
+Multiple CD-ROM images can be cycled automatically when CD-ROM drive is ejected (dragged to trash).
 
-```ini
-[SCSI3]
-Type=2 # CD-ROM  
-IMG0=/CDImages/OS761S_CH691-1634A.iso
-IMG1=/CDImages/OS753S_CH006-0125.iso
-IMG2=/CDImages/SuperWingCommander.toast
-IMG3=/CDImages/Ultimate Doom.toast
-IMG4=/CDImages/StuffIt Deluxe 5.5 CD.toast
-IMG5=/CDImages/MacBench 5.0 CD.toast  
-IMG6=/CDImages/MacBench 4.0 CD.toast
-```
+Create a folder on the SD card named `CDX` where `X` is the SCSI ID you wish to use (eg: `CD3`). Then copy in any number of iso, bin/cue, toast, etc image files into the folder.
 
 > **Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry).<br>You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/BlueSCSI-Toolbox-Apps) to switch CD images.
