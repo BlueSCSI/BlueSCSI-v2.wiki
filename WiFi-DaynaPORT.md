@@ -23,9 +23,8 @@ _Your text file should look like the example below:_
 [SCSI]
 WiFiSSID=MyWiFi
 WiFiPassword=pass123
-# Optional: If you have more than one BlueSCSI WiFi connected to 
-# the same network you will have to change your MAC address:
-# WiFiMACAddress=01:23:45:67:89 # Default is 00:80:19:C0:FF:EE
+# Optional - Each Pico-W will generate its own MAC address, so normally not needed.
+# WiFiMACAddress=00:80:19:C0:FF:EE
 ```
 
 4. Create another new text file and rename it to `NE4.hda`
