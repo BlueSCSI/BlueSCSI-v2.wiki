@@ -64,9 +64,17 @@ HP Apollo 9000/735 PA-RISC Workstation
 
 DEC Alpha PWS a-series, later revision (MiataGL) with onboard QLogic 1040 controller (tested in SRM)
 
-DEC AlphaServer 800, tested Windows NT 4 aswell as OpenVMS 8.4
+DEC AlphaServer 800, tested Windows NT 4 as well as OpenVMS 8.4
 
-Compaq Alphaserver DS10 with OpenVMS 8.4
+Compaq Alphaserver DS10 with OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
+
+## Atari
+
+### Working
+
+Atari TT via SCSI
+
+Atari MegaSTE via internal SCSI/ASCI adapter
 
 ## Amiga
 
