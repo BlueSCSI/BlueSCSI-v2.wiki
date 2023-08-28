@@ -92,6 +92,8 @@ Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
 Example: RDBFlags Device cybscsi.device UNIT 1 SYNC
 - Set your Mask in HDToolBox to `0xFFFFFFFE`. This is not the default setting.
 
+Amiga [A2091](https://blog.worldofjani.com/?p=7485)
+
 Amiga 500 GVP HD8
 
 Amiga 500 A590 Rom V.7 Kickstart 1.3 & 3.2
