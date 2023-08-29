@@ -14,7 +14,7 @@
     * [ROM Drive](ROM-Drive)
     * [Updating Firmware](Updating-Firmware)
     * [Image Sets](Image-Sets)
-    * [BlueSCSI Toolbox Apps](BlueSCSI-Toolbox-Apps)
+    * [BlueSCSI Toolbox Apps](Toolbox)
     * [Transferring Files](Transferring-Files)
     * [WiFi DaynaPORT](WiFi-DaynaPORT)
 * Developers
