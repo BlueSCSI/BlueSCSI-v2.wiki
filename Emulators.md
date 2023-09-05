@@ -6,7 +6,7 @@ Using a BlueSCSI image in an emulator is a convent way to load software or insta
 
 While these emulators don't emulate SCSI - they can be used with a BlueSCSI image if the image is created outside the emulator. 
 
-**NOTE**: You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.eu/) or use one of the pre-made blanks on the [[Usage]] page for this to work properly as they include the SCSI driver partition.
+**NOTE**: You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.eu/) or use one of the pre-made blanks on the [[BlueSCSI Images]] page for this to work properly as they include the SCSI driver partition.
 
 ## PCE / MAME
 
