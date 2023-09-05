@@ -24,4 +24,4 @@ There is no way to currently use a BlueSCSI image with vMac.
 
 ## Fixing a disk to work with BlueSCSI
 
-If you just spent hours making a disk and your BlueSCSI says it's Not a Valid Macintosh disk - fret not. Drag it on top of [Disk Jockey](https://diskjockey.onegeekarmy.eu/) to convert it to a 'drive' image. 
+If you just spent hours making a disk image and your BlueSCSI says it's Not a Valid Macintosh disk - fret not. Drag it on top of [Disk Jockey](https://diskjockey.onegeekarmy.eu/) to convert it to a 'drive' image. 
