@@ -1,0 +1,17 @@
+Using a BlueSCSI image in an emulator is a convent way to load software or install an operating system. Since most emulators were made before disk emulators like BlueSCSI they do not emulate SCSI! This can cause confusion, so take a look at the emulator of your choice below for any gotchas!
+
+# Macintosh Emulators
+
+## Basilisk II / Sheep Shaver
+
+While these emulators don't emulate SCSI - they can be used with a BlueSCSI image if the image is created outside the emulator. 
+
+**NOTE**: You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.eu/) or use one of the pre-made blanks on the [[Usage]] page for this to work properly as they include the SCSI driver partition.
+
+## PCE / MAME
+
+These emulators DO emulate SCSI! You can use images without issue.
+
+## vMac Mini
+
+There is no way to currently use a BlueSCSI image with vMac.
