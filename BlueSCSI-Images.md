@@ -6,14 +6,16 @@ Below is a list of validated BlueSCSI images. They will work on BlueSCSI v2 or v
 
 Premade images are handy to just drop onto your SD card and go. Use [one of these methods](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)) on your modern machine to transfer files & software from places like the [Macintosh Garden](https://macintoshgarden.org) to your vintage mac.
 
+* Create your own custom disk images with [Disk Jockey](https://bluescsi.onegeekarmy.eu/diskjockey/)
+
 * A collection of blanks and premade images - [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg)
 
-* Premade for PiSCSI work on BlueSCSI too - Rename the files based on the Usage instructions above. - [https://macintoshgarden.org/apps/piscsi-rascsi](https://macintoshgarden.org/apps/piscsi-rascsi)
+* If you'd like to use the image with an emulator checkout the [Emulators] page.
+
+* Premade for PiSCSI work on BlueSCSI too - Rename the files based on the [[Usage]] page - [https://macintoshgarden.org/apps/piscsi-rascsi](https://macintoshgarden.org/apps/piscsi-rascsi)
 
 * A nice image that works with the **Mac Plus** with 1000 apps/games - [https://archive.org/details/macpack-20211212](https://archive.org/details/macpack-20211212)
   - Remember the Mac Plus needs a special `bluescsi.ini` setting to work - see the [[Compatibility]] page.
-
-* Create your own custom disk images with [Disk Jockey](https://bluescsi.onegeekarmy.eu/diskjockey/)
 
 ### Known good Macintosh Bootable images
 
