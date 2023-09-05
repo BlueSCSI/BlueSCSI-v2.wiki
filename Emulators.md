@@ -15,7 +15,7 @@ Those images will include the SCSI driver partition needed for real Macintosh sy
 
 ## PCE / MAME
 
-These emulators DO emulate SCSI! You can use images without issue.
+These emulators DO emulate SCSI! You can use images created from these emulators with the BlueSCSI and vice versa without issue.
 
 ## vMac Mini
 
