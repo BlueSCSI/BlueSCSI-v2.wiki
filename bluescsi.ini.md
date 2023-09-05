@@ -10,9 +10,9 @@ You can find a `bluescsi.ini` file generator at [https://ini.bluescsi.com](https
 
 ## Sections
 
-### Global
+### Global Section
 
-* `[SCSI]` is applied to all drives and global configuration.
+* Configuration under the `[SCSI]` header is applied to all drives and global configuration.
 
 ## Per Device
 
@@ -22,6 +22,8 @@ You can find a `bluescsi.ini` file generator at [https://ini.bluescsi.com](https
 
 ### System
 
+`global`
+
 Select a system preset to apply default settings
 Known systems: "Generic", "MacPlus", "MegaSTE", "X68000"
 ```ini
@@ -30,21 +32,31 @@ System="MacPlus"
 
 ### Debug
 
+`global`
+
 Enable or disable Debug logs, **`0` off (default)** or `1` on.
 
 ### SelectionDelay 
+
+`global`
 
 Millisecond delay after selection, **`255` = automatic (default)**, `0` = no delay
 
 ### Quirks
 
+`global` or `device`
+
 `0`: Standard, **`1`: Apple (Default)**, `2`: OMTI, `4`: Xebec, `8`: VMS
 
 ### Dir
 
+`global`
+
 Optionally look for image files in subdirectory
 
 ### Dir1...Dir9
+
+`global` or `device`
 
 Multiple directories can be specified Dir1...Dir9, eg 
 ```ini
@@ -52,6 +64,8 @@ Dir2="/CDs"
 ```
 
 ### IMG0...IMG9
+
+`device`
 
 Specify multiple files to back a particular drive. eg: multiple ISO's for switching between them on eject.
 
@@ -65,9 +79,13 @@ IMG2=Ultimate Doom.toast
 
 ### EnableUnitAttention
 
+`global`
+
 Post `UNIT_ATTENTION` status on power-on or SD card hotplug, default off, `1` to enable.
 
 ### EnableSCSI2
+
+`global`
 
 Enable SCSI2, default on
 
@@ -75,21 +93,31 @@ Sends seek reply in 10ns vs 10ms.
 
 ### EnableSelLatch
 
+`global`
+
 For Philips P2000C and other devices that release `SEL` signal before `BSY`, default off, `1` to enable.
 
 ### EnableParity
+
+`global`
 
 Enable parity checks on platforms that support it, default on, `0` to disable.
 
 ### MapLunsToIDs
 
+`global`
+
 For Philips P2000C or MegaSTE to simulate multiple LUNs on one SCSI ID, default off, `1` to enable.
 
 ### MaxSyncSpeed
 
+`global`
+
 Set to `5` or **`10` default** to enable synchronous SCSI mode, `0` to disable
 
 ### SCSI Vendor Information
+
+`global` or `device`
 
 Can be set per device:
 
@@ -102,26 +130,36 @@ Serial = "0123456789ABCDEF"
 
 ### SectorsPerTrack
 
+`device`
+
 How many sectors per track the disk has, default `63`.
 
 ### HeadsPerCylinder
+
+`device`
 
 How many HeadsPerCylinder the disk has, default `255`.
 
 ### BlockSize
 
+`device`
+
 Set the blocksize for the drive. Defaults to 2048 for CD's and 512 for everything else. Normally not required.
 
 ### RightAlignStrings
+
+`device`
 
 Right-align SCSI vendor / product strings, defaults on if `Quirks=1` (Apple), otherwise off.
 
 ### PrefetchBytes
 
+`device`
+
 Maximum number of bytes to prefetch after a read request, `0` to disable. Default `8192`
 
 ### ReinsertCDOnInquiry
-
+`global` or `device`
 Reinsert any ejected CD-ROM image on Inquiry command, `1` to enable, default off.
 
 ## ROM settings
@@ -130,9 +168,13 @@ For more ROM Drive details see [ROM Drive ](https://github.com/BlueSCSI/BlueSCSI
 
 ### DisableROMDrive 
 
+`global`
+
 Disable the ROM drive if it has been loaded to flash, default enabled. `1` to disable.
 
 ### ROMDriveSCSIID
+
+`global`
 
 Override ROM drive's SCSI ID, default `2`.
 
@@ -140,15 +182,21 @@ Override ROM drive's SCSI ID, default `2`.
 
 ### DisableConfigHook
 
+`global`
+
 Config Hooks can be provided to do some custom logic during device configuration. Currently the only one is run when Quirks is Apple to give the user guidance. You can skip these by setting your Quirks to Generic or completely skip them with `DisableConfigHook`.
 
 ### Type
+
+`device`
 
 Use file name conventions instead of type. See [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage).
 
 `0`: Fixed, `1`: Removable, `2`: Optical, `3`: Floppy, `4`: Mag-optical, `5`: Tape
 
-### TypeModifier 
+### TypeModifier
+
+`device` 
 
 Affects only `INQUIRY` response.
 
@@ -157,6 +205,8 @@ Affects only `INQUIRY` response.
 https://www.staff.uni-mainz.de/tacke/scsi/SCSI2-08.html
 
 ### Raw
+
+`global`
 
 Raw sector range from SD card can be passed through
 
