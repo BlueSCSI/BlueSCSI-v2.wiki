@@ -9,7 +9,9 @@ Refer to the list of emulators below for specific compatibility information.
 ## Basilisk II / Sheep Shaver
 These emulators don’t emulate SCSI, but they can use a BlueSCSI image that was created outside of the emulator.
 
-You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.eu/) _(choose "BlueSCSI" or "RaSCSI" under the "use with" section)_ or use one of the **pre-made** blanks on the [[BlueSCSI Images]] page for this to work properly. These images include the SCSI driver partition needed for real Macintosh systems, but will also mount fine in these emulators.
+You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.eu/) _(choose "BlueSCSI" or "RaSCSI" under the "use with" section)_ or use one of the **pre-made** blanks on the [[BlueSCSI Images]] page for this to work properly.
+
+Those images will include the SCSI driver partition needed for real Macintosh systems, but will also work fine in these emulators.
 
 ## PCE / MAME
 
