@@ -5,6 +5,7 @@
     * [Build It Yourself](Build-it-Yourself)
     * [Usage](Usage)
     * [Images](BlueSCSI-Images)
+    * [Emulators](Emulators)
     * [**Troubleshooting**](Troubleshooting)
     * [Accessories](Accessories)
     * [Performance](Performance)
