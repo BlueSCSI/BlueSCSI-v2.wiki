@@ -125,6 +125,10 @@ SectorsPerTrack=32
 HeadsPerCylinder=1
 ```
 
+Macrosystems Evolution 2000 SCSI Controller card for the Amiga 2000 - https://amiga.resource.cx/exp/evolution2000
+
+Works out of the box! :))
+
 ## NeXT
 
 ### Working
