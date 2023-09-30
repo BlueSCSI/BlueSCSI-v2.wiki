@@ -2,7 +2,7 @@ You can update the BlueSCSI v2 firmware via a USB cable or through the SD card.
 
 ### USB Method
 
-Download the latest `.uf2` from the [releases page](https://github.com/BlueSCSI/BlueSCSI-v2/releases). Hold the button on the Pico module while connecting the USB cable to your computer.
+Download the latest `.uf2` from the [releases page](https://github.com/BlueSCSI/BlueSCSI-v2/releases). Hold the button on the Pico module while connecting the USB cable to your computer, then release the button.
 
 <img src="https://user-images.githubusercontent.com/79212210/215590851-fab5f598-503d-46d5-96e9-367ead1a2051.jpg" width=50%>
 
