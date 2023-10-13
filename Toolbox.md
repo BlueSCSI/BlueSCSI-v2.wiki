@@ -18,7 +18,7 @@ This utility allows you to transfer files from your SD card to and from your Mac
 
 ## CD Switcher
 
-This utility allows you to select the next CD to be inserted when you eject the current CD. Place up to 100 images in a folder called `CDImages` in the root of your SD card.
+This utility allows you eject and insert another CD. Place up to 100 images in a folder called `CD3` (where 3 is the SCSI ID you wish to use) on the root of your SD card. When clicking "Switch" it will eject the old CD and mount the new one.
 
 ## WiFi Config (coming soon)
 
