@@ -18,6 +18,7 @@
     * [BlueSCSI Toolbox Apps](Toolbox)
     * [Transferring Files](Transferring-Files)
     * [WiFi DaynaPORT](WiFi-DaynaPORT)
+    * [Initiator Mode](Initiator-Mode)
 * Developers
     * [Developer Notes](Developers-(Advanced))
     * [bluescsi.ini](bluescsi.ini)
