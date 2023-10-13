@@ -8,7 +8,7 @@ The Initiator can be a Mac, PC, Amiga, SCSI add-in card, whatever acts as the SC
 ### Why is it useful?
 This allows you to directly connect your 2023.09a Desktop Hardware version BlueSCSI to a vintage SCSI drive and copy data from it without needing a bootable "Host Device".  So you can directly take a "Drive Image" so to speak, straight onto BlueSCSI.  Significant changes were necessary to enable Initiator Mode, and it does not work with older hardware versions.  It is not expected for Initiator Mode support to be added to other hardware styles due to the higher complexity and manufacturing cost.
 
-### Testing
+### Compatibility
 Initiator Mode has been tested to copy data between BlueSCSI devices, and a few hard drives have been tested as well.  Support for Tape Drives and other Targets is currently unknown, and would require test devices.
 
 ### Instructions
