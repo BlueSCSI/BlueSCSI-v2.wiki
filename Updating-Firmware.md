@@ -14,6 +14,8 @@ If you're still having an issue you can use the [flash_nuke.uf2](https://github.
 
 ### SD Card Method
 
+The SD Card Method has been having issues lately, and USB Update is recommended.
+
 Download the latest `.bin` from the [releases page](https://github.com/BlueSCSI/BlueSCSI-v2/releases) and place it on the root of a FAT or ExFAT formatted SD Card. Insert the SD card into your BlueSCSI. The next time your BlueSCSI boots up it will flash the latest release and remove the bin file. Do not power off the device while it is updating.
 
 **Note**: If you are having issues updating via the SD Card please use the USB method above.
