@@ -2,7 +2,10 @@
 
 This page exists to answer questions about what features exist in each version of BlueSCSI V2 hardware, and to call out hardware design decisions.
 
-## 2023.09a Desktop
+***
+# Desktop 50 Pin
+
+## 2023.09a
 Features Added:
 * Initiator Mode
 * I2C connectivity
@@ -15,7 +18,7 @@ Features Removed:
 Design Decisions:
 * The termination switch chip was discontinued, changed to using LVTH245 plus a discrete mosfet switch.  LVTH handles 8 lines of termination and the mosfet handles the last one (SCSI uses two banks of 9 signals, and most chips these days only do 8 or 16 bits at a time).
 
-## 2022.12a Desktop
+## 2022.12a
 Features:
 * External LED jumpers
 * Onboard power and activity LEDs
@@ -29,7 +32,10 @@ Features:
 Design Decisions:
 * Using Raspberry Pi Pico instead of embedding the RP2040
 
-## 2023.06a DB25
+***
+# DB25
+
+## 2023.06a
 Features Added:
 * About 30% shorter
 
@@ -40,8 +46,7 @@ Features Removed:
 Design Decisions:
 * Many people commented that the prior DB25 was too long.  This version removes some features, but decreases the length substantially.
 
-
-## 2022.11a DB25
+## 2022.11a
 Features:
 * Switchable Termination
 * Option Switch Jumpers
@@ -52,7 +57,10 @@ Design Decisions:
 * Kept switchable termination on this model to increase possible use cases
 * Using Raspberry Pi Pico instead of embedding the RP2040
 
-## 2023.10a PowerBook / 2.5 Inch SCSI
+***
+# PowerBook / 2.5 Inch SCSI
+
+## 2023.10a
 Features Added:
 * I2C connectivity
 
@@ -64,7 +72,7 @@ Design Decisions:
 * Updated to allow SMD-soldering the Pico directly onboard
 * Termination switch chip was discontinued, same design decision as Desktop in that regard
 
-## 2022.11a PowerBook / 2.5 Inch SCSI
+## 2022.11a
 Features:
 * Onboard Power and Activity LEDs
 * Solder pads for external LED
@@ -76,7 +84,10 @@ Features:
 Design Decisions:
 * Using Raspberry Pi Pico instead of embedding the RP2040
 
-## 2023.03a Centronics 50 Pin
+***
+# Centronics 50 Pin
+
+## 2023.03a
 Features:
 * Onboard Power and Activity LEDs
 * Switchable Termination
