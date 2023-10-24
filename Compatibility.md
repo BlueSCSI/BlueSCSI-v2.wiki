@@ -8,14 +8,14 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 
 (not exhaustive, assume all work)
 
-SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, IIcx, Quadra 605, Quadra 610, Quadra 660av, Quadra 700, Performa 575, Performa 630
+* SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, IIcx, Quadra 605, Quadra 610, Quadra 660av, Quadra 700, Performa 575, Performa 630
 
-Power Macintosh 6100, 6300/160, 7300, 7600, 8100, 8500, 8600, 9600, G3
+* Power Macintosh 6100, 6300/160, 7300, 7600, 8100, 8500, 8600, 9600, G3
 
-PowerBook 140/170, 180, 520/540
+* PowerBook 140/170, 180, 520/540
 
-NuBus SCSI Cards:
-PLI QuickSCSI-F
+#### NuBus SCSI Cards
+* PLI QuickSCSI-F
 
 ### Working with caveats
 
@@ -42,61 +42,67 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 ### Working
 
-Apple IIGS - Apple Rev C SCSI Card, RAMFast Rev C SCSI Card, Apple Hi-Speed SCSI Card, CMS II SCSI Card, GG Labs SCSI Card
+#### Apple IIGS:
+* Apple Rev C SCSI Card
+* RAMFast Rev C SCSI Card
+* Apple Hi-Speed SCSI Card
+* CMS II SCSI Card
+* GG Labs SCSI Card
 
-## SGI
+## Silicon Graphics (SGI)
 
 ### Working
 
-O2, Fuel
+* O2
+* Fuel
 
 ## HP / Agilent
 
 ### Working
 
-HP / Agilent 16702B
+* HP / Agilent 16702B
 
-HP Apollo 9000/735 PA-RISC Workstation
+* HP Apollo 9000/735 PA-RISC Workstation
 
-## DEC (Compaq)
+## DEC / Compaq
 
 ### Working
 
-DEC Alpha PWS a-series, later revision (MiataGL) with onboard QLogic 1040 controller (tested in SRM)
+* DEC Alpha PWS a-series, later revision (MiataGL) with onboard QLogic 1040 controller (tested in SRM)
 
-DEC AlphaServer 800, tested Windows NT 4 as well as OpenVMS 8.4
+* DEC AlphaServer 800, tested Windows NT 4 as well as OpenVMS 8.4
 
-Compaq Alphaserver DS10 with OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
+* Compaq Alphaserver DS10 with OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
 
 ## Atari
 
 ### Working
 
-Atari TT via SCSI
+* Atari TT via SCSI
 
-Atari MegaSTE via internal SCSI/ASCI adapter
+* Atari MegaSTE via internal SCSI/ASCI adapter
 
 ## Amiga
 
 ### Working
 
-Amiga 3000 - Motherboard SCSI
+* Amiga 3000 - Motherboard SCSI
 1. Set `EnableSCSI2=0` in `bluescsi.ini`
 2. If BlueSCSI is not your lowest ID drive, boot from another disk to HDToolBox and save config. After that the Amiga will find it on boot.
 3. Download [SCSI-Prefs](http://m68k.aminet.net/package/disk/misc/SCSI-Prefs) and enable Synchronous Transfer. You need a clock battery to save settings. 
 
-Commodore CDTV (Original or Matze clone SCSI card) - Same as 1&2 for Amiga 3000.
-
-Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
-- Use RDBFlags on Aminet to set synchronous mode for a speed boost. Do not use the P5 tools as they do not understand large disks.
+* Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
+1. Use RDBFlags on Aminet to set synchronous mode for a speed boost. Do not use the P5 tools as they do not understand large disks.
 Example: RDBFlags Device cybscsi.device UNIT 1 SYNC
-- Set your Mask in HDToolBox to `0xFFFFFFFE`. This is not the default setting.
+2. Set your Mask in HDToolBox to `0xFFFFFFFE`. This is not the default setting.
 
-Amiga [A2091](https://blog.worldofjani.com/?p=7485)
+* Commodore CDTV (Original or Matze clone SCSI card) - Same as 1&2 for Amiga 3000.
 
-Amiga 500 GVP HD8
+* Amiga [A2091](https://blog.worldofjani.com/?p=7485)
 
-Amiga 500 A590 Rom V.7 Kickstart 1.3 & 3.2
+* Amiga 500 GVP HD8
+
+* Amiga 500 A590 Rom V.7 Kickstart 1.3 & 3.2
 ```ini
 [SCSI]
 System="Generic"
@@ -110,7 +116,7 @@ SectorsPerTrack=32
 HeadsPerCylinder=1
 ```
 
-Amiga 500 Boil 3 Kickstart 1.3 & 3.2
+* Amiga 500 Boil 3 Kickstart 1.3 & 3.2
 
 ```ini
 [SCSI]
@@ -125,15 +131,15 @@ SectorsPerTrack=32
 HeadsPerCylinder=1
 ```
 
-Macrosystems Evolution 2000 SCSI Controller card for the Amiga 2000 - https://amiga.resource.cx/exp/evolution2000
-
+* [MacroSystem Evolution 2000](https://amiga.resource.cx/exp/evolution2000) card for the Amiga 2000  
 Works out of the box! :))
 
 ## NeXT
 
 ### Working
 
-NeXTstation
+* NeXTstation
+* 25MHz 68040 NeXTStation Color
 
 The [ROM Drive](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive) feature of the BlueSCSI can prevent the system from booting. Be sure to disable this functionality before using it on a NeXT system.
 
@@ -145,13 +151,16 @@ SectorsPerTrack=139
 HeadsPerCylinder=4
 ```
 
-25MHz 68040 NeXTStation Color
-
 ## Acorn 
 
 ### Working 
 
-Acorn AKA31/AKA32, Power-Tec/AlSystems SCSI/1/2/3 v 2.01, Cumana 16bit, Cumana 16/32bit SCSI II, Morley 16bit uncached, Morley 16bit cached
+* Acorn AKA31/AKA32
+* Power-Tec/AlSystems SCSI/1/2/3 v 2.01
+* Cumana 16bit
+* Cumana 16/32bit SCSI II
+* Morley 16bit uncached
+* Morley 16bit cached
 
 Ensure `SCSIFSBuffers` is configured to 0 for Morley cards, or they throw all sorts of errors (not BlueSCSI specific).
 
@@ -199,9 +208,9 @@ IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/b
  
 ### Working
 
-Adaptec AHA-2930CU 32-bit PCI card (term/bus power, tested in DOS, Win98SE, Win XP)<br>
-Future Domain TMC-850 8-bit ISA card (term/bus power, tested in DOS)<br>
-Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <sup>1</sup><br>
+* Adaptec AHA-2930CU 32-bit PCI card (term/bus power, tested in DOS, Win98SE, Win XP)
+* Future Domain TMC-850 8-bit ISA card (term/bus power, tested in DOS)
+* Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <sup>1</sup>
 
 <sup>1</sup> Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
 
