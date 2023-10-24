@@ -180,6 +180,7 @@ Ensure `SCSIFSBuffers` is configured to 0 for Morley cards, or they throw all so
 
 #### Ensoniq
 * ASR-10
+* EPS-16+
 
 #### Korg
 * Triton
