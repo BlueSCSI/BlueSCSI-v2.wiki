@@ -157,9 +157,35 @@ Ensure `SCSIFSBuffers` is configured to 0 for Morley cards, or they throw all so
 
 ## Samplers
 
-## Working
+### Working
 
-* EMU ESI-4000
+#### Akai
+* S1000
+* S3000XL
+
+#### E-mu
+* E5000
+* Emax
+* ESI-2000
+* ESI-4000
+
+#### Ensoniq
+* ASR-10
+
+#### Korg
+* Triton
+
+#### Kurzweil
+* K2000
+* K2500
+
+#### Peavey
+* SP
+
+#### Roland
+* S-550
+* S-750
+* VX-5080
 
 ## IBM PS/2
 
