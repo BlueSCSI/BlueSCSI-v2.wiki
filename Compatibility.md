@@ -172,6 +172,8 @@ Ensure `SCSIFSBuffers` is configured to 0 for Morley cards, or they throw all so
 * S1000
 * S3000XL
 
+Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so avoid using images that use ID 6, or assign another ID to the sampler.
+
 #### E-mu
 * E5000
 * Emax
