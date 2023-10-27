@@ -1,4 +1,4 @@
-BlueSCSI Toolbox is a set of Macintosh utilities that interact with a BlueSCSI.
+BlueSCSI Toolbox is a set of Macintosh utilities that interact with a BlueSCSI. Requires BlueSCSI firmware [v2023.10.12 or later](https://github.com/BlueSCSI/BlueSCSI-v2/releases).
 
 # Download
 
