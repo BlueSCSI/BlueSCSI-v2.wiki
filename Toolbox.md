@@ -20,6 +20,6 @@ This utility allows you to transfer files from your SD card to and from your Mac
 
 This utility allows you eject and insert another CD. Place up to 100 images in a folder called `CD3` (where 3 is the SCSI ID you wish to use) on the root of your SD card. When clicking "Switch" it will eject the old CD and mount the new one.
 
-## WiFi Config (coming soon)
+## Wi-Fi DA
 
 Allows you to configure the WiFi interface when using a Pico-W and DaynaPORT SCSI/Link emulation.
