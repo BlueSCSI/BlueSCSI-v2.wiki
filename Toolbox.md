@@ -1,7 +1,5 @@
 BlueSCSI Toolbox is a set of Macintosh utilities that interact with a BlueSCSI.
 
-BlueSCSI Toolbox is currently being merged into the next release, please have patience while we get everything ready for you!
-
 # Download
 
 You can download the BlueSCSI toolbox from [bluescsi.com/toolbox](https://bluescsi.com/toolbox)
