@@ -27,8 +27,9 @@ If you are adding your own result to this page you MUST include the SD Card bran
 | <sup>1</sup> PowerBook 140/170 | Mac OS 7.5.3 | WD Purple 32GB UHS-1  | SCSI Dir 4 | 0.65 MB/s | 0.73 MB/s | Internal Narrow Bus |
 | Plus | 7.3.5 | Sandisk Extreme Pro 64 GB UHS-3 | SCSI Dir 4 | 0.45 MB/s | 0.25 MB/s | SCSI Accelerator 7.0 extension |
 | SE | 7.3.5 | Sandisk Extreme Pro 64 GB UHS-3 | SCSI Dir 4 | 0.68 MB/s | 0.50 MB/s | External port, desktop version in a case |
-| SE/30 | 7.3.5 | Sandisk Extreme Pro 64 GB UHS-3 | SCSI Dir 4 | 1.6 MB/s | 1.4 MB/s | External port, desktop version in a case |
+| SE/30 | 7.3.5 | Samsung Pro Endurance 32 GB | SCSI Dir 4 | 1.79 MB/s | 1.48 MB/s | Internal |
 | Classic | Mac OS 7.1.1 | Kioxia 32GB Exceria U1 | SCSI Dir 4 | 0.68 MB/s | 0.59 MB/s | Internal Bus - exFat | 
+| Classic II | 7.3.5 | Samsung Pro Endurance 32 GB | SCSI Dir 4 | 1.35 MB/s | 1.10 MB/s | Internal | 
 | SGI O2 | IRIX | WD Purple U1 | diskperf | 9.52 MB/s | 6.89 MB/s | External SCSI-2 | 
 | NeXTstation | NeXT | PNY Elite-X U3 | Drive Performance | 2.29 MB/s | 1.11 MB/s | Internal 50-pin (bus limited to 5MB) | 
 | PS/2 8556 | FAT16B | Sandisk Extreme Pro 64 GB UHS-3 | Norton System Info 6.0 | 2.8 MB/s | - | Internal (5Mb/s) | 
