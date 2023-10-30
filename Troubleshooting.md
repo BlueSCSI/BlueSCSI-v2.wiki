@@ -28,12 +28,15 @@ The status LED on the Pico flashes 5 times even though a card is inserted.
 * Solution 2
   * Use a different SD card
 
-## No images found (LED Flashes 3x, repeating)
+## No images found (LED Flashes 3x)
 The status LED on the Pico flashes 3 times indicating there are no valid images found.
+
+If you wish to use the SD Card in `RAW` mode this 3x flash is OK.
+
 * Solution 1
   * Verify you are using the correct naming for images. See the [[Usage]] page for proper naming.
 * Solution 2
-  * Check soldering to pins on the SD card socket. JLPCB and other board producers are known to sometimes be a bit lax on their quality control. 
+  * Check soldering to pins on the SD card socket.
 
 ## The external activity LED does not light up
 When the computer accesses the emulated disk drive, the activity LED remains dark
