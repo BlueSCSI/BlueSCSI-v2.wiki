@@ -1,6 +1,6 @@
 # 3D Cases
 
-* [Front Bezel for Power Mac 7000 Series / Power Mac G3 Desktop](https://www.printables.com/model/636613-35-inch-bezel-for-power-macintosh-7000-series-and-)
+* [Front Bezel for Power Mac 7000 Series / Power Mac G3 Desktop by GutBomb](https://www.printables.com/model/636613-35-inch-bezel-for-power-macintosh-7000-series-and-)
 
 ## 50 pin
 
