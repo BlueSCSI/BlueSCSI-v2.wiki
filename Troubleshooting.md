@@ -53,3 +53,6 @@ This usually indicates you have an image that does not have an operating system 
 ## scsi_accel_rp2040_finishRead timeout
 
 Your SD Card may be too old/slow to keep up with your SCSI bus. Try a newer, higher rated SD card. Format with [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) Chose the "Overwrite format" option.
+
+## PowerBook hangs during boot when BlueSCSI is connected via an HDI-30 to DB25 adapter
+The TERM POWER pin is not connected in (some of) the PowerBooks. Connect a USB power supply to the Pico.
