@@ -44,27 +44,29 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
  * MacTCP 2.1
  * DaynaPORT Drivers
  * MacTCP Ping
- * Various other Internet utilities
+ * Various other Internet utilities and Disk management tools. 
 
 2. Install MacTCP 2.1 by dragging it to the System Folder in System 6. For System 7, drag it into the Control Panels folder. Restart your Mac.
 
 > Note: If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
 
-3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. Restart your Mac.
+3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. You must mount he DaynaPORT image file on your desktop as the installer cannot be run from a subdirectory. Once the installer completes - Restart your Mac.
 
-> Note: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
+> Note: If using System 6 - you must use the MountImage 11b3 cdev to allow the image to be mounted. The apps included on the HDA image fail in system 6. Once the installer completes - Restart your Mac.
+
+> Note2: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
 
 4. Now we’ll configure MacTCP. Open MacTCP and select “Ethernet Built-In”.
 <br/>
 <img src="http://mac84.net/images/bluescsi/BS_MTCP1.png" width=30% height=30%>
 <br/><br/>
-You will need to set up a static IP of your wireless network.<br>For example, my router is at 192.168.1.1. I chose a static IP of 192.168.3.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to set one as the <b>default</b> option.
+You will need to set up a static IP of your wireless network.<br>For example, my router is at 192.168.1.1. I chose a static IP of 192.168.1.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to set one as the <b>default</b> option. Make sure to note that the instructions do not match the image above - the image is just an example. When closing MacTCP - you will be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and proceed to step 5.
 
 <br/><br/>
 <img width=50% height=50% alt="BS_MTCP2" src="https://github.com/BlueSCSI/BlueSCSI-v2/assets/271734/4f4ae5e9-c01f-4ca4-af6a-2cf6f2cb454f">
 <br/><br/>
 
-5. Now open MacTCP and try to ping `1.1.1.1` - if you get a success back, your vintage Mac is now online!
+5. Now open "MacTCP Ping" and try to ping `1.1.1.1` - if you get a success back, your vintage Mac is now online!
 <br/><br/>
 <img src="http://mac84.net/images/bluescsi/BS_MTCP3.png" width=30% height=30%>
 
