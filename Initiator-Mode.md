@@ -1,18 +1,18 @@
 ## Initiator Mode
 
 ### What Is Initiator Mode?
-"Initiator" is the SCSI term for a "Host Device".  For reference, "Target" is the SCSI term for a device like a Hard Drive, CD-ROM, Tape Drive, etc. 
+"Initiator" is the SCSI term for a "Host Device", or "The device which initiates communication on the SCSI bus".  For reference, "Target" is the SCSI term for a device like a Hard Drive, CD-ROM, Tape Drive, etc.  A Target is the device which the Initiator is attempting to communicate with. 
 
-The Initiator can be a Mac, PC, Amiga, SCSI add-in card, whatever acts as the SCSI to machine interface.
+The Initiator can be a Mac, PC, Amiga, SCSI add-in card, etc.  It can even be SCSI hard drives on occasion in later versions of SCSI.
 
 ### Why is it useful?
-This allows you to directly connect your 2023.09a Desktop Hardware version BlueSCSI to a vintage SCSI drive and copy data from it without needing a bootable "Host Device".  So you can directly take a "Drive Image" so to speak, straight onto BlueSCSI.  Significant changes were necessary to enable Initiator Mode, and it does not work with older hardware versions.  It is not expected for Initiator Mode support to be added to other hardware styles due to the higher complexity and manufacturing cost.
+This allows you to directly connect your 2023.09a or 2023.10a Desktop Hardware version BlueSCSI to a vintage SCSI drive and copy data from it without needing a bootable "Host Device".  So you can directly take a "Drive Image" so to speak, straight onto BlueSCSI.  Significant changes were necessary to enable Initiator Mode, and it does not work with older hardware versions.  It is not expected for Initiator Mode support to be added to other hardware styles due to the higher complexity and manufacturing cost.
 
 ### Compatibility
 Initiator Mode has been tested to copy data between BlueSCSI devices, and a few hard drives have been tested as well.  Support for Tape Drives and other Targets is currently unknown, and would require test devices.
 
 ### Instructions
-* Initiator Mode **requires** a Desktop BlueSCSI version 2023.09a
+* Initiator Mode **requires** a Desktop BlueSCSI version 2023.09a or 2023.10a
 
 1.  On your SD card, create a file named `bluescsi.ini` with the following contents:
 
@@ -27,7 +27,7 @@ InitiatorMode=1
 5. Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
 6. Remember termination considerations, both ends of the bus need to be terminated
     * Some Target devices can terminate the bus, but require Termination Power to do so
-    * BlueSCSI can send power to the Termination Power line with the `Back Feed` jumper set, when powered via the floppy power connector or USB-C
+    * BlueSCSI can send power to the Termination Power line with the `Back Feed` jumper set, when powered via the floppy power connector or USB-C (2023.09a only).  2023.10a can be powered via MicroUSB on the Pico stick.
     * BlueSCSI has a built-in terminator that can terminate one side of the bus, set `TRM_ON` by the SCSI connector
 7. Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this, as they usually also include a floppy power connector)
 8. Apply Power to BlueSCSI
