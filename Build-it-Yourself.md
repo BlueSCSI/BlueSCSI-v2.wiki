@@ -26,7 +26,7 @@ The BOM(Bill of Materials) and PNP(Pick and Place) files for each board are in t
 
 ## Assembly Desktop 50 pin
 
-Flash the Pico
+[Flash the Pico](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware)
 
 Solder the 50 pin connector and 4 pin berg. 
 
