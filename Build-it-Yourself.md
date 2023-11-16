@@ -35,9 +35,9 @@ Solder the headers to the Pico.
 **Optional** Solder sockets to the BlueSCSI board if you would like to remove the Pico.
 
 Solder the Pico or Sockets to the board. The Pico's USB port should be facing toward the BlueSCSI logo.
-TIP: To get alignment correct, tack on the four corners of the Pico first. Heat up one corner and push down to ensure it is snug and straight. Repeate for the botton pins.
+TIP: To get alignment correct, tack on the four corners of the Pico first. Heat up one corner and push down to ensure it is snug and straight. Repeat for the bottom pins.
 
-Install pins for jumpers. You should at min install and add jumpers to PWR_ON, TRM_ON and S1/S2. A full list of all board level options can be found [here](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
+Install pins for jumpers. You should at min install and add jumpers to PWR_ON, and TRM_ON. A full list of all board level options can be found [here](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
 
 Inspect your work. Look for any solder balls, bridges, or poor/missed connections.
 
