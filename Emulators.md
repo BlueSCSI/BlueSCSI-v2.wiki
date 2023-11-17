@@ -6,6 +6,12 @@ Thankfully, there is an easy solution that lets you use a BlueSCSI compatible di
 
 Refer to the list of emulators below for specific compatibility information.
 
+## Infinite Mac
+
+[Infinite Mac](https://infinitemac.org/) is an emulator that runs in your browser and backed by Mini vMac, Basilisk, and Sheepshaver (depending on your choice of OS). You can import or export files as well as use BlueSCSI disk images.
+
+A video tutorial of how to use it: https://www.youtube.com/watch?v=2KCb7tuE9Io
+
 ## Mini vMac
 
 Best for System 6 and early System 7.
