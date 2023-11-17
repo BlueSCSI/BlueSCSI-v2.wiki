@@ -6,7 +6,15 @@ Thankfully, there is an easy solution that lets you use a BlueSCSI compatible di
 
 Refer to the list of emulators below for specific compatibility information.
 
+## Mini vMac
+
+Best for System 6 and early System 7.
+
+You must use a patched version of Mini vMac that will allow mounting of BlueSCSI images. It can be found here https://github.com/erichelgeson/minivmac/releases/tag/2023.09.24
+
 ## Basilisk II / Sheep Shaver
+
+Best for System 7.5+ through 9.
 
 These emulators don’t emulate SCSI, but they can use a BlueSCSI image that was created outside of the emulator.
 
@@ -17,10 +25,6 @@ Those images will include the SCSI driver partition needed for real Macintosh sy
 ## PCE / MAME
 
 These emulators DO emulate SCSI! You can use images created from these emulators with the BlueSCSI and vice versa without issue.
-
-## vMac Mini
-
-There is no way to currently use a BlueSCSI image with vMac.
 
 ## Fixing a disk to work with BlueSCSI
 
