@@ -13,6 +13,7 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
 
 ### Instructions
 * Initiator Mode **requires** a Desktop BlueSCSI version 2023.09a or 2023.10a
+* If you have the WiFi model, **you must install** [this firmware update](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/v2023.11.16)
 
 1.  On your SD card, create a file named `bluescsi.ini` with the following contents:
 
