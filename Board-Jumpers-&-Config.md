@@ -34,3 +34,7 @@ To increase brightness a lot, bridge solder jumper JP2.
 **Do not bridge both solder jumpers! This will cause LED damage.**
 
 ![image](https://user-images.githubusercontent.com/3105206/232251645-eb9ddf8b-bc64-4c0e-bdfa-69a13252b189.png)
+
+## Initiator/Target
+
+For selecting Initiator/Target mode. Jumper must be installed for desired role. 
