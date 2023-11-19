@@ -2,10 +2,6 @@
 
 Enables or disables termination. If BlueSCSI is the last device on the SCSI bus it should be in the TRM_ON position.
 
-## S1/S2
-
-Configuration jumpers - Currently unused but will be used in future updates.
-
 ## BOOTSEL (On Pico)
 
 Used to enter flashing mode. Hold and then plug in the USB connection to your computer. The Pico module will appear as a USB drive, and you can now flash `.uf2` files from the release page by dragging them onto it. See [Updating Firmware](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
@@ -37,4 +33,8 @@ To increase brightness a lot, bridge solder jumper JP2.
 
 ## Initiator/Target
 
-For selecting Initiator/Target mode. Jumper must be installed for desired role. 
+For selecting Initiator/Target mode. Jumper must be installed for desired role. Normally Target unless using [[Initiator-Mode]]
+
+## S1/S2
+
+Configuration jumpers - Unused and superseded by the Qwiik connector.
