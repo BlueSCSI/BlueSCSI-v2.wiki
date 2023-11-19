@@ -101,6 +101,8 @@ The following instructions demonstrates the process using [dd](https://ss64.com/
    * The output file from the command is "example.hda". This can be changed in the `of=example.hda` field.
 3. Place the new blank disk image in the root directory of your SD card.
 
+For windows, use [this](http://www.chrysocome.net/dd). No need to install, navigate to the folder and execute command in CMD. Your total disk size would be bs*count.
+
 #### Format HFS for Macs
 
 4. If you do not already have a tool to format SCSI drives, [download Apple HD SC Setup](https://macintoshgarden.org/apps/apple-hd-sc-setup-753-patch). 
