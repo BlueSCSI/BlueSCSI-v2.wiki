@@ -18,6 +18,7 @@ The gerbers listed in this repo are under a non-commercial license. Meaning you 
 * 50 pin right angle connector(2x25, 2.54 pitch)
 * Right angle berg connector
 
+You can substitute berg connector and 50pin connector with ormal pin headers, but attention to polarity is required.
 ### Surface Mount
 
 While it is possible to hand assemble them, we recommend having a vendor like JLCPCB assemble them for you.
@@ -37,7 +38,7 @@ Solder the headers to the Pico.
 Solder the Pico or Sockets to the board. The Pico's USB port should be facing toward the BlueSCSI logo.
 TIP: To get alignment correct, tack on the four corners of the Pico first. Heat up one corner and push down to ensure it is snug and straight. Repeat for the bottom pins.
 
-Install pins for jumpers. You should at min install and add jumpers to PWR_ON, and TRM_ON. A full list of all board level options can be found [here](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
+Install pins for jumpers. You should at min install and add jumpers to PWR_ON, Initiator/Target, and TRM_ON. A full list of all board level options can be found [here](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
 
 Inspect your work. Look for any solder balls, bridges, or poor/missed connections.
 
