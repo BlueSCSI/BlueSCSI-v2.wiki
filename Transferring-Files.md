@@ -6,13 +6,7 @@ You can use the SD Transfer Utility to transfer files to and from your SD card t
 
 ## Using an Emulator
 
-Emulators that support "drive" based images can mount BlueSCSI images as well! 
-
-* [Ample (MAME)](https://github.com/ksherlock/ample)
-* [Basilisk II](https://basilisk.cebix.net/)
-* [SheepShaver](https://sheepshaver.cebix.net/)
-
-**NOTE**: Mini vMac does not work with drive images.
+See the [[Emulators]] page for a list and caveats on emulators that support "drive" based images.
 
 ## CiderPress (Windows)
 
