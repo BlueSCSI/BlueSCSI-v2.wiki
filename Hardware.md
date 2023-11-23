@@ -5,6 +5,15 @@ This page exists to answer questions about what features exist in each version o
 ***
 # Desktop 50 Pin
 
+## 2023.10a
+Features Removed:
+* USB-C power port
+* Micro SD slot
+
+Design Decisions:
+* The 2023.09a board revision was deemed too expensive to move forward with as a long term solution, due to increased production cost, so a few things were removed and changed for affordability reasons
+* Moves Pico to the edge to use built-in micro USB port (Pi Foundation really needs to upgrade this to USB-C)
+
 ## 2023.09a
 Features Added:
 * Initiator Mode
