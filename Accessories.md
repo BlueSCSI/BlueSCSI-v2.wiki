@@ -1,7 +1,5 @@
 # 3D Cases
 
-* [Front Bezel for Power Mac 7000 Series / Power Mac G3 Desktop by GutBomb](https://www.printables.com/model/636613-35-inch-bezel-for-power-macintosh-7000-series-and-)
-
 ## 50 pin
 
 * [Nice option from PotatoFi](https://www.printables.com/model/436327-bluescsi-v2-hard-drive-bay-bracket)
@@ -26,9 +24,11 @@
 
 # Other
 
-## Mounts
+## Bezels
 
+* [Front Bezel for Power Mac 9600 Series by Action Retro](https://www.thingiverse.com/thing:5904294)
 * [Mac LC PDS SD Card Bracket for BlueSCSI by This Does Not Compute](https://www.printables.com/model/287778-mac-lc-pds-sd-card-bracket-for-bluescsi)
+* [Front Bezel for Power Mac 7000 Series / Power Mac G3 Desktop by GutBomb](https://www.printables.com/model/636613-35-inch-bezel-for-power-macintosh-7000-series-and-)
 
 ## Noise Maker
 
