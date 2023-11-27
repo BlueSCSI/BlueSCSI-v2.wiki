@@ -7,12 +7,14 @@
 * Use only ONE image on the SD card, Use one from the Mega drive under the [[Usage]] page.
 * Remove all other SCSI devices on the chain.
 * Try a different SD card (different brand)
+* [Disable](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive#disabling-the-rom-drive) the ROM drive if present.  In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
 * Review your [board jumpers and config](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
   - Is termination off? Turn it on. Is it on? turn it off. (Usually on is correct)
   - Is `PWR_ON` jumper on? 
 
 # When reporting an issue:
 
+* Specify your hardware type (e.g. Desktop) and version (e.g. 2023.03a)
 * Include the full `log.txt` and if present `err.txt`
 * Enable debug in `bluescsi.ini` on the SD Card:
 ```ini
