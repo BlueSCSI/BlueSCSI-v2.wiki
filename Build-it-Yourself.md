@@ -12,7 +12,7 @@ The gerbers listed in this repo are under a non-commercial license. Meaning you 
 
 * Pico or Pico-W. 
   - Note if you get a Pico H (headers) you may need to snip the plastic cross bars off to fit, or raise it slightly before soldering so the cross bars have a gap between them and the components below. You also might need to snip off a small portion of the button leg on the 3D printed case as the Pico button is raised when soldering a Pico H. See image below.
-<img src="https://store.flamelily.co.uk/assets/img/Picoheaders.jpg" width=20%>
+<img src="https://shop.flamelily.co.uk/assets/img/Picoheaders.jpg" width=20%>
 
 * Headers for the Pico (the usually do not come with them)
 * 50 pin right angle connector(2x25, 2.54 pitch)
