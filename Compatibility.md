@@ -42,7 +42,7 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 ### Working
 
-* Lisa GALSCSI
+* Lisa [GALSCSI](https://github.com/alexthecat123/Lisa-GALSCSI-Card)
 
 ## Apple II
 
