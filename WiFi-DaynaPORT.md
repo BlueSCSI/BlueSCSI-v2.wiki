@@ -86,7 +86,9 @@ You will need to set up a static IP of your wireless network.<br>For example, my
 
 # EtherTalk
 
-When configured to use "EtherTalk Alternative" in the Network Control Panel, AppleTalk traffic will be sent over the BlueSCSI network interface to enable AppleShare and other AppleTalk protocols over Wi-Fi.  Since this traffic is sent as multicast though, some wireless access points will not forward it properly.  Multicast traffic must also be sent at the lowest "mandatory data rate" of a Wi-Fi network since it has to be sent to all clients on the network, which means it will be very slow (often slower than wired LocalTalk) and can drop packets.
+When configured to use "EtherTalk Alternative" in the Network Control Panel, AppleTalk traffic will be sent over the BlueSCSI network interface to enable AppleShare and other AppleTalk protocols over Wi-Fi.
+
+Since this traffic is sent as multicast though, some wireless access points will not forward it properly.  Multicast traffic must also be sent at the lowest "[mandatory data rate](https://wirelesslywired.com/2019/05/02/multicast-over-wireless/)" of a Wi-Fi network since it has to be sent to all clients on the network, which means it will be very slow (often slower than wired LocalTalk) and can drop packets.
 
 # Troubleshooting
 
