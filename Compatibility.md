@@ -1,4 +1,4 @@
-We expect compatibility to be very universal - as you test, please add any machines missing here. We've just released so reports are still coming in!
+We expect compatibility to be **universal** As you test, please add any machines missing here.
 
 ## Macintosh
 
@@ -37,6 +37,12 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 * [Mac SCSI Overview](http://chrislawson.net/writing/macdaniel/2k1120cl.shtml)
 * [Vintage Macintosh SCSI Data Transfer Rates](https://mac84.net/web/vintage-macintosh-scsi-data-transfer-rates/)
+
+## Lisa
+
+### Working
+
+* Lisa GALSCSI
 
 ## Apple II
 
