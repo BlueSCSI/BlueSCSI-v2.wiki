@@ -107,4 +107,4 @@ You will not want to use this on a Power Mac where an AAUI or built in ethernet 
 
 A real DaynaPORT connected to a PowerBook 180 using Fetch gets approximately 80kb/sec. The same machine with a BlueSCSI v2 Pico-W gets 60kb/sec.
 
-The Raspberry Pi Pico W is equipped with a 2.4GHz wireless interface and cannot connect to 5GHz wireless networks.
+The Raspberry Pi Pico W is equipped with a 2.4GHz wireless interface and cannot connect to 5GHz Wi-Fi networks.
