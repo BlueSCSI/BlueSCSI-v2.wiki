@@ -6,6 +6,8 @@
 * [Front plate for PowerMac 9600 by Action Retro](https://www.thingiverse.com/thing:5904294)
 * [Stock](https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/cc-nc-hardware/Desktop_50_Pin/PrintedBracket)
 * [BlueSCSI v2 Desktop Mount by Retro Frog](https://www.printables.com/model/420551-bluescsi-v2-desktop-mount)
+* [Amiga 2000 Brackets for BlueSCSI V2 by RobSmithDev](https://www.thingiverse.com/thing:6366822)
+* [BlueSCSI v2 Drive Sled by branchus](https://www.thingiverse.com/thing:6367789)
 
 ## DB25
 
