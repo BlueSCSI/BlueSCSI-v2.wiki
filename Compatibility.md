@@ -251,3 +251,15 @@ For X68000 with SASI interface (original/ACE/PRO (centronics 50 pin connector ma
 System="X68000"
 EnableParity = 0
 ```
+
+## PC-9801
+
+### Working
+There were several 1st party and 3rd parties' SCSI interfaces for PC-9801 series, and the following setting was confirmed with IF-92B. But these specific requirements seem to be very common for the series as these values come from the fact SCSI BIOS requires geometry information obtained via non-standard SCSI commands, and most interfaces assume these values for 3rd party devices. Official boards may need `Vendor=NEC` in addition to the setting below. Note that each interface would have another size limit, e.g. IF-92B v1.10 firmware recognize only <1GB disk, and can use 512MB of it.
+
+```ini
+[SCSI]
+System="Generic"
+SectorsPerTrack=8
+HeadsPerCylinder=32
+```
