@@ -1,6 +1,10 @@
 # What to try first:
 
 * Check for any known issues or gotchas on the [[Compatibility]] page.
+* If you have a Desktop 2023.09a or Desktop 2023.10a:
+   * Verify setting of the Initiator / Target jumper block
+   * For general use, this should be on the Target side
+   * The Initiator side is for use with [Initiator Mode](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Initiator-Mode) only
 * Format with [SD Memory Card Formatter](https://www.sdcard.org/downloads/formatter/) Chose the "Overwrite format" option.
 * Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases)
 * Power the device via USB.
