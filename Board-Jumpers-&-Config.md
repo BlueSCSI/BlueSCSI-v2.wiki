@@ -4,9 +4,10 @@ Enables or disables termination. If BlueSCSI is the last device on the SCSI bus 
 
 ## Initiator/Target
 
-For selecting Initiator/Target mode. Jumper must be installed for desired role. Normally `Target` unless using [[Initiator-Mode]]
+For selecting Initiator/Target mode. Jumper must be installed for desired role, or BlueSCSI *will not work*.
+* Normally `Target` unless using [[Initiator-Mode]]
 
-**Note:** this setting is only on the latest 50 pin desktop style.
+**Note:** this setting is only present on Desktop style BlueSCSI hardware, versions 2023.09a and later.  It is not present on DB25, PowerBook, or C50.
 
 ## BOOTSEL (On Pico)
 
