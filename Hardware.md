@@ -44,6 +44,18 @@ Design Decisions:
 ***
 # DB25
 
+## 2024.01a
+Features Added:
+* PCB is now only as wide as the DB25 connector
+
+Features Removed:
+* S1 and S2 Option Switch Jumpers (these have been unused in the code)
+
+Design Decisions:
+* Some Macs have their DB25 port too close to the Display output or other things
+* Make the whole thing narrower to try and stop collisions
+* Micro SD slot moved further into the PCB, less of the card sticks out now
+
 ## 2023.06a
 Features Added:
 * About 30% shorter
