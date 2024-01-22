@@ -209,6 +209,14 @@ Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so a
 * S-750
 * VX-5080
 
+## Hard disk multitrack recorders
+
+### Working with caveats
+
+#### Yamaha
+* AW4416
+Images must be formatted 'Original'. 'FAT16' does not seem to work.
+
 ## IBM PS/2
 
 ### Working
