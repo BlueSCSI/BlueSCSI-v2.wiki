@@ -207,7 +207,7 @@ Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so a
 #### Roland
 * S-550
 * S-750
-* VX-5080
+* XV-5080
 
 ## Hard disk multitrack recorders
 
