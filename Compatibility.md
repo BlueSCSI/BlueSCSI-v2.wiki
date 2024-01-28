@@ -1,4 +1,5 @@
-We expect compatibility to be **universal** As you test, please add any machines missing here.
+We expect compatibility to be **universal**.
+As you test, please add any machines missing here.
 
 ## Macintosh
 
@@ -224,6 +225,13 @@ Images must be formatted 'Original'. 'FAT16' does not seem to work.
 IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/bus power. <br>
 
 **Please Note!** The boot drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. The _System Partition_ on the boot drive appears to have some kind of check that makes the drive setup hardware specific. Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, **never ever** open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
+
+
+## Intel Professional Workstation LP486E
+
+### Working
+
+[Intel LP486E](https://theretroweb.com/motherboards/s/intel-professional-workstation-lp486sx-20e-) has SCSI controller on motherboard and secondary (?) built-in BIOS supports booting from single internal SCSI drive out of the box.
 
 ## PC Expansion Cards 
  
