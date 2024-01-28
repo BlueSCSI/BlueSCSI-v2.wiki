@@ -99,7 +99,7 @@ There is a <a href="https://www.hddriver.net/en/news.html#hddriver_12_patch">pot
 * Amiga 3000 - Motherboard SCSI
 1. Set `EnableSCSI2=0` in `bluescsi.ini`
 2. If BlueSCSI is not your lowest ID drive, boot from another disk to HDToolBox and save config. After that the Amiga will find it on boot.
-3. Download [SCSI-Prefs](http://m68k.aminet.net/package/disk/misc/SCSI-Prefs) and enable Synchronous Transfer. You need a clock battery to save settings. 
+3. Download [SCSI-Prefs](https://aminet.net/package/driver/media/SCSIPrefs) and enable Synchronous Transfer. You need a clock battery to save settings. 
 
 * Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
 1. Use RDBFlags on Aminet to set synchronous mode for a speed boost. Do not use the P5 tools as they do not understand large disks.
