@@ -217,7 +217,7 @@ Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so a
 #### Yamaha
 * AW4416
 
-Pay attention to what is explained in the AW4416 manual, supplement (v1.2 1.3) and supplement (v2) documents in regards to formatting. 'Original' is used for backing up and restoring songs while 'FAT16' is used for exporting and importing wav files. Disk Jockey v2 may not be the best solution to create images because of multiple partitions and size limitations. Check Custom Disk Images (Advanced) under BlueSCSI Images in the wiki on how to create hda image files for the BlueSCSI v2 connected to the internal SCSI port of the AW4416. The difference between the AW4416 and the AW4416A is that the latter has an ATAPI IDE CD recorder/player, not a SCSI one. In that case an IDE to SD is a the way to go.
+Pay attention to what is explained in the AW4416 manual, supplement (v1.2 1.3) and supplement (v2) documents in regards to formatting. 'Original' is used for backing up and restoring songs while 'FAT16' is used for exporting and importing wav files. Disk Jockey v2 may not be the best solution to create images because of multiple partitions and size limitations. Check Custom Disk Images (Advanced) under BlueSCSI Images in the wiki on how to create hda image files for the BlueSCSI v2 connected to the internal SCSI port of the AW4416. The difference between the AW4416 and the AW4416A is that the latter has an ATAPI IDE CD recorder/player, not a SCSI one. In that case an IDE to SD is a the way to go. Avoid images using ID-6 since it is reserved for the AW4416 itself. If you use the external SCSI connector at the back of the AW4416, be aware an occupant CD recorder/player has ID-3 by default (jumper defined). 
 
 ## IBM PS/2
 
