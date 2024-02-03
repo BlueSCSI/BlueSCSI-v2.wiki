@@ -234,15 +234,19 @@ IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/b
 
 [Intel LP486E](https://theretroweb.com/motherboards/s/intel-professional-workstation-lp486sx-20e-) has SCSI controller on motherboard and secondary (?) built-in BIOS supports booting from single internal SCSI drive out of the box.
 
-## PC Expansion Cards 
- 
-### Working
+## PC 
+
+### Expansion Cards Working
 
 * Adaptec AHA-2930CU 32-bit PCI card (term/bus power, tested in DOS, Win98SE, Win XP)
 * Future Domain TMC-850 8-bit ISA card (term/bus power, tested in DOS)
 * Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <sup>1</sup>
 
 <sup>1</sup> Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
+
+## PC Laptops Working
+
+* Samsung S5200
 
 ## X68000
 
