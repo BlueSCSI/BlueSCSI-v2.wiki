@@ -48,7 +48,9 @@ Millisecond delay after selection, **`255` = automatic (default)**, `0` = no del
 
 `global` or `device`
 
-`0`: Standard, **`1`: Apple (Default)**, `2`: OMTI, `4`: Xebec, `8`: VMS
+`0`: Standard, **`1`: Apple (Default)**, `2`: OMTI, `4`: Xebec, `8`: VMS, `16`: X68000
+
+Prefer a System preset profile instead if provided for Generic/Apple/X68000.
 
 ### Dir
 
