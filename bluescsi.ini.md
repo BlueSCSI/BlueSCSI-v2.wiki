@@ -182,6 +182,12 @@ Disable the ROM drive if it has been loaded to flash, default enabled. `1` to di
 
 Override ROM drive's SCSI ID, default `2`.
 
+### InitiatorMode
+
+`global`
+
+Puts the BlueSCSI into initiator mode instead of Target mode for cloning drives. See [[Initiator-Mode]] for more details on its usage.
+
 ## Less common
 
 ### DisableConfigHook
