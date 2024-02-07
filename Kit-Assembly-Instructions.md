@@ -1,0 +1,40 @@
+**(This page is a work in progress!)**
+
+If you ordered a BlueSCSI v2 kit from [an authorized seller](https://bluescsi.com/) you've come to the right page. These easy to follow instructions will help you solder together your BlueSCSI v2 kit and get you up and running.
+
+# Identifying your BlueSCSI v2 model and version
+The BlueSCSI v2 currently comes in three models, desktop (50-pin), external (DB-25) and laptop (PowerBook) - the visual guide below will help you identify your model.
+
+In addition, each model may have different variations or versions. You can find this version information printed on the PCB itself, these can help identify specific capabilities of each revision.
+
+# Required tools
+It is recommended that you have some basic soldering experience before proceeding to build your BlueSCSI v2. This [YouTube video playlist](https://www.youtube.com/watch?v=M2Jf8cebwCs&list=PLxfPY-Ebzlk1sb7PFoh4DS7f7tuWc4PuN) is a great place to get started on learning the basics of soldering electronics. 
+
+Generally speaking, you'll need a decent quality soldering iron, a solid pair of tweezers, some good quality flux and leaded solder (if available in your country). In addition, a headband magnifier or magnifying tool is strongly recommended so you can verify the quality of your work. A multimeter with a continuity mode function is also helpful to confirm your solder joins are solid.
+
+# Kit assembly for Desktop (50pin) model
+1. Please note, the included Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. You can easily update this firmware as needed using the details on [this page](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
+2. Verify your kit has all the necessary pieces. If you suspect you are missing pieces please reach out to the individual you placed the order from. This model should include the following:
+> * BlueSCSI PCB
+> * Raspberry Pico board
+> * Long pin headers for the Raspberry Pico
+> * 50-pin SCSI header
+> * Berg power connector
+> * A handful of short pin headers and jumpers
+3. **Solder the Raspeberry Pico board to the BlueSCSI PCB:**
+
+There are two methods of doing this. For beginners you can use the pin headers to insert pins into the BlueSCSI PCB, solder them to that board, and then place the Raspberry Pico board onto those pins and solder them to that board. For intermediate users, you can place the Raspberry Pico board directly on top of the BlueSCSI PCB and solder them together directly. This often requires more flux and heat, but may be easier for some individuals.
+
+Details for method 1...
+Details for method 2...
+
+4. **Solder the SCSI header to the PCB:**
+5. **Solder the Berg power connector to the PCB:**
+6. **Solder the required pin headers:**
+7. **Optional pin headers:**
+
+Details about soldering the SCSI header to the PCB.
+# Kit assembly for External (DB-25) model
+# Kit assembly for Laptop (PowerBook) model
+# Testing your BlueSCSI v2
+# Next steps
