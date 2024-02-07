@@ -7,7 +7,7 @@ If you ordered a BlueSCSI v2 kit from [an authorized seller](https://bluescsi.co
 # Identifying your BlueSCSI v2
 The BlueSCSI v2 currently comes in three models, desktop (50-pin), external (DB-25) and laptop (PowerBook) - the visual guide below will help you identify your model.
 
-In addition, each model may have different versions. You can find this version information printed on the PCB itself, sometimes it may be located on the underside of the PCB. This version or revision number may be important to note to support future functionality.
+In addition, each model may have different versions. You can find this version information printed on the PCB itself, sometimes it may be located on the underside of the PCB. The image below shows this information circled. These details may be used to determine support for future functionality.
 
 ![BSv2_Version_Info_New](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/94d1327d-7a06-4f66-8621-9b7d5b26af02)
 
