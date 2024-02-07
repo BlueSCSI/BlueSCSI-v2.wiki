@@ -17,9 +17,9 @@ Generally speaking, you'll need a decent quality soldering iron, a solid pair of
 # Kit assembly for Desktop (50pin) model
 1. Please note, the included Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. You can easily update this firmware as needed using the details on [this page](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
 2. Verify your kit has all the necessary pieces. If you suspect you are missing pieces please reach out to the individual you placed the order from. This model should include the following:
-> * BlueSCSI PCB
+> * BlueSCSI PCB (desktop version)
 > * Raspberry Pico board
-> * Long pin headers for the Raspberry Pico
+> * Long pin headers (x2) for the Raspberry Pico
 > * 50-pin SCSI header
 > * Berg power connector
 > * A handful of short pin headers and jumpers
