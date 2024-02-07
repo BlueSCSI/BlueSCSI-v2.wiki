@@ -7,6 +7,8 @@ The BlueSCSI v2 currently comes in three models, desktop (50-pin), external (DB-
 
 In addition, each model may have different variations or versions. You can find this version information printed on the PCB itself, these can help identify specific capabilities of each revision.
 
+![BlueSCSI v2 Desktop and External](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/a49c3932-0233-4792-acc3-edd671988248)
+
 # Required tools
 It is recommended that you have some basic soldering experience before proceeding to build your BlueSCSI v2. This [YouTube video playlist](https://www.youtube.com/watch?v=M2Jf8cebwCs&list=PLxfPY-Ebzlk1sb7PFoh4DS7f7tuWc4PuN) is a great place to get started on learning the basics of soldering electronics. 
 
