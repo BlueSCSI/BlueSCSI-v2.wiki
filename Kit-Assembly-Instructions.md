@@ -156,6 +156,9 @@ If you suspect you are missing pieces please reach out to the individual you pla
 > * 40-pin SCSI header
 > * 2-pin terminator power header & jumper
 ### 3. Solder on and adjust the 40-pin SCSI connector:
+The BlueSCSI PCB has a label noting "Connector On Underside", the bulk of the connector must be on the underside of the board, with the pins being soldered into place on the side with this text.
+
+_Please note:_ One pin from this 40-pin connector must be cut in order for most laptop SCSI cables to connect to them. This is pin is noted on the BlueSCSI PCB.
 ### 4. Solder on 2-pin termination header:
 
 
@@ -174,10 +177,10 @@ We want you to enjoy your BlueSCSI, so please review the following to get the mo
 
 Please familiarize yourself with the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page, it contains useful information and some great video tutorials to help you get up and running with your BlueSCSI.
 
-**Did you know the BlueSCSI automatically creates a helpful log file (`log.txt`) on your SD card when it's powered on? **
-It's true! This can be very helpful in troubleshooting common issues or simply reviewing information, such as the amount of voltage your Raspberry Pico board is getting, or if your hard drive images are being detected properly. 
+**Did you know the BlueSCSI automatically creates a helpful log file (`log.txt`) on your SD card when it's powered on?**
+It's true! This can be very helpful in troubleshooting common issues or simply confirming information, such as the amount of voltage your Raspberry Pico board is getting, or if your hard drive images are being detected properly. 
 
-Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. A detailed `debug` mode can also be enabled to help you log specific actions or issues. Please note, the log file will be overwritten the next time you turn your BlueSCSI on, so be sure to copy it elsewhere if it's important to you.
+Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. A detailed `debug` mode can also be enabled to help you log specific actions or narrow down issues. Please note, the log file is overwritten every time the BlueSCSI is turned on, so be sure to copy your log file to your PC if you need to save it.
 
 ## Troubleshooting Tips
 
