@@ -159,5 +159,18 @@ If you suspect you are missing pieces please reach out to the individual you pla
 ### 4. Solder on 2-pin termination header:
 
 
-# Testing your BlueSCSI v2
-# Next steps
+# Testing your newly assembled BlueSCSI
+
+Now that your BlueSCSI is fully assembled you can perform a few quick tests to ensure it is functioning correctly. First, plug in a USB cable into the Raspberry Pico board. If the green light on the Raspberry Pico flashes, followed by the other LEDs on the BlueSCSI PCB, then your BlueSCSI is likely operating correctly. You can now unplug the USB cable.
+
+Next, insert a blank FAT32 or exFAT formatted MicroSD or SD card into your BlueSCSI. Again, plug in a USB cable into the Raspberry Pico board. The lights should come on again. Wait a few seconds and remove the USB cable. A **log file** will be created on your SD card, insert the card into your computer and look for this text file and open it.
+
+If you do not see the lights blink correctly, or the log file is not appearing on your SD card you may need to recheck your soldering work or try another SD card. Please see the [Troubleshooting](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting) section for additional help.
+
+# Next Steps and Tips
+
+If you are new to the BlueSCSI here are a few things to keep in mind as you use this product.
+
+1. If something does not appear to be working try another SCSI cable, USB cable or SD card. The majority of problems users experience with the BlueSCSI often involve one of these components. 
+2. If you are having trouble with your SD card please try another SD card. Even if an SD card appears to function, it never hurts to try another SD card to see if your issue goes away. Counterfeit, heavily used or corrupt SD cards can often cause unexpected behavior.
+3. Always backup your hard drive images! Just because an SD card is solid state does not mean it cannot fail. We strongly recommend you regularly backup your hard drive images from your BlueSCSI's SD card to your computer or the cloud to prevent data loss. 
