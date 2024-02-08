@@ -1,6 +1,6 @@
 # Macintosh
 
-## Using the BlueSCSI SD Transfer Utility (Beta)
+## Using the BlueSCSI SD Transfer Utility
 
 You can use the BlueSCSI [[Toolbox]] SD Transfer Utility to transfer files to and from your SD card to your vintage Macintosh.
 
@@ -16,3 +16,6 @@ See the [[Emulators]] page for a list and caveats on emulators that support "dri
 
 Old versions of Disk Utility on MacOSX can mount these HFS images if the file extension is `.img`
 
+# FAT16/32
+
+[WinImage](https://www.winimage.com/download.htm)
