@@ -3,6 +3,7 @@
 * [Home](/BlueSCSI/BlueSCSI-v2/wiki)
 * Getting Started
     * [Build It Yourself](Build-it-Yourself)
+    * [Kit Assembly Instructions](Kit-Assembly-Instructions)
     * [Usage](Usage)
     * [Images](BlueSCSI-Images)
     * [Emulators](Emulators)
