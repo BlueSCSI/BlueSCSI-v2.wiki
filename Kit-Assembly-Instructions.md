@@ -181,7 +181,7 @@ We want you to enjoy your BlueSCSI, so please review the following to get the mo
 
 Please familiarize yourself with the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page, it contains useful information and some great video tutorials to help you get up and running with your BlueSCSI. Afterwards, explore the rest of the documentation - it provides helpful information for all aspects of using your BlueSCSI.
 
-**Did you know the BlueSCSI automatically creates a helpful log file (`log.txt`) on your SD card when it's powered on?**
+**Did you know the BlueSCSI automatically creates a helpful log file on your SD card when it's powered on?**
 It's true! This can be very helpful in troubleshooting common issues or simply confirming information, such as the amount of voltage your Raspberry Pico board is getting, or if your hard drive images are being detected properly. 
 
 Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. A detailed `debug` mode can also be enabled to help you log specific actions or narrow down issues. Please note, the log file is overwritten every time the BlueSCSI is turned on, so be sure to copy your log file to your PC if you need to save it.
