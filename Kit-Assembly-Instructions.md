@@ -1,5 +1,3 @@
-**(This page is a work in progress!)**
-
 If you ordered a BlueSCSI v2 kit from [an authorized seller](https://bluescsi.com/) you've come to the right page. These easy to follow instructions will help you solder together your BlueSCSI v2 kit and get you up and running.
 
 ![BS_Products_Hero_Image](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/690a8264-6f9b-469b-b47d-464d46d0a963)
@@ -134,16 +132,18 @@ With the BlueSCSI PCB facing up, insert one 20-pin header into the 40-pin Raspbe
 
 ### 6. Solder on the Raspberry Pico board:
 
-Place the BlueSCSI PCB facing up, the 20-pin headers you just soldered should be facing up. Guide the Raspberry Pico PCB onto the headers. Be sure to follow the USB arrow diagram on the BlueSCSI PCB to ensure the Pico board is placed correctly. **The Pico's USB port must be facing the direction of the arrow!** 
+Place the BlueSCSI PCB facing up, the 20-pin headers you just soldered should be facing up. Guide the Raspberry Pico PCB onto the headers. Be sure to follow the USB arrow diagram on the BlueSCSI PCB to ensure the Pico board is placed correctly. **The Pico's USB port must be facing the direction of the arrow!**
+
+![External_Pico_Board](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/3c5bcf6b-bf7b-412f-b58a-ec5087710237)
 
 Solder each corner of the Pico board down to tack it in place. Solder the remaining areas until everything is connected. This can require a lot of flux and solder, so take your time.
 
 _That's it, the assembly of your external BlueSCSI is complete!_
 
-![External_Pico_Board](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/3c5bcf6b-bf7b-412f-b58a-ec5087710237)
-
-
 # Kit assembly for Laptop (PowerBook) model
+
+_**This section is a work in progress and has not yet been completed!**_
+
 ![BS_Laptop_Hero_Temp](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/b46d2bdc-8643-4989-a860-1e80ce101198)
 
 ### 1. About Raspberry Pico firmware:
