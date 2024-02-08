@@ -172,23 +172,28 @@ If you do not see the lights blink correctly, or the log file is not appearing o
 ## Next Steps
 We want you to enjoy your BlueSCSI, so please review the following to get the most out of it.
 
-Please familiarize yourself with the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page, it contains useful information and video tutorials to help you get up and running with your BlueSCSI.
+Please familiarize yourself with the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page, it contains useful information and some great video tutorials to help you get up and running with your BlueSCSI.
 
-Did you know the BlueSCSI automatically creates a log file (`log.txt`) in the root directory of your SD card when it's powered on? It's true! This can be very helpful in troubleshooting common issues or simply reviewing information, such as the amount of voltage your Raspberry Pico board is getting, or if your hard drive images are being detected properly. You a detailed `debug` mode can also be enabled to help you log specific actions or issues.
+**Did you know the BlueSCSI automatically creates a helpful log file (`log.txt`) on your SD card when it's powered on? **
+It's true! This can be very helpful in troubleshooting common issues or simply reviewing information, such as the amount of voltage your Raspberry Pico board is getting, or if your hard drive images are being detected properly. 
 
+Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. A detailed `debug` mode can also be enabled to help you log specific actions or issues. Please note, the log file will be overwritten the next time you turn your BlueSCSI on, so be sure to copy it elsewhere if it's important to you.
 
 ## Troubleshooting Tips
 
 ### 1. Check the three C's! (Cables, cards, and configuration)
-Remember the three C's! If something does not appear to be working it could be an issue with a cable, card, or the configuration of your BlueSCSI. Try another SCSI cable, USB / berg power cable, or SD card. You should also triple check the name of your disk images and your SCSI termination configuration. 
+Remember the three C's! If something does not appear to be working it could be an issue with a cable, SD card, or the configuration of your BlueSCSI. Try another SCSI cable, USB / berg power cable, or SD card. Ensure your SCSI devices, including the BlueSCSI, are properly terminated and do not have any conflicting SCSI ID numbers. Refer to the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page to ensure your disk images are named properly.
 
-The majority of problems users experience with the BlueSCSI often involve one of these areas, so it's worth your time to review them carefully before consulting others for assistance. Remember, the log file of your BlueSCSI is a great way to try and diagnose issues. However, the log file is overwritten every time the BlueSCSI is powered on, so be sure to copy or move it if you're trying to troubleshoot something.
+The majority of problems users experience with the BlueSCSI often involve one of these areas, so it's worth your time to review them carefully before consulting others for assistance. In addition, the BlueSCSI's built in logging functionality is a great way to try and diagnose issues. Each time the BlueSCSI turns on a `log.txt` file is created on the root of the SD card. Keep in mind that this log file will be overwritten every time the BlueSCSI is powered on, so be sure to copy or move it when troubleshooting an issue.
+
+Finally, check the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page to see if your computer or device requires special configuration. For example, the Macintosh Plus requires a special `.ini` configuration file to get things to work smoothly.
+
 ### 2. Verify SCSI Termination Settings
-Devices on a SCSI chain usually require specific termination settings in order to function correctly. Generally speaking, a SCSI chain must be terminated at both ends to operate properly. For example, if you have a computer with a single SCSI connector and you are connecting to a single SCSI device (Like a BlueSCSI or a hard drive) both the computer and the device must have termination enabled. 
+Devices on a SCSI chain usually require specific termination settings in order to function correctly. Generally speaking, a SCSI chain must be terminated at both ends to operate properly. For example, if you have a computer with a single SCSI connector and you are connecting to a single SCSI device (like a BlueSCSI or a hard drive) both the computer and the device must have termination enabled. 
 
-If termination is turned off on either side of the chain, your SCSI device may not be visible to the SCSI controller on the computer, or you may experience unexpected behavior. Of course different devices and computer systems may have different requirements, so be sure to refer to your computer or device's documentation for additional details.
+If termination is turned off on either side of the chain, your SCSI device may not be visible to the SCSI controller on the computer, or you may experience unexpected behavior. Of course different devices and computer systems may have different requirements, so be sure to refer to your computer or device's documentation for additional details. And of course, also ensure you don't have conflicting SCSI IDs!
 ### 3. Try another SD Card or format it
-If you are having trouble with your SD card please try another SD card. Even if an SD card appears to function, it never hurts to try another SD card to see if your issue goes away. Counterfeit, heavily used or corrupt SD cards can often cause unexpected behavior. We also recommend using this [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) to completely overwrite any SD cards that may be causing you problems.
+If you are having trouble with your SD card please try another SD card. Even if an SD card appears to function, it never hurts to try another SD card to see if your issue goes away. Counterfeit, heavily used or corrupt SD cards can often cause unexpected behavior. We strongly recommend using this [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) to completely overwrite any SD cards that may be causing you problems.
 ### 4. Check the documentation
 The BlueSCSI [wiki](https://github.com/BlueSCSI/BlueSCSI-v2/wiki) has everything you need to know about using your BlueSCSI. It was written with you in mind and can help with configuration, SCSI ID usage, updating the firmware and even troubleshooting common issues. This wiki should be consulted and reviewed carefully before looking elsewhere for assistance. Most people will direct you back to the wiki if you ask questions that are already covered on the wiki. In addition, there is a great community of BlueSCSI users and contributors on the [Open Retro SCSI Discord.](https://discord.gg/GKcvtgU7P9).
 ### 5. Always backup your SD card!
