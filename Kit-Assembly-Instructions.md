@@ -33,6 +33,7 @@ Generally speaking, you'll need a decent quality soldering iron, a solid pair of
 
 On the top of the PCB (the BlueSCSI logo should be facing up) ease the black 50-pin SCSI header into the space marked "SCSI Connector Here". The connector should be positioned as shown in the photo, with the pins facing away from the SD card slot. (This assumes your 50-pin SCSI connector is a 90 degree angle part)
 Tip: Flip the board upside-down and ensure the connector is still flush with the board. Then solder the four corner pins to help keep the connector in place while you solder the rest of the pins.
+
 ![Desktop_Step_SCSI50_Circled](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/1774051c-122d-4639-97b7-03d2203f96ce)
 
 4. **Solder the Berg power connector to the PCB:**
@@ -40,13 +41,62 @@ Tip: Flip the board upside-down and ensure the connector is still flush with the
 On the top of the PCB (the BlueSCSI logo should be facing up) ease the white 4-pin berg power connector into the space shown below in the image, the pins should be facing away from the SD card slot.
 
 ![Desktop_Step_BergPowerCircled](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/f4581fa7-2e9b-46c8-9eac-518443b05766)
-5. **Solder the Raspberry Pico board to the BlueSCSI PCB:**
-There are two methods of doing this. For beginners you can use the pin headers to insert pins into the BlueSCSI PCB, solder them to that board, and then place the Raspberry Pico board onto those pins and solder them to that board. For intermediate users, you can place the Raspberry Pico board directly on top of the BlueSCSI PCB and solder them together directly. This often requires more flux and heat, but may be easier for some individuals.
 
-Details for method 1...
-Details for method 2...
-6. **Solder the required pin headers:**
-7. **Optional pin headers:**
+5. **Solder the Raspberry Pico board to the BlueSCSI PCB:**
+
+> There are two methods of attaching the Raspberry Pico board to the PCB. Depending on your soldering skill level, you may prefer one method to another.
+
+**Method 1: For beginners - Using pin headers** 
+
+You'll be using the two 20-pin pin headers and soldering them onto the BlueSCSI PCB. Then, you'll place the Raspberry Pico board onto those pins and solder the Pico board to the pin headers you just soldered to the BlueSCSI PCB.
+
+![Desktop_Step_Pico_Headers](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/6b3a9690-cc24-4f13-b916-378a34bc2b5f)
+
+First, insert one 20-pin header row into the 40-pin Raspberry Pico area. The side with the shorter pins should be inserted into the board so the longer pins face up. Flip the BlueSCSI v2 PCB upside-down and solder one pin from each side to help the connector stay in place. Be careful to ensure the pin header is flush with the PCB, or things can become misaligned. Repeat this step for the other header. Once they are tacked down, solder the remaining pins in place.
+
+![Desktop_Step_Pico_Headers2](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/8052a1a6-d546-447f-81b5-d9c13855aa0f)
+
+Next, place the Raspberry Pico board onto the pins you just soldered into place. Follow the USB arrow diagram on the PCB to ensure the Pico board is placed correctly, the Pico's USB port should be facing away from the direction of the arrow. Solder each corner of the Pico board down to tack it in place. Solder the remaining areas until everything is connected. This can require a lot of flux and solder, so take your time.
+
+
+**Method 2: For advanced users - Soldering directly to the PCB**
+
+You'll be placing the the Raspberry Pico board directly on top of the BlueSCSI PCB and soldering them together directly. This may require a lot more flux, solder and heat, but it may be quicker to assemble for some individuals.
+
+![Desktop_Step_Pico_Flush1](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/35eab69e-9d25-4b5b-a85c-44483490904d)
+
+First, place the Pico board on top of the BlueSCSI PCB. Follow the USB arrow diagram on the PCB to ensure the Pico board is placed correctly, the Pico's USB port should be facing away from the direction of the arrow.
+
+To help align the Pico board onto the PCB you can borrow some pin headers and insert them into the holes. Place a liberal amount of flux around the perimeter of the Pico board. Solder each corner of the Pico board down to tack it in place. Once done, you can remove the pin headers. Solder the remaining areas until everything is connected. This can require a lot of flux and solder, so take your time.
+
+![Desktop_Step_Pico_Flush2](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/41076228-5c6b-4a0f-bbf6-28a5d0b1e086)
+
+6. **Pin headers and Jumpers:**
+
+The BlueSCSI v2 desktop PCB can be configured by the use of jumpers connected to header pins. Some optional features can be used by installing additional pin headers and using jumpers. Additional information about these jumpers and their configuration can be found [here]
+(https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config). This guide will show you how to install all the required headers.
+
+7. **Solder the Termination header (required):**
+
+This header controls if SCSI termination is enabled or disabled. SCSI termination is a critical feature of any SCSI device - this header must be installed. 
+
+Align the three pin header into the "TRM_ON/TRM_OFF" area of the PCB. The header side with the short pins should be inserted into the PCB so the longer pins point up. Flip the board over and hold the header flush to the board, tack on one pin with solder and flux - be careful not to touch the metal pins while you solder or you can burn yourself. Solder the remaining pins so the header is secure. You can now install a jumper onto the Termination On or Off position as desired.
+
+![Desktop_Term_Header](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/5e064c42-59ba-43f6-b8ab-605f8d4cead1)
+
+8. **Solder the SCSI mode header (required):**
+
+This header controls the SCSI mode of the BlueSCSI, the default position should be set to **Target**. If you wish to use [Initiator Mode](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Initiator-Mode) you must switch the position to "Initiator". This header is required and must be installed. 
+
+Align the three pin header into the "Target/Initiator" area of the PCB. The header side with the short pins should be inserted into the PCB so the longer pins point up. Flip the board over and hold the header flush to the board, tack on one pin with solder and flux - be careful not to touch the metal pins while you solder or you can burn yourself. Solder the remaining pins so the header is secure. You can now install a jumper onto this header to set the desired SCSI mode.
+
+
+9. **Solder the Power header (required):**
+
+This header controls the flow of power from the Berg power connector to the BlueSCSI. A jumper should be installed on this header if you are using the Berg power connector for powering the BlueSCSI. If you are instead powering the BlueSCSI via the Raspberry Pico's USB port you technically don't need this header or jumper installed. However, your needs may change - so it is **strongly recommended** that you install this header.
+
+Align the two pin header into the "PWR_ON" area of the PCB. The header side with the short pins should be inserted into the PCB so the longer pins point up. Flip the board over and hold the header flush to the board, tack on one pin with solder and flux - be careful not to touch the metal pins while you solder or you can burn yourself. Solder the remaining pin so the header is secure. You can now install a jumper onto this header to enable power via the Berg connector.
+
 
 Details about soldering the SCSI header to the PCB.
 # Kit assembly for External (DB-25) model
