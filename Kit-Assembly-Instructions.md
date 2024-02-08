@@ -35,7 +35,8 @@ If you suspect you are missing pieces please reach out to the individual you pla
 ### 3. Solder the SCSI header to the PCB:
 
 On the top of the PCB (the BlueSCSI logo should be facing up) ease the black 50-pin SCSI header into the space marked "SCSI Connector Here". The connector should be positioned as shown in the photo, with the pins facing away from the SD card slot. (This assumes your 50-pin SCSI connector is a 90 degree angle part)
-Tip: Flip the board upside-down and ensure the connector is still flush with the board. Then solder the four corner pins to help keep the connector in place while you solder the rest of the pins.
+
+Flip the board upside-down and ensure the connector is still flush with the board. Then solder the four corner pins to help keep the connector in place while you solder the rest of the pins.
 
 ![Desktop_Step_SCSI50_Circled](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/1774051c-122d-4639-97b7-03d2203f96ce)
 
@@ -82,13 +83,16 @@ The BlueSCSI v2 desktop PCB can be configured by the use of jumpers connected to
 
 This header controls if SCSI termination is enabled or disabled. SCSI termination is a critical feature of any SCSI device - this header must be installed. 
 
+![Desktop_Term_Header](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/5e064c42-59ba-43f6-b8ab-605f8d4cead1)
+
 Align the three pin header into the "TRM_ON/TRM_OFF" area of the PCB. The header side with the short pins should be inserted into the PCB so the longer pins point up. Flip the board over and hold the header flush to the board, tack on one pin with solder and flux - be careful not to touch the metal pins while you solder or you can burn yourself. Solder the remaining pins so the header is secure. You can now install a jumper onto the Termination On or Off position as desired.
 
-![Desktop_Term_Header](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/5e064c42-59ba-43f6-b8ab-605f8d4cead1)
 
 ### 8. Solder the SCSI mode header (required):
 
 This header controls the SCSI mode of the BlueSCSI, the default position should be set to **Target**. If you wish to use [Initiator Mode](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Initiator-Mode) you must switch the position to "Initiator". This header is required and must be installed. 
+
+![Desktop_Target_Header](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/41b38098-f14a-4f52-914a-00c518f8fe3c)
 
 Align the three pin header into the "Target/Initiator" area of the PCB. The header side with the short pins should be inserted into the PCB so the longer pins point up. Flip the board over and hold the header flush to the board, tack on one pin with solder and flux - be careful not to touch the metal pins while you solder or you can burn yourself. Solder the remaining pins so the header is secure. You can now install a jumper onto this header to set the desired SCSI mode.
 
@@ -96,6 +100,8 @@ Align the three pin header into the "Target/Initiator" area of the PCB. The head
 ### 9. Solder the Power header (required):
 
 This header controls the flow of power from the Berg power connector to the BlueSCSI. A jumper should be installed on this header if you are using the Berg power connector for powering the BlueSCSI. If you are instead powering the BlueSCSI via the Raspberry Pico's USB port you technically don't need this header or jumper installed. However, your needs may change - so it is **strongly recommended** that you install this header.
+
+![Desktop_Power_Header](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/0bea0d4f-5e5b-494a-b5a3-bd22624afef5)
 
 Align the two pin header into the "PWR_ON" area of the PCB. The header side with the short pins should be inserted into the PCB so the longer pins point up. Flip the board over and hold the header flush to the board, tack on one pin with solder and flux - be careful not to touch the metal pins while you solder or you can burn yourself. Solder the remaining pin so the header is secure. You can now install a jumper onto this header to enable power via the Berg connector.
 
