@@ -17,7 +17,7 @@ Generally speaking, you'll need a decent quality soldering iron, a solid pair of
 
 To test your BlueSCSI you'll need a Berg power cable or an appropriate USB cable (one that fits into your Raspberry Pico board) to power the BlueSCSI on. You'll also need an SD card or microSD card to test further functionality.
 
-# Kit assembly for Desktop (50pin) model
+# Kit assembly for Desktop (50-pin) model
 ![BS_Desktop_Hero](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/1ee37e80-37ec-4702-b550-ef99404bef3f)
 
 ### 1. About Raspberry Pico firmware:
