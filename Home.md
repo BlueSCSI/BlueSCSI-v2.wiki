@@ -1,6 +1,13 @@
-BlueSCSI is an open source, open hardware, and open design SCSI solution for vintage computers. It is built by a community of makers, and you! 
+BlueSCSI is an open source, open hardware, and open design SCSI solution for vintage computers. It's designed to replace a SCSI hard drive inside of your vintage computer or device, but it can also do so much more! It is built by a community of makers, and you! Checkout the BlueSCSI v2 announcement at [https://bluescsi.com/v2](https://bluescsi.com/v2)
 
-Checkout the announcement at [https://bluescsi.com/v2](https://bluescsi.com/v2)
+## Just received a BlueSCSI?
+> * If you received a BlueSCSI kit, please refer to these [kit assembly instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Kit-Assembly-Instructions).
+
+This section will help get you started with using your BlueSCSI. This wiki has plenty of helpful pages located on the sidebar of this page, in addition you can use the search function to help find a topic.
+
+The BlueSCSI uses a Raspberry Pi Pico board and an SD card to emulate the functionality of a hard drive, CD drive, removable storage drive, or even a floppy drive! This is accomplished by using disk image files on your SD card. These image files are presented to your vintage computer or device as a real SCSI drive, so your system is unaware it's actually using a modern BlueSCSI. You can even use multiple disk images and disk types (hard drive, CD, etc.) at the same time.
+
+You can use premade image files created by members of the community or create your own, check out the [BlueSCSI Images](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/BlueSCSI-Images) page for details. Disk image files must be named using a **special naming convention** so the BlueSCSI understands what type of device the image file is emulating (hard drive, optical disc, removable disk, etc). These file names also designate the SCSI ID, LUN and sector size of the disk image. Please see the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page for helpful examples of how to name your disk images.
 
 ## Looking for Support?
 
