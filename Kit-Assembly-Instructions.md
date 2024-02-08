@@ -6,7 +6,7 @@ If you ordered a BlueSCSI v2 kit from [an authorized seller](https://bluescsi.co
 # Identifying your BlueSCSI v2
 The BlueSCSI v2 currently comes in three models, desktop (50-pin), external (DB-25) and laptop (PowerBook). The sections below you guide you through assembling each of these versions, the visual guide below will help you identify your model.
 
-In addition, each model has a version number, for example: `V2 - 2023.10a`. These details may be used to determine support for future functionality. You can find this version information printed on the PCB itself, sometimes it may be located on the underside of the PCB. The image below shows a circle around where you can find this information. 
+In addition, each model has a version number, for example: `V2 - 2023.10a`. These details are handy to understand what version you have and determine support for future functionality. You can find this version information printed on the PCB itself, sometimes it may be located on the underside of the PCB. The image below shows a circle around where you can find this information. 
 
 ![BSv2_Version_Info_New](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/94d1327d-7a06-4f66-8621-9b7d5b26af02)
 
@@ -25,7 +25,7 @@ The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. 
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. This model should include the following:
 
-> * BlueSCSI PCB (desktop version)
+> * BlueSCSI PCB (desktop version) V2 - 2023.10a
 > * Raspberry Pico board
 > * Long 20-pin headers (x2) for the Raspberry Pico
 > * 50-pin SCSI port
@@ -116,7 +116,7 @@ _That's it, the assembly of your desktop BlueSCSI is complete!_
 The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on [this page](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. The external model should include the following:
-> * BlueSCSI PCB (external version)
+> * BlueSCSI PCB (external version) - V2 2023.06a
 > * Raspberry Pico board
 > * Long 20-pin headers (x2) for the Raspberry Pico
 > * 25-pin SCSI port
@@ -154,7 +154,7 @@ _**This section is a work in progress and has not yet been completed!**_
 The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on [this page](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. The laptop model should include the following:
-> * BlueSCSI PCB (laptop version)
+> * BlueSCSI PCB (laptop version) V2 - 2022.11b
 > * Raspberry Pico board
 > * Long 20-pin headers (x2) for the Raspberry Pico
 > * 40-pin SCSI header
