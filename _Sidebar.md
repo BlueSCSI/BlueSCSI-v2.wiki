@@ -5,6 +5,7 @@
     * [Build It Yourself](Build-it-Yourself)
     * [Kit Assembly Instructions](Kit-Assembly-Instructions)
     * [Usage](Usage)
+        * [PC Disk Drives](PC-Disk-Drives)
     * [Images](BlueSCSI-Images)
     * [Emulators](Emulators)
     * [**Troubleshooting**](Troubleshooting)
