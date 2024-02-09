@@ -1,4 +1,3 @@
-# Troubleshooting
 If you run into an issue or your BlueSCSI is not working as expected please review the topics on this page. 
 
 Most problems can often be resolved by trying another SCSI cable, verifying termination settings, checking the jumpers or configuration of your BlueSCSI, using another power source (Berg or USB cable), or trying another SD card.
