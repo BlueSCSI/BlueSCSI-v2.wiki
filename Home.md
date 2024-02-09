@@ -16,8 +16,8 @@ You can use premade image files created by members of the community or create yo
 
 ## Looking for Support?
 
-* Try the [[Troubleshooting]] guide first.
-* [Discord](https://discord.gg/GKcvtgU7P9)
+* Try the new and improved [[Troubleshooting]] guide first!
+* [Open Retro SCSI Discord](https://discord.gg/GKcvtgU7P9)
 * [TinkerDifferent](https://tinkerdifferent.com)
 * [GitHub Discussions](https://github.com/BlueSCSI/BlueSCSI-v2/discussions)
 
