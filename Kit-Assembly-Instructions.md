@@ -195,13 +195,21 @@ The majority of problems users experience with the BlueSCSI often involve one of
 
 Finally, check the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page to see if your computer or device requires special configuration. For example, the Macintosh Plus requires a special `.ini` configuration file to get things to work smoothly.
 
-### 2. Verify SCSI Termination Settings
+### 2. Understanding the LED patterns on the BlueSCSI
+
+The BlueSCSI has two LED lights for power and activity (labeled "PWR" and "ACT"), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of this behavior, see the [https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting](Troubleshooting) page for additional details and exmaples.
+
+* The LED on the Pico board flashes 5 times, this indicates that the BlueSCSI does not detect a valid SD card. If this occurs, try another brand or type of SD card. You should also try formatting the SD card using the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "Overwrite format" option selected. 
+
+* The LED on the Pico board flashes 3 times, this indicates that the BlueSCSI cannot find any valid disk images. If this occurs, verify you are using the correct naming convention detailed on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
+
+### 3. Verify SCSI Termination Settings
 Devices on a SCSI chain usually require specific termination settings in order to function correctly. Generally speaking, a SCSI chain must be terminated at both ends to operate properly, but devices in between these ends do not require termination. For example, if you have a computer with a single SCSI port and you are connecting to a single SCSI device (like a BlueSCSI or a hard drive) both the computer and the device must have termination enabled. 
 
 If termination is turned off on either side of the chain, your SCSI device may not be visible to the SCSI controller on the computer, or you may experience unexpected behavior. Of course different devices and computer systems may have different requirements, so be sure to refer to your computer or device's documentation for additional details. In addition, always ensure you don't have conflicting SCSI IDs! If two devices are set to the same SCSI ID one or both of them will not be seen by your SCSI controller.
-### 3. Try another SD Card or format it
+### 4. Try another SD Card or format it
 If you are having trouble with your SD card please try another SD card. Even if an SD card appears to function, it never hurts to try another SD card to see if your issue goes away. Heavily used, counterfeit, or corrupt SD cards can often cause unexpected behavior. We strongly recommend using this [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) to completely overwrite any SD cards that may be causing you problems.
-### 4. Check the Documentation
+### 5. Check the Documentation
 The BlueSCSI [wiki](https://github.com/BlueSCSI/BlueSCSI-v2/wiki) has everything you need to know about using your BlueSCSI. It was written with you in mind and can help with configuration, SCSI ID usage, updating the firmware and even troubleshooting common issues. This wiki should be consulted and reviewed carefully before looking elsewhere for assistance. Most people will direct you back to the wiki if you ask questions that are already covered on the wiki. In addition, there is a great community of BlueSCSI users and contributors on the [Open Retro SCSI Discord](https://discord.gg/GKcvtgU7P9) and on [TinkerDifferent](https://tinkerdifferent.com/).
-### 5. Always backup your SD card!
+### 6. Always backup your SD card!
 Although your SD card is a solid state device it does not mean it cannot fail unexpectedly or become damaged. We strongly recommend you regularly backup your hard drive images from your BlueSCSI's SD card to your computer or the cloud to prevent data loss.
