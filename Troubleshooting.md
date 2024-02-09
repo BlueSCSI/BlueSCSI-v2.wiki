@@ -42,7 +42,7 @@ Try one of the premade hard drive images available on the [Usage](https://github
 
 ### The external activity LED does not light up. When the computer accesses an emulated disk drive the activity LED remains dark.
 * Confirm the polarity of the LED to ensure it is installed correctly
-* The computer may not be providing enough termination power on the SCSI bus. Measure the voltage on the PWR_ON header with a multimeter. If this measures below 4 volts try supplying external power through the Berg connector on the BlueSCSI.
+* The computer may not be providing enough termination power on the SCSI bus. Measure the voltage on the `PWR_ON` header with a multimeter. If this measures below 4 volts try supplying external power through the Berg connector on the BlueSCSI.
 
 
 ### On a Macintosh system the Pico board LED flashes and a flashing question mark with a floppy disk or a folder is shown on the screen.
