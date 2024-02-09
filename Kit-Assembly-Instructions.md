@@ -195,13 +195,17 @@ The majority of problems users experience with the BlueSCSI often involve one of
 
 Finally, check the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page to see if your computer or device requires special configuration. For example, the Macintosh Plus requires a special `.ini` configuration file to get things to work smoothly.
 
-### 2. Understanding the LED patterns on the BlueSCSI
+### 2. Check the LED patterns on the BlueSCSI
 
-The BlueSCSI has two LED lights for power and activity (labeled "PWR" and "ACT"), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of this behavior, see the [Troubleshooting](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting) page for additional details and exmaples.
+The BlueSCSI has two LED lights for power and activity (labeled "PWR" and "ACT"), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of this behavior, see the [Troubleshooting](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting) page for additional details and examples.
 
-* The LED on the Pico board flashes 5 times, this indicates that the BlueSCSI does not detect a valid SD card. If this occurs, try another brand or type of SD card. You should also try formatting the SD card using the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "Overwrite format" option selected. 
+* The "PWR" LED on the BlueSCSI is illuminated. This power light indicates the board is receiving power.
 
-* The LED on the Pico board flashes 3 times, this indicates that the BlueSCSI cannot find any valid disk images. If this occurs, verify you are using the correct naming convention detailed on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
+* The "ACT" LED on the BlueSCSI is blinks. This activity light indicates the BlueSCSI is being read or written to by your computer or device.
+
+* The LED on the Pico board flashes **5 times**, this indicates that the BlueSCSI does not detect a valid SD card. Try another brand or type of SD card and ensure it is making a secure connection. You should also try formatting the SD card using the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "Overwrite format" option selected. 
+
+* The LED on the Pico board flashes **3 times**, this indicates that the BlueSCSI cannot find any valid disk images. If this happens, verify you are using the correct disk image file naming convention detailed on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
 
 ### 3. Verify SCSI Termination Settings
 Devices on a SCSI chain usually require specific termination settings in order to function correctly. Generally speaking, a SCSI chain must be terminated at both ends to operate properly, but devices in between these ends do not require termination. For example, if you have a computer with a single SCSI port and you are connecting to a single SCSI device (like a BlueSCSI or a hard drive) both the computer and the device must have termination enabled. 
