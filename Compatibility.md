@@ -238,7 +238,9 @@ IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/b
 
 ### Expansion Cards Working
 
+* Adaptec AHA-29160 32-bit PCI card (term/bus power, tested in DOS, Win98SE)
 * Adaptec AHA-2930CU 32-bit PCI card (term/bus power, tested in DOS, Win98SE, Win XP)
+* Adaptec AHA-1542C 16-bit ISA card (term/bus power, tested in DOS, Win95, Win98SE)
 * Future Domain TMC-850 8-bit ISA card (term/bus power, tested in DOS)
 * Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <sup>1</sup>
 
