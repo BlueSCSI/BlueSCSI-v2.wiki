@@ -41,12 +41,12 @@ Try one of the premade hard drive images available on the [Usage](https://github
 
 # Resolving specific issues
 
-## The external activity LED does not light up. When the computer accesses an emulated disk drive the activity LED remains dark.
+### The external activity LED does not light up. When the computer accesses an emulated disk drive the activity LED remains dark.
 * Confirm the polarity of the LED to ensure it is installed correctly
 * The computer may not be providing enough termination power on the SCSI bus. Measure the voltage on the PWR_ON header with a multimeter. If this measures below 4 volts try supplying external power through the Berg connector on the BlueSCSI.
 
 
-## On a Macintosh system the Pico board LED flashes and a flashing question mark with a floppy disk or a folder is shown on the screen.
+### On a Macintosh system the Pico board LED flashes and a flashing question mark with a floppy disk or a folder is shown on the screen.
 * The flashing question mark icon indicates that the Mac cannot find a suitable version of the Mac OS to boot from on your disk image
 * Verify that a compatible version of the Mac OS is installed on your disk image.
 * If you are using a disk image created by or for a Mac emulator this will likely not work on the BlueSCSI because it is missing a SCSI driver. In some cases the Disk Jockey program can install an appropriate SCSI driver onto an existing disk image.
@@ -54,8 +54,7 @@ Try one of the premade hard drive images available on the [Usage](https://github
 * Use Disk Jockey to create a new BlueSCSI compatible disk image and install an OS using physical or virtual installation media.
 * Ensure that your disk image size does not exceed any size limits for your Mac OS version or system hardware.
 
-
-## I’m using a known good SD card and disk image but my system won’t boot from the BlueSCSI.
+### I’m using a known good SD card and disk image but my system won’t boot from the BlueSCSI.
 * [Disable](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive#disabling-the-rom-drive) the ROM drive if present. In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
 * Check for any known issues or gotchas on the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page. Some computers require a special `.ini` for their configuration.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
@@ -63,30 +62,31 @@ Try one of the premade hard drive images available on the [Usage](https://github
 * Check the `log.txt` file to verify the BlueSCSI is identifying the disk images.
 
 
-## The log file shows a “scsi_accel_rp2040_finishRead timeout” error.
-* This indicates that your SD card may be too old or slow to keep up with the SCSI bus of your system. Try a newer or faster speed SD card. Format your SD card with the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
+### The log file shows a “scsi_accel_rp2040_finishRead timeout” error.
+* This indicates that your SD card may be too old or slow to keep up with the SCSI bus of your system. Try a newer or faster speed SD card.
+* You may also try and format your SD card with the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
 
 
-## A Macintosh PowerBook will hang during boot when a BlueSCSI is externally connected via an HDI-30 SCSI port to DB-25 adapter
+### A Macintosh PowerBook will hang during boot when a BlueSCSI is externally connected via an HDI-30 SCSI port to DB-25 adapter
 * Some PowerBooks do not provide termination power and cannot supply power to the BlueSCSI. Connect a USB cable to the port on the Raspberry Pi Pico board to properly power the BlueSCSI.
 
 
-## My external BlueSCSI is not working with my Macintosh Plus computer.
+### My external BlueSCSI is not working with my Macintosh Plus computer.
 * The Macintosh Plus uses an early implementation of the SCSI standard and requires some special configuration to get it working. See the Compatibility page and download the `.ini` file for the Macintosh Plus.
 * In addition, the Macintosh Plus does not provide termination power. You’ll need to power the BlueSCSI via a USB cable or perform a diode modification on the logic board.
 * FYI - the Macintosh Portable requires the same `.ini` file as the Macintosh Plus and also requires you to power the BlueSCSI via a USB cable as it does not provide termination power.
 
-# Check the LED patterns on the BlueSCSI
+# About the LED patterns on the BlueSCSI
 
-The BlueSCSI has two LED lights for power and activity (labeled `PWR` and `ACT`), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of this behavior, see the[ Troubleshooting](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting) page for additional details and examples.
+The BlueSCSI has two LED lights for power and activity (labeled `PWR` and `ACT`), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of what the LEDs indicate and what patterns to look out for.
 
 * The "PWR" LED on the BlueSCSI is illuminated. This power light indicates the board is receiving power.
 
 * The "ACT" LED on the BlueSCSI is blinks. This activity light indicates the BlueSCSI is being read or written to by your computer or device.
 
-* The LED on the Pico board flashes 5 times, this indicates that the BlueSCSI does not detect a valid SD card. Try another brand or type of SD card and ensure it is making a secure connection. You should also try formatting the SD card using the[ SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
+* The LED on the Pico board **flashes 5 times**, this indicates that the BlueSCSI does not detect a valid SD card. Try another brand or type of SD card and ensure it is making a secure connection. You should also try formatting the SD card using the[ SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
 
-* The LED on the Pico board flashes 3 times, this indicates that the BlueSCSI cannot find any valid disk images. If this happens, verify you are using the correct disk image file naming convention detailed on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
+* The LED on the Pico board **flashes 3 times**, this indicates that the BlueSCSI cannot find any valid disk images. If this happens, verify you are using the correct disk image file naming convention detailed on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
 
 
 # Log file functionality
@@ -95,8 +95,8 @@ The BlueSCSI automatically creates a helpful log file on your SD card when it's 
 
 Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. Please note, the log file is overwritten every time the BlueSCSI is turned on, so be sure to copy your log file to your PC if you need to save it.
 
-## Enabling Debug mode for advanced logs
-You can optionally enable a debug mode to log additional information to the log file. This may help you narrow down a specific issue. To do this create a new text file named bluescsi.ini and place it in the root directory of your SD card. Edit this .ini file with the following text:
+### Enabling Debug mode for advanced logs
+You can optionally enable a debug mode to log additional information to the log file. This may help you narrow down a specific issue. To do this create a new text file named `bluescsi.ini` and place it in the root directory of your SD card. Edit this `.ini` file with the following text:
 
 ```ini
 [SCSI]
@@ -112,7 +112,7 @@ If you need to report an issue it’s important to provide as much information a
 * Detail the computer system or device you are using it with
 * Note the brand and size of the SD card and if it is new or used
 * Include the full `log.txt` file and if present the `err.txt` file
-* Consider enabling `debug` mode via the `bluescsi.ini file`, this toggles more technical data and details to appear in the `log.txt` file and may help identify your issue.
+* Consider enabling `debug` mode via the `bluescsi.ini` file, this toggles more technical data and details to appear in the `log.txt` file and may help identify your issue.
 
 # Additional support
 
