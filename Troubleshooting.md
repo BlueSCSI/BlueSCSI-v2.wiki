@@ -11,7 +11,7 @@ Review the suggestions and answers below to try and narrow down or resolve your 
 * Consider updating to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases) of the BlueSCSI firmware.
 * Try powering the BlueSCSI via the USB port on the Raspberry Pi Pico board.
 * Use only **one** image on the SD card and ensure the file name follows the required [naming requirements](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage).
-Try one of the premade hard drive images available on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
+Try one of the premade hard drive images available on [this](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/BlueSCSI-Images) page.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
 * [Disable](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive#disabling-the-rom-drive) the ROM drive if present. In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
 * Review your[ board jumpers and configuration](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config). If your model has a `PWR_ON` jumper, check if it is connected.
@@ -48,16 +48,16 @@ Try one of the premade hard drive images available on the [Usage](https://github
 ### On a Macintosh system the Pico board LED flashes and a flashing question mark with a floppy disk or a folder is shown on the screen.
 * The flashing question mark icon indicates that the Mac cannot find a suitable version of the Mac OS to boot from on your disk image
 * Verify that a compatible version of the Mac OS is installed on your disk image.
-* If you are using a disk image created by or for a Mac emulator this will likely not work on the BlueSCSI because it is missing a SCSI driver. In some cases the Disk Jockey program can install an appropriate SCSI driver onto an existing disk image.
-* Use a premade disk image with an OS already installed or a premade blank disk image and install an OS using physical or virtual installation media. These disk images can be found here.
-* Use Disk Jockey to create a new BlueSCSI compatible disk image and install an OS using physical or virtual installation media.
+* If you are using a disk image created by or for a Mac emulator this will likely not work on the BlueSCSI because it is missing a SCSI driver. In some cases the [Disk Jockey](https://diskjockey.onegeekarmy.eu/) program can install an appropriate SCSI driver onto an existing disk image.
+* Use a premade disk image with an OS already installed or a premade blank disk image and install an OS using physical or virtual installation media. These disk images can be found on [this page](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/BlueSCSI-Images).
+* Use [Disk Jockey](https://diskjockey.onegeekarmy.eu/) to create a new BlueSCSI compatible disk image and install an OS using physical or virtual installation media.
 * Ensure that your disk image size does not exceed any size limits for your Mac OS version or system hardware.
 
 ### I’m using a known good SD card and disk image but my system won’t boot from the BlueSCSI.
 * [Disable](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive#disabling-the-rom-drive) the ROM drive if present. In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
 * Check for any known issues or gotchas on the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page. Some computers require a special `.ini` for their configuration.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
-* Check if termination power is turned on. In most cases termination power should be set to on. However, you can try toggling it on or off.
+* Check if termination power is turned **on**. In most cases termination power should be set to on. However, you can try toggling it on or off.
 * Check the `log.txt` file to verify the BlueSCSI is identifying the disk images.
 
 
@@ -79,9 +79,9 @@ Try one of the premade hard drive images available on the [Usage](https://github
 
 The BlueSCSI has two LED lights for power and activity (labeled `PWR` and `ACT`), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of what the LEDs indicate and what patterns to look out for.
 
-* The "PWR" LED on the BlueSCSI is illuminated. This power light indicates the board is receiving power.
+* The `PWR` LED on the BlueSCSI is illuminated. This power light indicates the board is receiving power.
 
-* The "ACT" LED on the BlueSCSI is blinks. This activity light indicates the BlueSCSI is being read or written to by your computer or device.
+* The `ACT` LED on the BlueSCSI is blinks. This activity light indicates the BlueSCSI is being read or written to by your computer or device.
 
 * The LED on the Pico board **flashes 5 times**, this indicates that the BlueSCSI does not detect a valid SD card. Try another brand or type of SD card and ensure it is making a secure connection. You should also try formatting the SD card using the[ SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
 
@@ -94,7 +94,7 @@ The BlueSCSI automatically creates a helpful log file on your SD card when it's 
 
 Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. Please note, the log file is overwritten every time the BlueSCSI is turned on, so be sure to copy your log file to your PC if you need to save it.
 
-### Enabling Debug mode for advanced logs
+### Enabling Debug mode for advanced logs:
 You can optionally enable a debug mode to log additional information to the log file. This may help you narrow down a specific issue. To do this create a new text file named `bluescsi.ini` and place it in the root directory of your SD card. Edit this `.ini` file with the following text:
 
 ```ini
@@ -106,7 +106,7 @@ Save the file and ensure the file extension is `.ini` and **not** .txt or txt.in
 
 # Reporting an issue
 If you need to report an issue it’s important to provide as much information as possible so others can better assist you. Take the following steps when reporting an issue or requesting support from others
-* Be calm, patient, and understanding. This project is supported by a community of enthusiasts, not a paid staff or support team.
+* Be calm, patient, and kind. This project is supported by a community of enthusiasts, **not** a paid staff or support team.
 * Specify your BlueSCSI hardware model (e.g. Desktop) and version (e.g. 2023.03a)
 * Detail the computer system or device you are using it with
 * Note the brand and size of the SD card and if it is new or used
@@ -117,6 +117,6 @@ If you need to report an issue it’s important to provide as much information a
 
 If you are still experiencing an issue you can use these community powered support options to ask for help. Remember to be calm, patient, and understanding when asking for help from others.
 
-* [Open Retro SCSI Discord Channel](https://discord.com/invite/GKcvtgU7P9)
+* [Open Retro SCSI Discord](https://discord.com/invite/GKcvtgU7P9)
 * [TinkerDifferent Forum](https://tinkerdifferent.com/)
 * [GitHub Discussions](https://github.com/BlueSCSI/BlueSCSI-v2/discussions)
