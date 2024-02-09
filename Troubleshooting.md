@@ -21,7 +21,7 @@ Try one of the premade hard drive images available on the [Usage](https://github
 
 ## The BlueSCSI isn’t being recognized by my computer or device:
 * Review the General Troubleshooting section above.
-* Check for any known issues or gotchas on the[ Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page. Some computers require a special `.ini` file for their configuration.
+* Check for any known issues or gotchas on the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page. Some computers require a special `.ini` file for their configuration.
 * If you have a Desktop 2023.09a or Desktop 2023.10a version verify the setting of the Initiator / Target jumper block. For general use, the jumper should be on the **Target** side. Only place the jumper on the Initiator side when using [Initiator Mode](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Initiator-Mode).
 * Some computers do not provide any, or not enough, termination power for the BlueSCSI to properly function, even if the LED appears to be on. Try using an external power source, such as a Berg power or USB cable to power the device.
 * Check the `log.txt` file to verify the BlueSCSI sees the disk images you placed on the SD card and note any errors.
@@ -33,7 +33,7 @@ Try one of the premade hard drive images available on the [Usage](https://github
 
 
 ## The BlueSCSI doesn’t mount or show any of my disk images (the LED flashes 3 times in a pattern)
-* Verify you are using the correct naming mechanism for disk images. See the Usage page for file name requirements.
+* Verify you are using the correct naming mechanism for disk images. See the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page for file name requirements.
 * Check that your disk image is valid or formatted correctly. For example, some Macintosh emulators can create disk images that are not initially compatible with the BlueSCSI unless modified.
 * If you assembled a kit that required you to solder the SD card socket, carefully check your soldering work on the SD card slot.
 * If the SD Card is being used in `RAW` mode it is normal for the LED to flash 3 times.
@@ -57,7 +57,7 @@ Try one of the premade hard drive images available on the [Usage](https://github
 
 ## I’m using a known good SD card and disk image but my system won’t boot from the BlueSCSI.
 * [Disable](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive#disabling-the-rom-drive) the ROM drive if present. In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
-* Check for any known issues or gotchas on the[ Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page. Some computers require a special `.ini` for their configuration.
+* Check for any known issues or gotchas on the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page. Some computers require a special `.ini` for their configuration.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
 * Check if termination power is turned on. In most cases termination power should be set to on. However, you can try toggling it on or off.
 * Check the `log.txt` file to verify the BlueSCSI is identifying the disk images.
@@ -86,7 +86,7 @@ The BlueSCSI has two LED lights for power and activity (labeled `PWR` and `ACT`)
 
 * The LED on the Pico board flashes 5 times, this indicates that the BlueSCSI does not detect a valid SD card. Try another brand or type of SD card and ensure it is making a secure connection. You should also try formatting the SD card using the[ SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
 
-* The LED on the Pico board flashes 3 times, this indicates that the BlueSCSI cannot find any valid disk images. If this happens, verify you are using the correct disk image file naming convention detailed on the[ Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
+* The LED on the Pico board flashes 3 times, this indicates that the BlueSCSI cannot find any valid disk images. If this happens, verify you are using the correct disk image file naming convention detailed on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
 
 
 # Log file functionality
