@@ -1,4 +1,4 @@
-This page details the jumper and configuration settings for the BlueSCSI. Some models, like the Desktop 50-pin, may have additional jumpers not presented on other models.
+This page details the jumper and configuration settings for the BlueSCSI. Some models, like the Desktop 50-pin, may have additional jumpers not present on other models.
 
 ## TRM_ON/TRM_OFF
 
