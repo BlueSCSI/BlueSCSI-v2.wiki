@@ -197,7 +197,7 @@ Finally, check the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/
 
 ### 2. Understanding the LED patterns on the BlueSCSI
 
-The BlueSCSI has two LED lights for power and activity (labeled "PWR" and "ACT"), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of this behavior, see the [https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting](Troubleshooting) page for additional details and exmaples.
+The BlueSCSI has two LED lights for power and activity (labeled "PWR" and "ACT"), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of this behavior, see the [Troubleshooting](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting) page for additional details and exmaples.
 
 * The LED on the Pico board flashes 5 times, this indicates that the BlueSCSI does not detect a valid SD card. If this occurs, try another brand or type of SD card. You should also try formatting the SD card using the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "Overwrite format" option selected. 
 
