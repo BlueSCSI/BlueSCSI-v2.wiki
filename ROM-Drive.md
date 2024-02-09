@@ -14,6 +14,11 @@ You can use a ROM drive as a small boot disk or to store a set of key applicatio
 ### Disabling the ROM Drive
 To disable the ROM drive set `DisableROMDrive=1` in the `[SCSI]` section of the `bluescsi.ini` file.
 
+```ini
+[SCSI]
+DisableROMDrive=1
+```
+
 ### Erasing the ROM Drive
 You can remove any loaded ROM drives from the BlueSCSI and erase the Pico's memory using the following steps.
 
