@@ -22,7 +22,7 @@ Try one of the premade hard drive images available on [this](https://github.com/
 * Review the above steps in the General Troubleshooting Tips section.
 * Check for any known issues or gotchas on the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page. Some computers require a special `.ini` file for their configuration.
 * If you have a Desktop 2023.09a or Desktop 2023.10a version verify the setting of the Initiator / Target jumper block. For general use, the jumper should be on the **Target** side. Only place the jumper on the Initiator side when using [Initiator Mode](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Initiator-Mode).
-* Some computers do not provide any, or not enough, termination power for the BlueSCSI to properly function, even if the LED appears to be on. Try using an external power source, such as a Berg power or USB cable to power the device.
+* Some computers do not provide any, or not enough, termination power for the BlueSCSI to properly function, even if the LED appears to be on. Try using an external power source, such as a Berg power or USB cable to power the device. The `log.txt` file on the BlueSCSI's SD card will record the voltage detected on the Pico board to help you troubleshoot any low power problems.
 * Check the `log.txt` file to verify the BlueSCSI sees the disk images you placed on the SD card and note any errors.
 
 
@@ -76,6 +76,7 @@ Try one of the premade hard drive images available on [this](https://github.com/
 * FYI - the Macintosh Portable requires the same `.ini` file as the Macintosh Plus and also requires you to power the BlueSCSI via a USB cable as it does not provide termination power.
 
 # About the LED patterns on the BlueSCSI
+![BlueSCSI_Ext_Blink](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/0868a5c1-4bd5-4be1-9211-60c7829e35b9)
 
 The BlueSCSI has two LED lights for power and activity (labeled `PWR` and `ACT`), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of what the LEDs indicate and what patterns to look out for.
 
