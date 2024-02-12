@@ -1,6 +1,6 @@
 BlueSCSI v2 is based on surface mount components. We suggest having a board house like JLCPCB assemble them for you and you do the through hole components. 
 
-> Note: If you've ordered a kit to assemble from a seller, please refer to the [Kit Assembly Instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Kit-Assembly-Instructions) page.
+> Note: If you've ordered a kit to assemble from a seller, please refer to the [[Kit Assembly Instructions]] page.
 
 ## Gerbers
 
