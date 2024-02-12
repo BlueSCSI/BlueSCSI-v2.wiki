@@ -92,7 +92,7 @@ You can now install a jumper onto the Termination header. You'll likely want to 
 
 ### 8. Solder the SCSI mode header (required):
 
-This header controls the SCSI mode of the BlueSCSI, the default position should be set to **Target**. If you wish to use [[Initiator-Mode]] you must switch the position to "Initiator". This header is required and must be installed. 
+This header controls the SCSI mode of the BlueSCSI, the default position should be set to **Target**. If you wish to use [[Initiator Mode]] you must switch the position to "Initiator". This header is required and must be installed. 
 
 ![Desktop_Target_Header](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/41b38098-f14a-4f52-914a-00c518f8fe3c)
 
@@ -151,7 +151,7 @@ _**This section is a work in progress and has not yet been completed!**_
 ![BS_Laptop_Hero_Temp](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/b46d2bdc-8643-4989-a860-1e80ce101198)
 
 ### 1. About Raspberry Pico firmware:
-The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on the his page [[Updating-Firmware]] page.
+The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on the his page [[Updating Firmware]] page.
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. The laptop model should include the following:
 > * BlueSCSI PCB (laptop version) V2 - 2022.11b
