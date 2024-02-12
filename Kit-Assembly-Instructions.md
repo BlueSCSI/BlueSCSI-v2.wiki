@@ -77,7 +77,7 @@ To help align the Pico board onto the PCB you can borrow some pin headers and in
 
 ### 6. About Pin headers and Jumpers:
 
-The BlueSCSI v2 desktop PCB can be configured by the use of jumpers connected to header pins. Some optional features can be used by installing additional pin headers and using jumpers. Additional information about these jumpers and their configuration can be found on the [[Board-Jumpers-&-Config]] page. This guide will show you how to install all of the required headers, you may install additional optional headers if desired.
+The BlueSCSI v2 desktop PCB can be configured by the use of jumpers connected to header pins. Some optional features can be used by installing additional pin headers and using jumpers. Additional information about these jumpers and their configuration can be found on the [[Board Jumpers & Config](../Board-Jumpers-&-Config) page. This guide will show you how to install all of the required headers, you may install additional optional headers if desired.
 
 ### 7. Solder the Termination header (required):
 
