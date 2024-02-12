@@ -21,7 +21,7 @@ To test your BlueSCSI you'll need a Berg power cable or an appropriate USB cable
 ![BS_Desktop_Hero](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/1ee37e80-37ec-4702-b550-ef99404bef3f)
 
 ### 1. About Raspberry Pico firmware:
-The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on [this page](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
+The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on the [[Updating-Firmware]] page.
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. This model should include the following:
 
@@ -77,7 +77,7 @@ To help align the Pico board onto the PCB you can borrow some pin headers and in
 
 ### 6. About Pin headers and Jumpers:
 
-The BlueSCSI v2 desktop PCB can be configured by the use of jumpers connected to header pins. Some optional features can be used by installing additional pin headers and using jumpers. Additional information about these jumpers and their configuration can be found [here](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config). This guide will show you how to install all of the required headers, you may install additional optional headers if desired.
+The BlueSCSI v2 desktop PCB can be configured by the use of jumpers connected to header pins. Some optional features can be used by installing additional pin headers and using jumpers. Additional information about these jumpers and their configuration can be found on the [[Board-Jumpers-&-Config]] page. This guide will show you how to install all of the required headers, you may install additional optional headers if desired.
 
 ### 7. Solder the Termination header (required):
 
@@ -92,7 +92,7 @@ You can now install a jumper onto the Termination header. You'll likely want to 
 
 ### 8. Solder the SCSI mode header (required):
 
-This header controls the SCSI mode of the BlueSCSI, the default position should be set to **Target**. If you wish to use [Initiator Mode](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Initiator-Mode) you must switch the position to "Initiator". This header is required and must be installed. 
+This header controls the SCSI mode of the BlueSCSI, the default position should be set to **Target**. If you wish to use [[Initiator-Mode]] you must switch the position to "Initiator". This header is required and must be installed. 
 
 ![Desktop_Target_Header](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/41b38098-f14a-4f52-914a-00c518f8fe3c)
 
@@ -151,7 +151,7 @@ _**This section is a work in progress and has not yet been completed!**_
 ![BS_Laptop_Hero_Temp](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/b46d2bdc-8643-4989-a860-1e80ce101198)
 
 ### 1. About Raspberry Pico firmware:
-The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on [this page](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
+The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on the his page [[Updating-Firmware]] page.
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. The laptop model should include the following:
 > * BlueSCSI PCB (laptop version) V2 - 2022.11b
@@ -172,14 +172,14 @@ Now that your BlueSCSI is fully assembled you can perform a few quick tests to e
 
 Next, insert a blank FAT32 or exFAT formatted MicroSD or SD card into your BlueSCSI. Again, plug in a USB cable into the Raspberry Pico board. The lights should come on again. Wait a few seconds and remove the USB cable. A **log file** will be created on your SD card, insert the SD card into your computer and look for this text file and open it.
 
-If you do not see the lights blink correctly, or the `log.txt` file is not appearing in the root directory of your SD card you may need to recheck your soldering work or try another SD card. Please see the [Troubleshooting](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting) section for additional help.
+If you do not see the lights blink correctly, or the `log.txt` file is not appearing in the root directory of your SD card you may need to recheck your soldering work or try another SD card. Please see the [[Troubleshooting]] page for additional help.
 
 # Getting Started and Troubleshooting Tips
 
 ## Getting Started
 We want you to enjoy your BlueSCSI, so please review the following to get the most out of it.
 
-Please familiarize yourself with the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page, it contains useful information and some great video tutorials to help you get up and running with your BlueSCSI. Afterwards, explore the rest of the documentation - it provides helpful information for all aspects of using your BlueSCSI.
+Please familiarize yourself with the [[Usage]] page, it contains useful information and some great video tutorials to help you get up and running with your BlueSCSI. Afterwards, explore the rest of the documentation - it provides helpful information for all aspects of using your BlueSCSI.
 
 **Did you know the BlueSCSI automatically creates a helpful log file on your SD card when it's powered on?**
 It's true! This can be very helpful in troubleshooting common issues or simply confirming information, such as the amount of voltage your Raspberry Pico board is getting, or if your hard drive images are being detected properly. 
@@ -189,15 +189,15 @@ Every time your BlueSCSI gets power a `log.txt` file is written to the root dire
 ## Troubleshooting Tips
 
 ### 1. Check the three C's! (Cables, cards, and configuration)
-_Remember the three C's!_ If something does not appear to be working it could be an issue with a cable, SD card, or the configuration of your BlueSCSI. Try another SCSI cable, USB / berg power cable, or SD card. Ensure your SCSI devices, including the BlueSCSI, are properly terminated and do not have any conflicting SCSI ID numbers. Refer to the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page to ensure your disk images are named properly.
+_Remember the three C's!_ If something does not appear to be working it could be an issue with a cable, SD card, or the configuration of your BlueSCSI. Try another SCSI cable, USB / berg power cable, or SD card. Ensure your SCSI devices, including the BlueSCSI, are properly terminated and do not have any conflicting SCSI ID numbers. Refer to the [[Usage]] page to ensure your disk images are named properly.
 
 The majority of problems users experience with the BlueSCSI often involve one of these areas, so it's worth your time to review them carefully before consulting others for assistance. In addition, the BlueSCSI's built in logging functionality is a great way to try and diagnose issues. Each time the BlueSCSI turns on a `log.txt` file is created on the root directory of the SD card. Keep in mind that this log file will be overwritten every time the BlueSCSI is powered on, so be sure to copy or move it when troubleshooting an issue.
 
-Finally, check the [Compatibility](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Compatibility) page to see if your computer or device requires special configuration. For example, the Macintosh Plus requires a special `.ini` configuration file to get things to work smoothly.
+Finally, check the [[Compatibility]] page to see if your computer or device requires special configuration. For example, the Macintosh Plus requires a special `.ini` configuration file to get things to work smoothly.
 
 ### 2. Check the LED patterns on the BlueSCSI
 
-The BlueSCSI has two LED lights for power and activity (labeled "PWR" and "ACT"), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of this behavior, see the [Troubleshooting](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Troubleshooting) page for additional details and examples.
+The BlueSCSI has two LED lights for power and activity (labeled "PWR" and "ACT"), in addition the Raspberry Pi Pico board has a single LED. When power is applied to the BlueSCSI the pattern of these LEDs can help you troubleshoot common issues. Below is a summary of this behavior, see the [[Troubleshooting]] page for additional details and examples.
 
 * The "PWR" LED on the BlueSCSI is illuminated. This power light indicates the board is receiving power.
 
@@ -205,7 +205,7 @@ The BlueSCSI has two LED lights for power and activity (labeled "PWR" and "ACT")
 
 * The LED on the Pico board flashes **5 times**, this indicates that the BlueSCSI does not detect a valid SD card. Try another brand or type of SD card and ensure it is making a secure connection. You should also try formatting the SD card using the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "Overwrite format" option selected. 
 
-* The LED on the Pico board flashes **3 times**, this indicates that the BlueSCSI cannot find any valid disk images. If this happens, verify you are using the correct disk image file naming convention detailed on the [Usage](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Usage) page.
+* The LED on the Pico board flashes **3 times**, this indicates that the BlueSCSI cannot find any valid disk images. If this happens, verify you are using the correct disk image file naming convention detailed on the [[Usage]] page.
 
 ### 3. Verify SCSI Termination Settings
 Devices on a SCSI chain usually require specific termination settings in order to function correctly. Generally speaking, a SCSI chain must be terminated at both ends to operate properly, but devices in between these ends do not require termination. For example, if you have a computer with a single SCSI port and you are connecting to a single SCSI device (like a BlueSCSI or a hard drive) both the computer and the device must have termination enabled. 
@@ -214,6 +214,6 @@ If termination is turned off on either side of the chain, your SCSI device may n
 ### 4. Try another SD Card or format it
 If you are having trouble with your SD card please try another SD card. Even if an SD card appears to function, it never hurts to try another SD card to see if your issue goes away. Heavily used, counterfeit, or corrupt SD cards can often cause unexpected behavior. We strongly recommend using this [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) to completely overwrite any SD cards that may be causing you problems.
 ### 5. Check the Documentation
-The BlueSCSI [wiki](https://github.com/BlueSCSI/BlueSCSI-v2/wiki) has everything you need to know about using your BlueSCSI. It was written with you in mind and can help with configuration, SCSI ID usage, updating the firmware and even troubleshooting common issues. This wiki should be consulted and reviewed carefully before looking elsewhere for assistance. Most people will direct you back to the wiki if you ask questions that are already covered on the wiki. In addition, there is a great community of BlueSCSI users and contributors on the [Open Retro SCSI Discord](https://discord.gg/GKcvtgU7P9) and on [TinkerDifferent](https://tinkerdifferent.com/).
+The BlueSCSI Wiki [[Home]] page has everything you need to know about using your BlueSCSI. It was written with you in mind and can help with configuration, SCSI ID usage, updating the firmware and even troubleshooting common issues. This wiki should be consulted and reviewed carefully before looking elsewhere for assistance. Most people will direct you back to the wiki if you ask questions that are already covered on the wiki. In addition, there is a great community of BlueSCSI users and contributors on the [Open Retro SCSI Discord](https://discord.gg/GKcvtgU7P9) and on [TinkerDifferent](https://tinkerdifferent.com/).
 ### 6. Always backup your SD card!
 Although your SD card is a solid state device it does not mean it cannot fail unexpectedly or become damaged. We strongly recommend you regularly backup your hard drive images from your BlueSCSI's SD card to your computer or the cloud to prevent data loss.
