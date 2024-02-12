@@ -21,7 +21,7 @@ To test your BlueSCSI you'll need a Berg power cable or an appropriate USB cable
 ![BS_Desktop_Hero](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/1ee37e80-37ec-4702-b550-ef99404bef3f)
 
 ### 1. About Raspberry Pico firmware:
-The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on the [[Updating-Firmware]] page.
+The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on the [Updating Firmware](../Updating-Firmware) page.
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. This model should include the following:
 
