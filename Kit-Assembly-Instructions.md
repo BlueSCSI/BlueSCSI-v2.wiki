@@ -21,7 +21,7 @@ To test your BlueSCSI you'll need a Berg power cable or an appropriate USB cable
 ![BS_Desktop_Hero](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/1ee37e80-37ec-4702-b550-ef99404bef3f)
 
 ### 1. About Raspberry Pico firmware:
-The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on the [Updating Firmware](../Updating-Firmware) page.
+The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on the [[Updating Firmware]] page.
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. This model should include the following:
 
@@ -77,7 +77,7 @@ To help align the Pico board onto the PCB you can borrow some pin headers and in
 
 ### 6. About Pin headers and Jumpers:
 
-The BlueSCSI v2 desktop PCB can be configured by the use of jumpers connected to header pins. Some optional features can be used by installing additional pin headers and using jumpers. Additional information about these jumpers and their configuration can be found on the [[Board Jumpers & Config](../Board-Jumpers-&-Config) page. This guide will show you how to install all of the required headers, you may install additional optional headers if desired.
+The BlueSCSI v2 desktop PCB can be configured by the use of jumpers connected to header pins. Some optional features can be used by installing additional pin headers and using jumpers. Additional information about these jumpers and their configuration can be found on the [[Board Jumpers & Config]] page. This guide will show you how to install all of the required headers, you may install additional optional headers if desired.
 
 ### 7. Solder the Termination header (required):
 
