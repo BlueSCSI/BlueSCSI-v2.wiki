@@ -113,7 +113,7 @@ _That's it, the assembly of your desktop BlueSCSI is complete!_
 ![BS_External_Hero](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/6af559c6-0a71-4b26-86a8-5c6add400a4f)
 
 ### 1. About Raspberry Pico firmware:
-The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on [this page](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware).
+The Raspberry Pico module is already pre-programmed with the BlueSCSI firmware. If you run into issues or wish to update the firmware, you can easily do so by following the steps on [[Updating Firmware]].
 ### 2. Verify your kit has all the necessary pieces: 
 If you suspect you are missing pieces please reach out to the individual you ordered from. The external model should include the following:
 > * BlueSCSI PCB (external version) - V2 2023.06a
