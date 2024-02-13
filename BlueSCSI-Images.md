@@ -72,7 +72,7 @@ Need a good copy
 ## Other Systems
 
 ### PC
-For PCs, there are a handful of premade images located here: [https://1drv.ms/f/s!Am7uRChgPDfoh_sZUp99MjLDEaUEVg?e=dCzcHX](https://1drv.ms/f/s!Am7uRChgPDfoh_sZUp99MjLDEaUEVg?e=dCzcHX)
+For PCs, there are a handful of premade images located here: [https://1drv.ms/f/s!Am7uRChgPDfoh_sZUp99MjLDEaUEVg?e=uaJdwd](https://1drv.ms/f/s!Am7uRChgPDfoh_sZUp99MjLDEaUEVg?e=uaJdwd)
 Images are available in the following sizes:
 - 512MB - DOS 6.22/Windows 3.11
 - 2GB - DOS 6.22/Windows 3.11
