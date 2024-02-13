@@ -17,8 +17,7 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
 ### Instructions
 
 * Initiator Mode **requires** a Desktop BlueSCSI version 2023.09a or 2023.10a or later.
-* If you have the WiFi model, **you must install** [this firmware update](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/v2023.11.16)
-  - LED and USB Serial out currently does not work on the Pico-W. We should have this addressed in an upcoming release.
+* Many features and bug fixes are included in the [nightly release](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/latest) - including support for the Pico-W.
 
 1.  On your SD card, create a file named `bluescsi.ini` with the following contents:
 
@@ -28,8 +27,8 @@ InitiatorMode=1
 ```
 
 2. Install the SD card into BlueSCSI
-3. Move the jumper labeled "Initiator" and "Target" to the "Initiator" side
-4. Install a jumper on the standalone "Initiator" jumper near a screw hole toward the middle of the board (by C21, C15)
+3. Move the jumper labeled `Initiator` and `Target` to the `Initiator side
+4. Install a jumper on the standalone `Initiator` jumper near a screw hole toward the middle of the board (by C21, C15)
 5. Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
 6. Remember termination considerations, both ends of the bus need to be terminated
     * Some Target devices can terminate the bus, but require Termination Power to do so
@@ -38,8 +37,9 @@ InitiatorMode=1
 7. Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this, as they usually also include a floppy power connector)
 8. Apply Power to BlueSCSI
     * BlueSCSI will now scan the bus for Targets
-    * During Target scan, the Pico stick LED will blink regularly (Pico-W will not, see above)
+    * During Target scan, the Pico stick LED will blink regularly
     * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
+    * You can connect a USB cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
 9. When a Target device is discovered by BlueSCSI, the drive image process starts
     * The Pico stick LED will blink more rapidly during data copy
     * Testing has achieved up to 3 megabytes per second of transfer speed during data copy, but this will vary substantially per Target device
@@ -52,3 +52,7 @@ InitiatorMode=1
 On your SD card, there will be a new file named `HDX0_imaged.hda`, where `X` is the SCSI ID of your Target device.  And the `log.txt` file will contain information about the drive's capacity, sectors read, and an approximate read speed.
 
 To use BlueSCSI as a Target again, the two jumpers must be moved back.  Remove the standalone Initiator jumper and switch the other jumper back to the Target side.
+
+### Removable Devices
+
+Removable devices such as CD's or Zip disks will eject after imaging. New media can be inserted and will be imaged.
