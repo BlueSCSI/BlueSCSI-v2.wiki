@@ -59,6 +59,7 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
 * Check if termination power is turned **on**. In most cases termination power should be set to on. However, you can try toggling it on or off.
 * Check the `log.txt` file to verify the BlueSCSI is identifying the disk images.
+* If your Mac has the internal HD connected, it will be device 0, so make sure you name your disk image as 1 or higher(up to 6).
 
 
 ### The log file shows a “scsi_accel_rp2040_finishRead timeout” error.
