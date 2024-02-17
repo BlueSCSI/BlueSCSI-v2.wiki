@@ -7,8 +7,10 @@ Most problems can often be resolved by trying another SCSI cable, verifying term
 Review the suggestions and answers below to try and narrow down or resolve your problem.
 
 > **Note:** Advanced features, such as the ROM Drive, Initiator Mode, and WiFi DaynaPORT have their own pages with dedicated troubleshooting information.
-## General Troubleshooting Tips: 
-* Consider updating to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases) of the BlueSCSI firmware.
+
+## What to try first:
+
+* Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases) of the BlueSCSI firmware.
 * Try powering the BlueSCSI via the USB port on the Raspberry Pi Pico board.
 * Use only **one** image on the SD card and ensure the file name follows the required [[naming requirements|Usage]].
 Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
