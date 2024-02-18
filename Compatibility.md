@@ -208,7 +208,7 @@ Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so a
 #### Roland
 * S-550
 * S-750
-* S-760
+* S-760 (external power supply for the pico might be necessary if the bluescsi DB25 version is connected externally to the S-760)
 * XV-5080
 
 ## Hard disk multitrack recorders
