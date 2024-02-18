@@ -24,7 +24,7 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 Bootable System folder is 7.6
 
 * https://macintoshgarden.org/apps/apple-legacy-software-recovery-cd (#1)
-  - Contains installers from System 6 to 8.1
+  - Contains installers from System 6 through Mac OS 8.1 and various Apple software and tools
 
 #### Mac OS 7.1
 
@@ -70,6 +70,16 @@ Need a good copy
 
 
 ## Other Systems
+
+### Apple IIe (PDS Card for Macintosh)
+
+#### Total Replay, Instant Replay, and ProDOS 5
+* [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/gsokHTRC](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/gsokHTRC)
+
+### Apple IIGS
+
+#### GS/OS 6.0.1 and 6.0.4
+* [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/o8ZCwDwL](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/o8ZCwDwL)
 
 ### PC
 For PCs, there are a handful of premade images located here: [https://1drv.ms/f/s!Am7uRChgPDfoh_sZUp99MjLDEaUEVg?e=uaJdwd](https://1drv.ms/f/s!Am7uRChgPDfoh_sZUp99MjLDEaUEVg?e=uaJdwd)
