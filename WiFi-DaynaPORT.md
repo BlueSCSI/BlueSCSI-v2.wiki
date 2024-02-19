@@ -39,7 +39,7 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 ## Using MacTCP
 
-1. Load [this .HDA image](https://mega.nz/file/4kpDkQAb#-EEw3HZRrHOgDmK9qKRrM-zrh9OIg55gXgQn6T_JCXM) to your BlueSCSI, it has the following software installers:
+1. Load [this .HDA image](https://mega.nz/file/414TnAaJ#xGL8F1q2UqwiN4RSNhqDDLHFUZ0EfOuNHR94TDNMk3c) to your BlueSCSI, it has the following software installers:
 
  * MacTCP 2.1
  * DaynaPORT Drivers
@@ -48,13 +48,13 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 2. Install MacTCP 2.1 by dragging it to the System Folder in System 6. For System 7, drag it into the Control Panels folder. Restart your Mac.
 
-> Note: If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
+    - **Note**: If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
 
 3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. You must mount he DaynaPORT image file on your desktop as the installer cannot be run from a subdirectory. Once the installer completes - Restart your Mac.
 
-> Note: If using System 6 - you must use the MountImage 11b3 cdev to allow the image to be mounted. The apps included on the HDA image fail in system 6. Once the installer completes - Restart your Mac.
+    - **Note**: If using System 6 - you must use the MountImage 11b3 cdev (included on the image) to allow the image to be mounted. See its Readme for usage.
 
-> Note2: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
+    - **Note**: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
 
 4. Now we’ll configure MacTCP. Open MacTCP and select “Ethernet Built-In”.
 <br/>
