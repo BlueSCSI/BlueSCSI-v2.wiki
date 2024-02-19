@@ -58,17 +58,18 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 4. Now we’ll configure MacTCP. Open MacTCP and select “Ethernet Built-In”.
 <br/>
-<img src="http://mac84.net/images/bluescsi/BS_MTCP1.png" width=30% height=30%>
+
+![BS_MTCP1w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/bddc546b-af95-45bb-9942-f3ca75abc193)
+
 <br/><br/>
 You will need to set up a static IP of your wireless network.<br>For example, my router is at 192.168.1.1. I chose a static IP of 192.168.1.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to set one as the <b>default</b> option. Make sure to note that the instructions do not match the image above - the image is just an example. When closing MacTCP - you will be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and proceed to step 5.
 
-<br/><br/>
-<img width=50% height=50% alt="BS_MTCP2" src="https://github.com/BlueSCSI/BlueSCSI-v2/assets/271734/4f4ae5e9-c01f-4ca4-af6a-2cf6f2cb454f">
-<br/><br/>
+![BS_MTCP2w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/2c2ed8d4-a711-49cf-a3d8-8e271a7d8beb)
 
 5. Now open "MacTCP Ping" and try to ping `1.1.1.1` - if you get a success back, your vintage Mac is now online!
 <br/><br/>
-<img src="http://mac84.net/images/bluescsi/BS_MTCP3.png" width=30% height=30%>
+
+![BS_MTCP3w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/e067d922-5f1f-4f93-b11c-1dbcd12f96cc)
 
 ## Using Open Transport
 
