@@ -59,6 +59,6 @@ Removable devices such as CD's or Zip disks will eject after imaging. New media 
 
 ### Compatibility
 
-These drives have been imaged with Initiator Mode successfully (In progress):
+The following drives have been imaged with Initiator Mode successfully.  Reports of successful drive imaging are appreciated.
 
-* 
+* IBM DPSS-309170 (SCSI-3)
