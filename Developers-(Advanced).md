@@ -1,3 +1,20 @@
+## Development Environment
+
+BlueSCSI v2 uses PlatformIO as it's dependency and build tool. You can install the [PlatformIO IDE](https://platformio.org/install/ide) or use the [PlatformIO Core CLI](https://platformio.org/install/cli) to build BlueSCSI.
+
+### PlatformIO IDE
+
+Install [Visual Studio Code](https://code.visualstudio.com/) or [VSCodium](https://github.com/VSCodium/vscodium).
+
+Clone the [BlueSCSI-v2](https://github.com/BlueSCSI/BlueSCSI-v2) git repo and open the cloned folder in the IDE. 
+
+You will be prompted to install PlatformIO - follow the prompts to install the PlatformIO extension.
+
+Run the "Build" task. 
+
+Flash the the `.pio/build/BlueSCSI_Pico/firmware.uf2` file to the Pico following the [flashing instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware#usb-method).
+
+
 ## USB Serial Debug
 
 Connect the Pico via USB to your computer. Use a terminal program like [Terra Term](https://github.com/TeraTermProject/teraterm/releases) to view real time logs from the Pico. Note the first logs may go by faster than the USB Serial starts. You can start with the SD Card out then insert it to see the config log.
