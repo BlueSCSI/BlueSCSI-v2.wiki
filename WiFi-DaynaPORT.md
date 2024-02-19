@@ -52,7 +52,7 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. You must mount he DaynaPORT image file on your desktop as the installer cannot be run from a subdirectory. Once the installer completes - Restart your Mac.
 
-    - **Note**: If using System 6 - you must use the MountImage 11b3 cdev (included on the image) to allow the image to be mounted. See its Readme for usage.
+    - **Note**: If using System 6 - you must use the `MountImage 11b3` cdev (included on the image) to allow the image to be mounted. See its Readme for usage.
 
     - **Note**: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
 
