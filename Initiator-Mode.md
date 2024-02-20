@@ -59,6 +59,19 @@ Removable devices such as CD's or Zip disks will eject after imaging. New media 
 
 ### Compatibility
 
+Expect broad compatibility with SCSI Hard Disks. If you find one that doesn't work please open an [issue](https://github.com/BlueSCSI/BlueSCSI-v2/issues) with a debug log.
+
+#### Working
+
 The following drives have been imaged with Initiator Mode successfully.  Reports of successful drive imaging are appreciated.
 
 * IBM DPSS-309170 (SCSI-3)
+* Iomega Zip 100 (Power the drive on after the BlueSCSI is powered)
+* Quantum ProDrive
+* Quantum Fireball
+* IBM 4GB OEM (Apple)
+* Conner CP30175E
+* IBM Type DCHS
+* Maxtor 73455SR
+* Seagate ST-296N
+* Seagate ST-138N
