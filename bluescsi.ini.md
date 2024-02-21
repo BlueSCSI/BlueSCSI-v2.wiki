@@ -113,6 +113,8 @@ Enable parity checks on platforms that support it, default on, `0` to disable.
 
 For Philips P2000C or MegaSTE to simulate multiple LUNs on one SCSI ID, default off, `1` to enable.
 
+Requires at least one disk on ID: 0
+
 ### MaxSyncSpeed
 
 `global`
