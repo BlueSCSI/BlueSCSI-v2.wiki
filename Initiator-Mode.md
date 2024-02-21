@@ -27,7 +27,7 @@ InitiatorMode=1
 ```
 
 2. Install the SD card into BlueSCSI
-3. Move the jumper labeled `Initiator` and `Target` to the `Initiator side
+3. Move the jumper labeled `Initiator` and `Target` to the `Initiator` side
 4. Install a jumper on the standalone `Initiator` jumper near a screw hole toward the middle of the board (by C21, C15)
 5. Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
 6. Remember termination considerations, both ends of the bus need to be terminated
