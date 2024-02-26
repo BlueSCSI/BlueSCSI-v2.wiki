@@ -6,6 +6,9 @@ This page exists to answer questions about what features exist in each version o
 # Desktop 50 Pin
 
 ## 2023.10a
+
+[Interactive BOM](https://bluescsi.com/boms/2023.10a-50pin)
+
 Features Removed:
 * USB-C power port
 * Micro SD slot
@@ -45,6 +48,9 @@ Design Decisions:
 # DB25
 
 ## 2024.01a
+
+[Interactive BOM](https://bluescsi.com/boms/2024.01a-DB25)
+
 Features Added:
 * PCB is now only as wide as the DB25 connector
 
@@ -82,6 +88,9 @@ Design Decisions:
 # PowerBook / 2.5 Inch SCSI
 
 ## 2023.10a
+
+[Interactive BOM](https://bluescsi.com/boms/2023.10a-PowerBook)
+
 Features Added:
 * I2C connectivity
 
@@ -109,6 +118,9 @@ Design Decisions:
 # Centronics 50 Pin
 
 ## 2023.03a
+
+[Interactive BOM](https://bluescsi.com/boms/2023.10a-Centronics.html)
+
 Features:
 * Onboard Power and Activity LEDs
 * Switchable Termination
