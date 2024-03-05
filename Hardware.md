@@ -1,6 +1,6 @@
 # BlueSCSI V2 Hardware
 
-This page exists to answer questions about what features exist in each version of BlueSCSI V2 hardware, and to call out hardware design decisions.
+This page exists to answer questions about what features exist in each version of BlueSCSI V2 hardware, to call out hardware design decisions, and to provide some hardware tweaks which can resolve issues that may appear.
 
 ***
 # Desktop 50 Pin
@@ -29,6 +29,13 @@ Features Removed:
 
 Design Decisions:
 * The termination switch chip was discontinued, changed to using LVTH245 plus a discrete mosfet switch.  LVTH handles 8 lines of termination and the mosfet handles the last one (SCSI uses two banks of 9 signals, and most chips these days only do 8 or 16 bits at a time).
+
+## 2023.03a
+Features Added:
+* Configurable external LED brightness
+
+Design Decisions:
+* People were having issues making all LEDs work with the included LED output (too dim).  This change makes LED brightness configurable.
 
 ## 2022.12a
 Features:
@@ -130,3 +137,30 @@ Features:
 
 Design Decisions:
 * Using Raspberry Pi Pico instead of embedding the RP2040
+
+***
+# Hardware Tweaks / Fixes
+
+## Sleep Mode
+It has been noted that older versions of BlueSCSI V2 Desktop and PowerBook have issues with waking from sleep mode on a variety of systems.  This is caused by some "pull resistors" which were added to ensure a consistent initial signal state, but which apparently interfere with or confuse the system.
+
+These issues were resolved in Desktop 50 Pin 2023.09a (and later), and PowerBook 2023.10a (and later).  The solution was to "pull up" the oSEL and oBSY signals instead of pulling them down.
+
+**Important Note:** These changes are intended make the older BlueSCSI versions wake from sleep without issues.  But they have not explicitly been tested yet.  They are based only on the schematic differences between older and newer BlueSCSI revisions.
+
+### Desktop 2023.03a and older:
+* Remove R23 (remove carefully to ensure traces are not damaged)
+* Add 4.7k ohm resistors from the indicated Pico pins to the left side of either C13 or C9 as shown in the image below:
+![D50_2022_12a_SleepRework](https://github.com/BlueSCSI/BlueSCSI-v2/assets/3105206/1c7a6ca5-2442-4877-a056-902242ebf286)
+
+### PowerBook 2022.11b:
+* Effectively identical to the above Desktop version
+* Remove R23 (remove carefully to ensure traces are not damaged)
+* Add 4.7k ohm resistors from the indicated Pico pins to the left side of either C13 or C9 as shown in the image below:
+![PB_2022_11b_SleepRework](https://github.com/BlueSCSI/BlueSCSI-v2/assets/3105206/85aefc2a-502a-4398-babb-0a3e63c93d84)
+
+
+
+
+
+
