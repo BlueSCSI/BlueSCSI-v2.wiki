@@ -14,7 +14,8 @@ BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the P
 <br>Ensure the file extension is .ini and not .txt or anything else.
 
 3. Open this text file and enter the text shown below.
-<br>Replace _MyWiFi_ with your wireless network name and _pass123_ with your password. Save your file.
+<br>Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
+<br>Wrap your password in double quotes `"` if your it contains `;` or `#` characters.
 
 _Your text file should look like the example below:_
 
@@ -25,6 +26,8 @@ WiFiPassword=pass123
 # Optional - Each Pico-W will generate its own MAC address, so normally not needed.
 # WiFiMACAddress=00:80:19:C0:FF:EE
 ```
+
+
 
 4. Create another new text file and rename it to `NE4.hda`
 <br>The ‘NE4’ stands for network and the SCSI ID (4 is used in this example). Be sure to choose an unused SCSI ID! This will reserve the SCSI ID and allow the Wi-Fi DaynaPORT feature to work. 
