@@ -14,7 +14,7 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 * Premade for PiSCSI work on BlueSCSI too - Rename the files based on the [[Usage]] page - [https://macintoshgarden.org/apps/piscsi-rascsi](https://macintoshgarden.org/apps/piscsi-rascsi)
 
-* A nice image that works with the **Mac Plus** with 1000 apps/games - [https://archive.org/details/macpack-20211212](https://archive.org/details/macpack-20211212)
+* A nice image that works with the **Mac Plus** with 1000 apps/games - [MacPac](https://mega.nz/file/ghAAlRwI#Kgy1HrYxDXlgKQDj1Hxqlz3S5fvk4uECwiCt5BzMglY)
   - Remember the Mac Plus needs a special `bluescsi.ini` setting to work - see the [[Compatibility]] page.
 
 ### Known good Macintosh Bootable images
