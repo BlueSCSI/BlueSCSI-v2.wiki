@@ -10,6 +10,14 @@ The gerbers listed in this repo are under a non-commercial license. Meaning you 
 
 ## BOM
 
+### Surface mount components:
+
+While it is possible to hand assemble them, we recommend having a vendor like JLCPCB assemble them for you.
+
+The BOM (Bill of Materials) and PNP (Pick and Place) files for each board are in the `cc-nc-hardware` folder as well.
+
+**Note**: If you are using a service like JLCPCB to assemble and find something out of stock please head over to the [Build It Yourself Discussions](https://github.com/BlueSCSI/BlueSCSI-v2/discussions/categories/build-it-yourself) for possible substitutions.
+
 ### Through hole components:
 
 * Pico or Pico-W. 
@@ -19,12 +27,7 @@ The gerbers listed in this repo are under a non-commercial license. Meaning you 
 * 50 pin right angle connector(2x25, 2.54 pitch)
 * Right angle berg connector
 
-> **Note:** You can substitute berg connector and 50pin connector with ormal pin headers, but attention to polarity is required.
-### Surface mount components:
-
-While it is possible to hand assemble them, we recommend having a vendor like JLCPCB assemble them for you.
-
-The BOM (Bill of Materials) and PNP (Pick and Place) files for each board are in the `cc-nc-hardware` folder as well.
+> **Note:** You can substitute berg connector and 50pin connector with normal pin headers, but attention to polarity is required.
 
 ## Assembly for Desktop 50-pin
 
