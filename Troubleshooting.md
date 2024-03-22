@@ -10,9 +10,10 @@ Review the suggestions and answers below to try and narrow down or resolve your 
 
 ## What to try first:
 
-* Format your SD card with [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "**Overwrite format**" option selected. 
+* Format your SD card with [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "**Overwrite format**" option selected.
+* Check for any known settings or issues for your vintage machine on the [[Compatibility]] page.
 * Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases) of the BlueSCSI firmware.
-* Try powering the BlueSCSI via the USB port on the Raspberry Pi Pico board.
+* Try powering the BlueSCSI via the USB port on the Raspberry Pi Pico board (1Amp at least).
 * Use only **one** image on the SD card and ensure the file name follows the required [[naming requirements|Usage]].
 Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
@@ -25,7 +26,7 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 * Review the above steps in the General Troubleshooting Tips section.
 * Check for any known issues or gotchas on the [[Compatibility]] page. Some computers require a special `.ini` file for their configuration.
 * If you have a Desktop 2023.09a or Desktop 2023.10a version verify the setting of the Initiator / Target jumper block. For general use, the jumper should be on the **Target** side. Only place the jumper on the Initiator side when using [[Initiator Mode]].
-* Some computers do not provide any, or not enough, termination power for the BlueSCSI to properly function, even if the LED appears to be on. Try using an external power source, such as a Berg power or USB cable to power the device. The `log.txt` file on the BlueSCSI's SD card will record the voltage detected on the Pico board to help you troubleshoot any low power problems.
+* Some computers do not provide any, or not enough, termination power for the BlueSCSI to properly function, even if the LED appears to be on. Try using an external power source, such as a Berg power or USB charger (1Amp) to power the device. The `log.txt` file on the BlueSCSI's SD card will record the voltage detected on the Pico board to help you troubleshoot any low power problems.
 * Check the `log.txt` file to verify the BlueSCSI sees the disk images you placed on the SD card and note any errors.
 
 
@@ -71,13 +72,13 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 
 
 ### A Macintosh PowerBook will hang during boot when a BlueSCSI is externally connected via an HDI-30 SCSI port to DB-25 adapter
-* Some PowerBooks do not provide termination power and cannot supply power to the BlueSCSI. Connect a USB cable to the port on the Raspberry Pi Pico board to properly power the BlueSCSI.
+* Some PowerBooks do not provide termination power and cannot supply power to the BlueSCSI. Connect a USB power adapter (1A) to the port on the Raspberry Pi Pico board to properly power the BlueSCSI.
 
 
 ### My external BlueSCSI is not working with my Macintosh Plus computer.
 * The Macintosh Plus uses an early implementation of the SCSI standard and requires some special configuration to get it working. See the [[Compatibility]] page and download the `.ini` file for the Macintosh Plus.
-* In addition, the Macintosh Plus does not provide termination power. You’ll need to power the BlueSCSI via a USB cable or perform a diode modification on the logic board.
-* FYI - the Macintosh Portable requires the same `.ini` file as the Macintosh Plus and also requires you to power the BlueSCSI via a USB cable as it does not provide termination power.
+* In addition, the Macintosh Plus does not provide termination power. You’ll need to power the BlueSCSI via a USB power adapter (1A) or perform a diode modification on the logic board.
+* FYI - the Macintosh Portable requires the same `.ini` file as the Macintosh Plus and also requires you to power the BlueSCSI via a USB power adapter (1A) as it does not provide termination power.
 
 # About the LED patterns on the BlueSCSI
 ![BlueSCSI_Ext_Blink](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/0868a5c1-4bd5-4be1-9211-60c7829e35b9)
