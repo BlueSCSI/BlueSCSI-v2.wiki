@@ -10,6 +10,7 @@ Review the suggestions and answers below to try and narrow down or resolve your 
 
 ## What to try first:
 
+* Format your SD card with [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "**Overwrite format**" option selected. 
 * Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases) of the BlueSCSI firmware.
 * Try powering the BlueSCSI via the USB port on the Raspberry Pi Pico board.
 * Use only **one** image on the SD card and ensure the file name follows the required [[naming requirements|Usage]].
@@ -29,7 +30,7 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 
 
 ## The BlueSCSI isn’t seeing my SD card (the LED flashes 5 times in a pattern)
-* Format with[ SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected. Remember to always backup your data before you erase your SD card.
+* Format with [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected. Remember to always backup your data before you erase your SD card.
 * Try another brand or type of SD card. If possible, verify the SD card works in another system.
 
 
