@@ -71,6 +71,8 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 * HP Apollo 9000/735 PA-RISC Workstation
 
+* HP 715 Series
+
 ## DEC / Compaq
 
 ### Working
