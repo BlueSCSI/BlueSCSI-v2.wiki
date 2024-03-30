@@ -18,7 +18,7 @@
     * [BlueSCSI Toolbox Apps](Toolbox)
     * [Transferring Files](Transferring-Files)
     * [WiFi DaynaPORT](WiFi-DaynaPORT)
-    * [WiFi Amiga](Wi-Fi-Amiga)
+    * [WiFi Amiga](WiFi-Amiga)
     * [Initiator Mode](Initiator-Mode)
     * [ROM Drive](ROM-Drive)
 * Developers
