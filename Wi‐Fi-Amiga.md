@@ -1,1 +1,1 @@
-A beta for Amiga networking with the BlueSCSI Wi-Fi is available here https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release
+https://www.youtube.com/watch?v=FDtqd04bq-k
