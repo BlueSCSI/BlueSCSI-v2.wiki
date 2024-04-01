@@ -11,6 +11,7 @@ Review the suggestions and answers below to try and narrow down or resolve your 
 ## What to try first:
 
 * Format your SD card with [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the "**Overwrite format**" option selected.
+* Try a different SD card that is of another brand.
 * Check for any known settings or issues for your vintage machine on the [[Compatibility]] page.
 * Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases) of the BlueSCSI firmware.
 * Try powering the BlueSCSI via the USB port on the Raspberry Pi Pico board (1Amp at least).
