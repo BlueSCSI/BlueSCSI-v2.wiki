@@ -69,8 +69,10 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Iomega Zip 100 (Power the drive on after the BlueSCSI is powered)
 * Quantum ProDrive
 * Quantum Fireball
+* Quantum CTS80S
 * IBM 4GB OEM (Apple)
 * Conner CP30175E
+* Conner CP3040A
 * IBM Type DCHS
 * Maxtor 73455SR
 * Seagate ST-296N
