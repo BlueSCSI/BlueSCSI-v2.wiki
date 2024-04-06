@@ -88,7 +88,11 @@ Images are available in the following sizes:
 - 2GB - DOS 6.22/Windows 3.11
 - 4GB - FAT32 formatted, ready for Windows 95/98 installation
 
-Each image is formatted, bootable, and will present you with the option to load either ISA or PCI card drivers for most of Adaptec's SCSI card range. 
+Each image is formatted, bootable, and will present you with the option to load either ISA or PCI card drivers for most of Adaptec's SCSI card range.
+
+### Sharp X68000
+
+Sharp X68000 SxSI-SCSI HDD Image v2.10 by incrediblehark: https://nfggames.com/forum2/index.php?topic=7231.0
 
 ### A/UX
 
