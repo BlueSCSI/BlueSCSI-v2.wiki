@@ -278,6 +278,12 @@ System="X68000"
 EnableParity = 0
 ```
 
+## Arcade 
+
+### Working
+
+CPS3
+
 ## PC-9801
 
 ### Working
