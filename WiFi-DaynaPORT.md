@@ -2,21 +2,21 @@
 
 BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the Pico-W's Wi-Fi interface. You’ll need the following to get started:
 
-* A BlueSCSI v2 with a Pico W board already installed
-* The [latest firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
-* A Macintosh with System 6 or 7 installed or Atari ST.
-* A beta for the [[Amiga|WiFi-Amiga]] is available as well.
+  * A BlueSCSI v2 with a Pico W board already installed
+  * The [latest firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
+  * A Macintosh with System 6 or 7 installed or Atari ST.
+  * A beta for the [[Amiga|WiFi-Amiga]] is available as well.
 
 ## Hardware and Wi-Fi Configuration
 
 1. Download the [latest Wi-Fi enabled firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/v2023.10.12) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
 
 2. Create a new text file in the root of your SD card and name it `bluescsi.ini`
-  - Ensure the file extension is .ini and not .txt or anything else.
+    - Ensure the file extension is .ini and not .txt or anything else.
 
 3. Open this text file and enter the text shown below.
-  - Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
-  - Wrap your password in double quotes `"` if your it contains `;` or `#` characters.
+    - Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
+    - Wrap your password in double quotes `"` if your it contains `;` or `#` characters.
 
 _Your text file should look like the example below:_
 
@@ -43,11 +43,10 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 ## Using MacTCP
 
 1. Load [this .hda image](https://mega.nz/file/414TnAaJ#xGL8F1q2UqwiN4RSNhqDDLHFUZ0EfOuNHR94TDNMk3c) to your BlueSCSI, it has the following software installers:
-
- * MacTCP 2.1
- * DaynaPORT Drivers
- * MacTCP Ping
- * Various other Internet utilities and Disk management tools. 
+    - MacTCP 2.1
+    - DaynaPORT Drivers
+    - MacTCP Ping
+    - Various other Internet utilities and Disk management tools. 
 
 2. Install MacTCP 2.1 by dragging it to the System Folder in System 6. For System 7, drag it into the Control Panels folder. Restart your Mac.
 
@@ -64,11 +63,13 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 ![BS_MTCP1w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/bddc546b-af95-45bb-9942-f3ca75abc193)
 
 You will need to set up a static IP of your wireless network.
-For example, my router is at 192.168.1.1. I chose a static IP of 192.168.1.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to set one as the **default** option. Make sure to note that the instructions do not match the image above - the image is just an example. When closing MacTCP - you will be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and proceed to step 5.
+For example, my router is at 192.168.1.1. I chose a static IP of 192.168.1.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to set one as the **default** option. Make sure to note that the instructions do not match the image above - the image is just an example. When closing MacTCP - you will be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and test with MacTCP Ping.
 
 ![BS_MTCP2w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/2c2ed8d4-a711-49cf-a3d8-8e271a7d8beb)
 
-5. Now open "MacTCP Ping" and try to ping `1.1.1.1` - if you get a success back, your vintage Mac is now online!
+### Testing with MacTCP Ping
+
+Now open "MacTCP Ping" and try to ping `1.1.1.1` - if you get a success back, your vintage Mac is now online!
 
 ![BS_MTCP3w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/e067d922-5f1f-4f93-b11c-1dbcd12f96cc)
 
