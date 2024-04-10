@@ -55,16 +55,23 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. You must mount the DaynaPORT image file on your desktop as the installer cannot be run from a subdirectory. Once the installer completes - Restart your Mac.
 
-> Note: If using System 6 - you must use the `MountImage 11b3` cdev (included on the image) to allow the image to be mounted. See its Readme for usage.
+> Note: If using System 6 you can use `MountImage` cdev (included on the image) to mount the image. See its Readme for usage.
 
 > Note: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
 
-4. Now we’ll configure MacTCP. Open MacTCP and select “Ethernet Built-In”.
+4. Now we’ll configure MacTCP. Open MacTCP and select "Ethernet Built-In".
 
 ![BS_MTCP1w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/bddc546b-af95-45bb-9942-f3ca75abc193)
 
-You will need to set up a static IP of your wireless network.
-For example, my router is at 192.168.1.1. I chose a static IP of 192.168.1.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to set one as the **default** option. Make sure to note that the instructions do not match the image above - the image is just an example. When closing MacTCP - you will be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and test with MacTCP Ping.
+> Note that yours will not match the image above - the image is just an example.
+
+You will need to set up a static IP of your wireless network. For example, if your router is at `192.168.1.1` choose an unused static IP in that range, say `192.168.1.73`. 
+
+Click "More..." to fill out the rest of the networking.
+
+The subnet mask is usually `255.255.255.0`. For DNS (name server) you can use `1.1.1.1` or `8.8.8.8` or your ISP’s DNS server - be sure to set one as the **default** option. 
+
+When closing MacTCP - you may be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and test with MacTCP Ping.
 
 ![BS_MTCP2w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/2c2ed8d4-a711-49cf-a3d8-8e271a7d8beb)
 
