@@ -4,13 +4,13 @@ BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the P
 
 You’ll need the following to get started:
   - A BlueSCSI v2 with a Pico W board already installed
-  - The [latest firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
+  - The [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
   - A Macintosh with System 6 or 7 installed or Atari ST.
   - A beta for the [[Amiga|WiFi-Amiga]] is available as well.
 
 ## Hardware and Wi-Fi Configuration
 
-1. Download the [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases/ and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
+1. Download the [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases/) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
 
 2. Create a new text file in the root of your SD card and name it `bluescsi.ini`
   - Ensure the file extension is .ini and not .txt or anything else.
