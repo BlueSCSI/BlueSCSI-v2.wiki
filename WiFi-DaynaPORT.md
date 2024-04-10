@@ -53,7 +53,7 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 > Note: If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
 
-3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. You must mount he DaynaPORT image file on your desktop as the installer cannot be run from a subdirectory. Once the installer completes - Restart your Mac.
+3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. You must mount the DaynaPORT image file on your desktop as the installer cannot be run from a subdirectory. Once the installer completes - Restart your Mac.
 
 > Note: If using System 6 - you must use the `MountImage 11b3` cdev (included on the image) to allow the image to be mounted. See its Readme for usage.
 
