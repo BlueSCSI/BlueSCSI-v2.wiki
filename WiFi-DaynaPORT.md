@@ -1,22 +1,23 @@
 # BlueSCSI v2 Wi-Fi Setup
 
-BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the Pico-W's Wi-Fi interface. You’ll need the following to get started:
+BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the Pico-W's Wi-Fi interface.
 
-  * A BlueSCSI v2 with a Pico W board already installed
-  * The [latest firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
-  * A Macintosh with System 6 or 7 installed or Atari ST.
-  * A beta for the [[Amiga|WiFi-Amiga]] is available as well.
+You’ll need the following to get started:
+  - A BlueSCSI v2 with a Pico W board already installed
+  - The [latest firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
+  - A Macintosh with System 6 or 7 installed or Atari ST.
+  - A beta for the [[Amiga|WiFi-Amiga]] is available as well.
 
 ## Hardware and Wi-Fi Configuration
 
-1. Download the [latest Wi-Fi enabled firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/v2023.10.12) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
+1. Download the [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases/ and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
 
 2. Create a new text file in the root of your SD card and name it `bluescsi.ini`
-    - Ensure the file extension is .ini and not .txt or anything else.
+  - Ensure the file extension is .ini and not .txt or anything else.
 
 3. Open this text file and enter the text shown below.
-    - Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
-    - Wrap your password in double quotes `"` if your it contains `;` or `#` characters.
+  - Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
+  - Wrap your password in double quotes `"` if your it contains `;` or `#` characters.
 
 _Your text file should look like the example below:_
 
@@ -43,10 +44,10 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 ## Using MacTCP
 
 1. Load [this .hda image](https://mega.nz/file/414TnAaJ#xGL8F1q2UqwiN4RSNhqDDLHFUZ0EfOuNHR94TDNMk3c) to your BlueSCSI, it has the following software installers:
-    - MacTCP 2.1
-    - DaynaPORT Drivers
-    - MacTCP Ping
-    - Various other Internet utilities and Disk management tools. 
+  - MacTCP 2.1
+  - DaynaPORT Drivers
+  - MacTCP Ping
+  - Various other Internet utilities and Disk management tools. 
 
 2. Install MacTCP 2.1 by dragging it to the System Folder in System 6. For System 7, drag it into the Control Panels folder. Restart your Mac.
 
