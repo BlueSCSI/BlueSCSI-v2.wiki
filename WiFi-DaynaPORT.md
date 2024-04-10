@@ -6,7 +6,7 @@ You’ll need the following to get started:
   - A BlueSCSI v2 with a Pico W board already installed
   - The [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
   - A Macintosh with System 6 or 7 installed or Atari ST.
-  - A beta for the [[Amiga|WiFi-Amiga]] is available as well.
+  - A beta for the is available as well - [[WiFi-Amiga]] 
 
 ## Hardware and Wi-Fi Configuration
 
