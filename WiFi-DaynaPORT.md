@@ -12,11 +12,11 @@ BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the P
 1. Download the [latest Wi-Fi enabled firmware file](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/v2023.10.12) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
 
 2. Create a new text file in the root of your SD card and name it `bluescsi.ini`
-<br>Ensure the file extension is .ini and not .txt or anything else.
+  - Ensure the file extension is .ini and not .txt or anything else.
 
 3. Open this text file and enter the text shown below.
-<br>Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
-<br>Wrap your password in double quotes `"` if your it contains `;` or `#` characters.
+  - Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
+  - Wrap your password in double quotes `"` if your it contains `;` or `#` characters.
 
 _Your text file should look like the example below:_
 
@@ -24,14 +24,13 @@ _Your text file should look like the example below:_
 [SCSI]
 WiFiSSID=MyWiFi
 WiFiPassword=pass123
-# Optional - Each Pico-W will generate its own MAC address, so normally not needed.
+# Optional - Each Pico-W will generate its own MAC address, so only add this if needed.
 # WiFiMACAddress=00:80:19:C0:FF:EE
 ```
 
-
-
 4. Create another new text file and rename it to `NE4.hda`
-<br>The ‘NE4’ stands for network and the SCSI ID (4 is used in this example). Be sure to choose an unused SCSI ID! This will reserve the SCSI ID and allow the Wi-Fi DaynaPORT feature to work. 
+
+The ‘NE4’ stands for network and the SCSI ID (4 is used in this example). Be sure to choose an unused SCSI ID! This will reserve the SCSI ID and allow the Wi-Fi DaynaPORT feature to work. 
 
 ## Software Configuration
 
@@ -43,7 +42,7 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 ## Using MacTCP
 
-1. Load [this .HDA image](https://mega.nz/file/414TnAaJ#xGL8F1q2UqwiN4RSNhqDDLHFUZ0EfOuNHR94TDNMk3c) to your BlueSCSI, it has the following software installers:
+1. Load [this .hda image](https://mega.nz/file/414TnAaJ#xGL8F1q2UqwiN4RSNhqDDLHFUZ0EfOuNHR94TDNMk3c) to your BlueSCSI, it has the following software installers:
 
  * MacTCP 2.1
  * DaynaPORT Drivers
@@ -52,26 +51,24 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 2. Install MacTCP 2.1 by dragging it to the System Folder in System 6. For System 7, drag it into the Control Panels folder. Restart your Mac.
 
-    - **Note**: If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
+> Note: If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
 
 3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. You must mount he DaynaPORT image file on your desktop as the installer cannot be run from a subdirectory. Once the installer completes - Restart your Mac.
 
-    - **Note**: If using System 6 - you must use the `MountImage 11b3` cdev (included on the image) to allow the image to be mounted. See its Readme for usage.
+> Note: If using System 6 - you must use the `MountImage 11b3` cdev (included on the image) to allow the image to be mounted. See its Readme for usage.
 
-    - **Note**: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
+> Note: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
 
 4. Now we’ll configure MacTCP. Open MacTCP and select “Ethernet Built-In”.
-<br/>
 
 ![BS_MTCP1w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/bddc546b-af95-45bb-9942-f3ca75abc193)
 
-<br/><br/>
-You will need to set up a static IP of your wireless network.<br>For example, my router is at 192.168.1.1. I chose a static IP of 192.168.1.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to set one as the <b>default</b> option. Make sure to note that the instructions do not match the image above - the image is just an example. When closing MacTCP - you will be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and proceed to step 5.
+You will need to set up a static IP of your wireless network.
+For example, my router is at 192.168.1.1. I chose a static IP of 192.168.1.73. The subnet mask is usually 255.255.255.0. For DNS (name server) you can use 1.1.1.1 or 8.8.8.8 or your ISP’s DNS server - be sure to set one as the **default** option. Make sure to note that the instructions do not match the image above - the image is just an example. When closing MacTCP - you will be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and proceed to step 5.
 
 ![BS_MTCP2w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/2c2ed8d4-a711-49cf-a3d8-8e271a7d8beb)
 
 5. Now open "MacTCP Ping" and try to ping `1.1.1.1` - if you get a success back, your vintage Mac is now online!
-<br/><br/>
 
 ![BS_MTCP3w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/e067d922-5f1f-4f93-b11c-1dbcd12f96cc)
 
