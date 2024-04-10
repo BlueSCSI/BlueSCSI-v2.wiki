@@ -15,11 +15,11 @@ Review the suggestions and answers below to try and narrow down or resolve your 
 * Check for any known settings or issues for your vintage machine on the [[Compatibility]] page.
 * Update to the [latest version](https://github.com/BlueSCSI/BlueSCSI-v2/releases) of the BlueSCSI firmware.
 * Try powering the BlueSCSI via the USB port on the Raspberry Pi Pico board (1Amp at least).
-* Use only **one** image on the SD card and ensure the file name follows the required [[naming requirements|Usage]].
+* Use only **one** image on the SD card and ensure the file name follows the required [naming requirements](Usage).
 Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
 * [Disable](ROM-Drive) the ROM drive if present. In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
-* Review your [[board jumpers and configuration|Board-Jumpers-&-Config]]. If your model has a `PWR_ON` jumper, check if it is connected.
+* Review your [board jumpers and configuration](Board-Jumpers-&-Config). If your model has a `PWR_ON` jumper, check if it is connected.
 * Check if termination power is turned on. If your model has a `TRM_ON` jumper, check if it is enabled. In most cases termination power should be set to on. However, you can try toggling it on or off.
 
 
@@ -59,7 +59,7 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 * Ensure that your disk image size does not exceed any size limits for your Mac OS version or system hardware.
 
 ### I’m using a known good SD card and disk image but my system won’t boot from the BlueSCSI.
-* [[Disable|ROM-Drive#disabling-the-rom-drive]] the ROM drive if present. In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
+* [Disable](ROM-Drive#disabling-the-rom-drive) the ROM drive if present. In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
 * Check for any known issues or gotchas on the [[Compatibility]] page. Some computers require a special `.ini` for their configuration.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
 * Check if termination power is turned **on**. In most cases termination power should be set to on. However, you can try toggling it on or off.
