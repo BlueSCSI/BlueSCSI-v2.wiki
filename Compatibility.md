@@ -77,11 +77,10 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 ### Working
 
-* DEC Alpha PWS a-series, later revision (MiataGL) with onboard QLogic 1040 controller (tested in SRM)
-
-* DEC AlphaServer 800, tested Windows NT 4 as well as OpenVMS 8.4
-
-* Compaq Alphaserver DS10 with OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
+* DEC AlphaServer 300 (_Melmac_), tested SRM console, OpenVMS 6.2-1H3, Windows NT 3.51 SP5
+* DEC Alpha PWS a-series, later revision (_MiataGL_) with onboard QLogic 1040 controller (tested in SRM)
+* DEC AlphaServer 800, tested Windows NT 4, OpenVMS 8.4
+* Compaq Alphaserver DS10, tested OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
 
 ## Atari
 
