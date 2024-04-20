@@ -150,13 +150,13 @@ These issues were resolved in Desktop 50 Pin 2023.09a (and later), and PowerBook
 
 ### Desktop 2023.03a and older:
 * Remove R23 (remove carefully to ensure traces are not damaged)
-* Add 4.7k ohm resistors from the indicated Pico pins to the left side of either C13 or C9 as shown in the image below:
+* Add 4.7k ohm resistors from the indicated Pico pins as shown in the image below:
 ![D50_2022_12a_SleepRework](https://github.com/BlueSCSI/BlueSCSI-v2/assets/3105206/1c7a6ca5-2442-4877-a056-902242ebf286)
 
 ### PowerBook 2022.11b:
 * Effectively identical to the above Desktop version
 * Remove R23 (remove carefully to ensure traces are not damaged)
-* Add 4.7k ohm resistors from the indicated Pico pins to the left side of either C13 or C9 as shown in the image below:
+* Add 4.7k ohm resistors from the indicated Pico pins as shown in the image below:
 ![PB_2022_11b_SleepRework](https://github.com/BlueSCSI/BlueSCSI-v2/assets/3105206/85aefc2a-502a-4398-babb-0a3e63c93d84)
 
 
