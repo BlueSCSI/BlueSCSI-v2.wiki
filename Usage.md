@@ -55,4 +55,4 @@ Multiple CD-ROM images can be cycled automatically when CD-ROM drive is ejected 
 
 Create a folder on the SD card named `CDX` where `X` is the SCSI ID you wish to use (eg: `CD3`). Then copy in any number of iso, bin/cue, toast, etc image files into the folder.
 
-> **Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry).<br>You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/BlueSCSI-Toolbox-Apps) to switch CD images.
+> **Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry).<br>You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Toolbox) to switch CD images.
