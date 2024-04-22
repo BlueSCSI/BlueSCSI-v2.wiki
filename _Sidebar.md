@@ -14,6 +14,7 @@
     * [Performance](Performance)
     * [Compatibility](Compatibility)
     * [Board Jumpers & Config](Board-Jumpers-&-Config)
+    * [Logging](Logging)
 * Features
     * [BlueSCSI Toolbox Apps](Toolbox)
     * [Transferring Files](Transferring-Files)
