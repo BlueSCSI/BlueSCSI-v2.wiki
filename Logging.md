@@ -41,7 +41,7 @@ Other sections of note:
 
 ```=== ROM Drive ===```
 
-&nbsp; The built-in ROM drive, if enabled.
+&nbsp; The built-in [[ROM Drive]], if enabled. 
 
 ```=== Configured SCSI Devices ===```
 
@@ -68,6 +68,7 @@ Most (but not all) debug log entries start with ```DBG``` after the log timestam
 Debug logging adds a lot of speed overhead and extra accessing of the SD card, slowing things down. Unless you really need to see this stuff, it's usually best to leave debug logging off by default.
 
 ## Enabling Debug mode for advanced logs:
+
 To enable debug logging, create a new text file named `bluescsi.ini` and place it in the root directory of your SD card. Edit this `.ini` file with the following text:
 
 ```ini
@@ -90,11 +91,11 @@ Current settings are 63 sectors x 255 heads = 16065 but image size of 4194304 se
 
 This is due to the image size not being a multiple of the number of heads (max 255) and sectors (max 63), multiplied by the sector size (usually 512 bytes). By default, BlueSCSI uses the max values for sectors and heads when the host asks for this information. The easiest way to remove this warning is by making sure the size of your disk image files is a multiple of 16065 x the sector size in bytes.
 
-Most of the time this is usually not an issue, but some devices like sequencers or really early SCSI/SASI/ACSI systems may have issues.
+Most of the time this is usually not an issue. Some devices like sequencers or really early SCSI/SASI/ACSI systems may have issues. See [[Compatibility]] your specific host system.
 
 Notes:
 - The original LBA specification usually limits the maximum drive size to 8.4GB (8422686720 bytes). BlueSCSI supports the LBA48 extension for larger drive sizes, but this relies on the attached host supporting LBA48.
-- Advanced users could define the number of sectors and heads specifically to get a different multiple in the [[bluescsi.ini]] file. This is not simple and should be avoided where possible.
+- Advanced users could define the number of sectors and heads specifically to get a different multiple in the [[bluescsi.ini]] file. This is not normally required should be left unset where possible.
 
 ### WARNING: file /HDn-xxx.hda is fragmented
 
