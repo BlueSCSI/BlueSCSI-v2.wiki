@@ -55,7 +55,7 @@ Other sections of note:
 
 ```INFO: Pico Voltage: 3.273V.```
 
-&nbsp; This is the internal voltage that the Raspberry Pi Pico is receiving from the BlueSCSI and should be around the 3.3V mark. If this is substantially lower (ie: below 3.2V) then you should look at how your BlueSCSI is being powered to see if it's getting enough voltage. This can be a problem if you're using a BlueSCSi with a Pico W installed and[[WiFi-DaynaPORT]] emulation configured, as it draws more power than can sometimes be provided via using SCSI termination power.
+&nbsp; This is the internal voltage that the Raspberry Pi Pico is receiving from the BlueSCSI and should be around the 3.3V mark. If this is substantially lower (ie: below 3.2V) then you should look at how your BlueSCSI is being powered to see if it's getting enough voltage. This can be a problem if you're using a BlueSCSi with a Pico W installed and [[WiFi-DaynaPORT]] emulation configured, as it draws more power than can sometimes be provided via using SCSI termination power.
 
 # Debug Logging
 
@@ -63,10 +63,10 @@ In addition to the default logging, you can enable debug logging to get extra in
 
 Most (but not all) debug log entries start with ```DBG``` after the log timestamp.
 
-Debug logging adds a lot of speed overhead and extra accessing of the SD card. Unless you really need to see this stuff, it's usually best to leave debug logging off by default.
+Debug logging adds a lot of speed overhead and extra accessing of the SD card, slowing things down. Unless you really need to see this stuff, it's usually best to leave debug logging off by default.
 
 ## Enabling Debug mode for advanced logs:
-To enable logging, create a new text file named `bluescsi.ini` and place it in the root directory of your SD card. Edit this `.ini` file with the following text:
+To enable debug logging, create a new text file named `bluescsi.ini` and place it in the root directory of your SD card. Edit this `.ini` file with the following text:
 
 ```ini
 [SCSI]
@@ -91,7 +91,7 @@ This is due to the image size not being a multiple of the number of heads (max 2
 Most of the time this is usually not an issue, but some devices like sequencers or really early SCSI/SASI/ACSI systems may have issues.
 
 Notes:
-- The original LBA specification usually limits the maximum drive size to 8.4GB (8422686720). BlueSCSI supports the LBA48 extension for larger drive sizes, but this relies on the attached host supporting LBA48.
+- The original LBA specification usually limits the maximum drive size to 8.4GB (8422686720 bytes). BlueSCSI supports the LBA48 extension for larger drive sizes, but this relies on the attached host supporting LBA48.
 - Advanced users could define the number of sectors and heads specifically to get a different multiple in the [[bluescsi.ini]] file. This is not simple and should be avoided where possible.
 
 ### WARNING: file /HDn-xxx.hda is fragmented
@@ -100,8 +100,9 @@ The disk image file isn't in one continuous section on the SD card. This can aff
 
 ### SDIO card reports write CRC error
 
-This usually means the SD card is faulty. The full entry will give more details, include which sector failed, etc, as per the example below:
+This usually means the SD card is faulty. The full entry will give more details, include which sector failed, etc.
 
+Example:
 ```log entry
 SDIO card reports write CRC error, status 0x58000000
 SdioCard::writeSectors(0x017960A4,...,64) failed: 7
