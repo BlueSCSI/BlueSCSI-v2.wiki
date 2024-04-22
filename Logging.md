@@ -6,6 +6,8 @@ The log file is automatically created on your SD card when it's powered on. This
 
 Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. Please note, the log file is **overwritten** every time the Raspberry Pi Pico on the BlueSCSI is powered on, so be sure to copy your log file to your PC if you need to save it.
 
+Note: You can also log via USB serial to another computer. See [[USB Serial Debug|Developers-(Advanced)#usb-serial-debug]] for details.
+
 # Log Entries
 
 The normal log should contain a startup sequence that details the BlueSCSI Firmware version you have plus the hardware flash size. Following that will be the detected SD card details.
