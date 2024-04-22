@@ -127,8 +127,14 @@ For reference, the data/parity specific pins are:
 
 You can find interactive BOMs under [[Hardware]] for each BlueSCSI variant, which will allow you to trace the tracks on the PCB to the other related components.
 
+Note: If parity is disabled in your [[bluescsi.ini]] but [Debug Logging](#debug-logging) is enabled, you can still get parity errors in the debug log.
+
 ### scsi_accel_rp2040_finishRead timeout.
 
 This indicates that your SD card may be too old or slow to keep up with the SCSI bus of your system. Try a newer or faster speed SD card.
 
 You may also try and format your SD card with the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
+
+### scsi_accel_rp2040_finishWrite() timeout.
+
+As per the [finishRead timeout](#scsi_accel_rp2040_finishRead-timeout), this indicates that your SD card may be too old or slow to keep up with the SCSI bus of your system. Try a newer or faster speed SD card. It may also be possible that your SD card is faulty.
