@@ -120,9 +120,6 @@ System="Generic"
 EnableSCSI2=0 ; Off
 PrefetchBytes=0
 [SCSI0]
-Vendor=Blue
-Product=Bluedrive
-Version=1.0
 SectorsPerTrack=32
 HeadsPerCylinder=1
 ```
@@ -135,9 +132,6 @@ System="Generic"
 EnableSCSI2=0 ; Off
 PrefetchBytes=0
 [SCSI0]
-Vendor=Blue
-Product=Bluedrive
-Version=1.0
 SectorsPerTrack=32
 HeadsPerCylinder=1
 ```
