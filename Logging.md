@@ -6,13 +6,14 @@ The log file is automatically created on your SD card when it's powered on. This
 
 Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. Please note, the log file is **overwritten** every time the Raspberry Pi Pico on the BlueSCSI is powered on, so be sure to copy your log file to your PC if you need to save it.
 
-Note: You can also log via USB serial to another computer. See [[USB Serial Debug|Developers-(Advanced)#usb-serial-debug]] for details.
+Note: You can also log via USB serial to another computer. See [USB Serial Debug](Developers-(Advanced)#usb-serial-debug) for details.
 
 # Log Entries
 
 The normal log should contain a startup sequence that details the BlueSCSI Firmware version you have plus the hardware flash size. Following that will be the detected SD card details.
 
 Example:
+
 ```
 Platform: BlueSCSI
 FW Version: 2024.04.02-release Apr  3 2024 02:22:50
@@ -25,7 +26,7 @@ SD Name: SD16G, MID: 0x27, OID: 0x50 0x48
 
 If you cannot find the file:
 * This implies that the Pico cannot find the SD card. Check your SD card is working. Even if it seems to work, it's suggested you also try to format your SD card with the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
-* If it still fails, you should also confirm all the solder joints/tracks between the SD card socket and the Pico board are fine and no shorts exist. You can find interactive BOMs under [[Hardware]] for each BlueSCSI variant, which will allow you to trace the tracks on the PCB to other components.
+* If it still fails, you should also confirm all the solder joints/tracks between the SD card socket and the Pico board are fine and no shorts exist. You can find interactive BOMs under [Hardware] for each BlueSCSI variant, which will allow you to trace the tracks on the PCB to other components.
 
 From this point on in the log, if [Debug Logging](#debug-logging) is enabled, all entries are usually timestamped with the number of milliseconds after boot at the start of each line.
 
@@ -33,7 +34,7 @@ Other sections of note:
 
 ```=== Global Config ===```
 
-&nbsp; Global config info parsed from the [[bluescsi.ini]] file if it exists. If you configured something specific and it doesn't appear here, then you may have a typo.
+&nbsp; Global config info parsed from the [bluescsi.ini](bluescsi.ini) file if it exists. If you configured something specific and it doesn't appear here, then you may have a typo.
 
 ```=== Finding images in / ===```
 
@@ -45,7 +46,7 @@ Other sections of note:
 
 ```=== Configured SCSI Devices ===```
 
-&nbsp; The list of configured SCSI devices the BlueSCSI will respond to. This will include the ```SCSI ID```, the ```Block Size```, ```Quirks``` (if enabled) and the image ```Size``` (in kB).
+&nbsp; The list of configured SCSI devices the BlueSCSI will respond to. This will include the `SCSI ID`, the `Block Size`, `Quirks` (if enabled) and the image `Size` (in kB).
 
 ```=== Network Initialization ===```
 
@@ -63,7 +64,7 @@ Other sections of note:
 
 In addition to the default logging, you can enable debug logging to get extra information in the log. This can help with specific issues, particularly when trying to figure out specific SCSI commands not implemented by BlueSCSI or the host.
 
-Most (but not all) debug log entries start with ```DBG``` after the log timestamp.
+Most (but not all) debug log entries start with `DBG` after the log timestamp.
 
 Debug logging adds a lot of speed overhead and extra accessing of the SD card, slowing things down. Unless you really need to see this stuff, it's usually best to leave debug logging off by default.
 
@@ -85,7 +86,8 @@ Here are some of the errors and warnings you may find in the log file with detai
 The SCSI 0x1A command is used by the host to find the size and geometry of the drive using [[Logical Block Addressing|https://www.wikipedia.org/wiki/Logical_block_addressing]] or LBA.
 
 Usually this will be followed by something like:
-```log snippet
+
+```
 Current settings are 63 sectors x 255 heads = 16065 but image size of 4194304 sectors is not divisible. This can cause error messages in diagnostics tools.
 ```
 
@@ -106,6 +108,7 @@ The disk image file isn't in one continuous section on the SD card. This can aff
 This usually means the SD card is faulty. The full entry will give more details, include which sector failed, etc.
 
 Example:
+
 ```
 SDIO card reports write CRC error, status 0x58000000
 SdioCard::writeSectors(0x017960A4,...,64) failed: 7
