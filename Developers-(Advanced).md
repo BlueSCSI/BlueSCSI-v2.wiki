@@ -17,7 +17,7 @@ Flash the the `.pio/build/BlueSCSI_Pico/firmware.uf2` file to the Pico following
 
 ## USB Serial Debug
 
-Connect the Pico via USB to your computer. Use a terminal program like [Terra Term](https://github.com/TeraTermProject/teraterm/releases) (Win) or [CoolTerm](https://freeware.the-meiers.org/) (Mac/Win) to view real time logs from the Pico. Note the first logs may go by faster than the USB Serial starts. You can start with the SD Card out then insert it to see the config log.
+Connect the Pico via USB to your computer. Use a terminal program like [Tera Term](https://github.com/TeraTermProject/teraterm/releases) (Win) or [CoolTerm](https://freeware.the-meiers.org/) (Mac/Win) to view real time logs from the Pico. Note the first logs may go by faster than the USB Serial starts. You can start with the SD Card out then insert it to see the config log.
 
 ## Setting up PicoProbe
 
