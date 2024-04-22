@@ -13,7 +13,7 @@ Note: You can also log via USB serial to another computer. See [[USB Serial Debu
 The normal log should contain a startup sequence that details the BlueSCSI Firmware version you have plus the hardware flash size. Following that will be the detected SD card details.
 
 Example:
-```log example
+```
 Platform: BlueSCSI
 FW Version: 2024.04.02-release Apr  3 2024 02:22:50
 Flash chip size: 2048 kB
@@ -106,7 +106,7 @@ The disk image file isn't in one continuous section on the SD card. This can aff
 This usually means the SD card is faulty. The full entry will give more details, include which sector failed, etc.
 
 Example:
-```log entry
+```
 SDIO card reports write CRC error, status 0x58000000
 SdioCard::writeSectors(0x017960A4,...,64) failed: 7
 SD card write failed: 0x00
