@@ -45,7 +45,7 @@ Other sections of note:
 
 &nbsp; The list of configured SCSI devices the BlueSCSI will respond to. This will include the ```SCSI ID```, the ```Block Size```, ```Quirks``` (if enabled) and the image ```Size``` (in kB).
 
-```=== Network Initialization```
+```=== Network Initialization ===```
 
 &nbsp; If a Pico W is installed and [[WiFi-DaynaPORT]] emulation is configured, connection information for the configured wireless network will be listed below.
 
