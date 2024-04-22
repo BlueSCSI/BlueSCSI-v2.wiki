@@ -45,13 +45,17 @@ Other sections of note:
 
 &nbsp; The list of configured SCSI devices the BlueSCSI will respond to. This will include the ```SCSI ID```, the ```Block Size```, ```Quirks``` (if enabled) and the image ```Size``` (in kB).
 
+```=== Network Initialization```
+
+&nbsp; If a Pico W is installed and [[WiFi-DaynaPORT]] emulation is configured, connection information for the configured wireless network will be listed below.
+
 ```Initialization complete!```
 
 &nbsp; At this point, the BlueSCSI is responding to SCSI requests.
 
 ```INFO: Pico Voltage: 3.273V.```
 
-&nbsp; This is the internal voltage that the Raspberry Pi Pico is receiving from the BlueSCSI and should be around the 3.3V mark. If this is substantially lower (ie: below 3.2V) then you should look at how your BlueSCSI is being powered to see if it's getting enough voltage.
+&nbsp; This is the internal voltage that the Raspberry Pi Pico is receiving from the BlueSCSI and should be around the 3.3V mark. If this is substantially lower (ie: below 3.2V) then you should look at how your BlueSCSI is being powered to see if it's getting enough voltage. This can be a problem if you're using a BlueSCSi with a Pico W installed and[[WiFi-DaynaPORT]] emulation configured, as it draws more power than can sometimes be provided via using SCSI termination power.
 
 # Debug Logging
 
