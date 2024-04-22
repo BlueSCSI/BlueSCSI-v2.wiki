@@ -43,7 +43,7 @@ Other sections of note:
 
 ```=== Configured SCSI Devices ===```
 
-&nbsp; The list of configured SCSI devices the BlueSCSI will respond to. This will include the ```SCSI ID```, the ```Block Size```, ```Quirks``` (if enabled) and the image ```Size``` (in kB), 
+&nbsp; The list of configured SCSI devices the BlueSCSI will respond to. This will include the ```SCSI ID```, the ```Block Size```, ```Quirks``` (if enabled) and the image ```Size``` (in kB).
 
 ```Initialization complete!```
 
