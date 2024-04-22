@@ -25,7 +25,7 @@ If you cannot find the file:
 * This implies that the Pico cannot find the SD card. Check your SD card is working. Even if it seems to work, it's suggested you also try to format your SD card with the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
 * If it still fails, you should also confirm all the solder joints/tracks between the SD card socket and the Pico board are fine and no shorts exist. You can find interactive BOMs under [[Hardware]] for each BlueSCSI variant, which will allow you to trace the tracks on the PCB to other components.
 
-From this point on in the log, if [Debug Logging](#debug_logging) is enabled, all entries are usually timestamped with the number of milliseconds after boot at the start of each line.
+From this point on in the log, if [Debug Logging](#debug-logging) is enabled, all entries are usually timestamped with the number of milliseconds after boot at the start of each line.
 
 Other sections of note:
 
