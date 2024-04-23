@@ -26,7 +26,7 @@ SD Name: SD16G, MID: 0x27, OID: 0x50 0x48
 
 If you cannot find the file:
 * This implies that the Pico cannot find the SD card. Check your SD card is working. Even if it seems to work, it's suggested you also try to format your SD card with the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
-* If it still fails, you should also confirm all the solder joints/tracks between the SD card socket and the Pico board are fine and no shorts exist. You can find interactive BOMs under [Hardware] for each BlueSCSI variant, which will allow you to trace the tracks on the PCB to other components.
+* If it still fails, you should also confirm all the solder joints/tracks between the SD card socket and the Pico board are fine and no shorts exist. You can find interactive BOMs under [[Hardware]] for each BlueSCSI variant, which will allow you to trace the tracks on the PCB to other components.
 
 From this point on in the log, if [Debug Logging](#debug-logging) is enabled, all entries are usually timestamped with the number of milliseconds after boot at the start of each line.
 
@@ -34,7 +34,7 @@ Other sections of note:
 
 ```=== Global Config ===```
 
-&nbsp; Global config info parsed from the [bluescsi.ini](bluescsi.ini) file if it exists. If you configured something specific and it doesn't appear here, then you may have a typo.
+&nbsp; Global config info parsed from the [[bluescsi.ini]] file if it exists. If you configured something specific and it doesn't appear here, then you may have a typo.
 
 ```=== Finding images in / ===```
 
@@ -83,7 +83,7 @@ Here are some of the errors and warnings you may find in the log file with detai
 
 ### WARNING: Host used command 0x1A which is affected by drive geometry.
 
-The SCSI 0x1A command is used by the host to find the size and geometry of the drive using [[Logical Block Addressing|https://www.wikipedia.org/wiki/Logical_block_addressing]] or LBA.
+The SCSI 0x1A command is used by the host to find the size and geometry of the drive using [Logical Block Addressing](https://www.wikipedia.org/wiki/Logical_block_addressing) or LBA.
 
 Usually this will be followed by something like:
 
