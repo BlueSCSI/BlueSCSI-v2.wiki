@@ -1,3 +1,16 @@
+### Macintosh Image Check
+
+If you see:
+
+```--- WARNING: This image does not appear to be a valid Macintosh Device image.```
+
+In your log you'll end up here - welcome!
+
+This is due to your BlueSCSI being in in Apple Quirks mode (Default) - If you're running on a non Macintosh machine you can do a few things.
+1) Set your `System=Generic` in your `bluescsi.ini` file.
+2) Disable all configuration checks (Apple or otherwise) by `DisableConfigHook=1` in your `bluescsi.ini` file.
+3) Ignore the message, they are harmless and just a note to help you. They do nothing to your image.
+
 ## Macintosh
 
 There are two types of images you'll come across on the internet. **Device** and **Volume**. Only Device images will work with a BlueSCSI.
