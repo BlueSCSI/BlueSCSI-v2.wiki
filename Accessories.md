@@ -1,6 +1,6 @@
 # 3D Cases
 
-Printables collection of many community built cases: https://www.printables.com/@EricHelgeson_1492862/collections/1024938
+Printables collection of many community built cases: <https://www.printables.com/@EricHelgeson_1492862/collections/1024938>
 
 ## 50 pin
 
