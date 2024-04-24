@@ -21,13 +21,13 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 ### Working with caveats
 
 * Macintosh Plus
-  - Requires some special configuration. Go to https://ini.bluescsi.com and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
+  - Requires some special configuration. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
   - The Plus does not have an internal 50 pin SCSI bus. DB25 only.
   - The Mac Plus does not provide term power. You will have to provide power via USB or do the [diode mod](https://tinkerdifferent.com/resources/mac-plus-scsi-term-power-mod.123/).
   - SCSI upgrade cards for the Macintosh 128K and 512K, like the Dove MacSnap, use Macintosh Plus ROMs and will work with the appropriate Mac Plus `.ini` configuration file
 
 * Macintosh Portable
-  - Requires some special configuration. Go to https://ini.bluescsi.com and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
+  - Requires some special configuration. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
   - Requires a 34 pin adapter.
 
 ### 10 MB/sec Bus Macs
@@ -146,7 +146,7 @@ Works out of the box! :))
 * NeXTstation
 * 25MHz 68040 NeXTStation Color
 
-The [ROM Drive](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/ROM-Drive) feature of the BlueSCSI can prevent the system from booting. Be sure to disable this functionality before using it on a NeXT system.
+The [[ROM Drive]] feature of the BlueSCSI can prevent the system from booting. Be sure to disable this functionality before using it on a NeXT system.
 
 NeXTStep 3.3 required some physical geometry to be set. For example if you had an image on SCSI ID 0:
 
