@@ -18,4 +18,4 @@ which leads you to this page.
 
 ## Technical details
 
-https://github.com/greiman/SdFat/issues/256#issuecomment-778795554
+<https://github.com/greiman/SdFat/issues/256#issuecomment-778795554>
