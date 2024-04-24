@@ -42,7 +42,7 @@ The BOM (Bill of Materials) and PNP (Pick and Place) files for each board are in
 * Solder the Pico or sockets to the board. The Pico's USB port should match the direction of the arrow printed on the PCB.
 > **Tip:** To get correct alignment, tack on the four corners of the Pico first. Heat up one corner and push down to ensure it is snug and straight. Repeat this for the bottom pins.
 
-* Install pins for jumpers. You should at minimum install and add jumpers to `PWR_ON`, `Initiator/Target`, and `TRM_ON`. A full list of all board level options can be found [here](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Board-Jumpers-&-Config).
+* Install pins for jumpers. You should at minimum install and add jumpers to `PWR_ON`, `Initiator/Target`, and `TRM_ON`. A full list of all board level options can be found at [[Board-Jumpers-&-Config]].
 
 * Inspect your work. Look for any solder balls, bridges, or poor/missed connections.
 
