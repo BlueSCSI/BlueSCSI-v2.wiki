@@ -17,7 +17,7 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
 ### Instructions
 
 * Initiator Mode **requires** a Desktop BlueSCSI version 2023.09a or 2023.10a or later.
-* Many features and bug fixes are included in the [nightly release](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/latest) - including support for the Pico-W.
+* Use the latest firmware.
 
 1.  On your SD card, create a file named `bluescsi.ini` with the following contents:
 
