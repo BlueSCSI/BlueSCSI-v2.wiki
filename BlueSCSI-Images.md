@@ -92,7 +92,7 @@ Each image is formatted, bootable, and will present you with the option to load 
 
 ### Sharp X68000
 
-Sharp X68000 SxSI-SCSI HDD Image v2.10 by incrediblehark: https://nfggames.com/forum2/index.php?topic=7231.0
+Sharp X68000 SxSI-SCSI HDD Image v2.10 by incrediblehark: <https://nfggames.com/forum2/index.php?topic=7231.0>
 
 ### A/UX
 
