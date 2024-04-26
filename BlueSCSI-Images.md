@@ -26,48 +26,18 @@ Bootable System folder is 7.6
 * https://macintoshgarden.org/apps/apple-legacy-software-recovery-cd (#1)
   - Contains installers from System 6 through Mac OS 8.1 and various Apple software and tools
 
-#### Mac OS 7.1
+#### Mac OS 
 
-Need a good copy
-
-#### Mac OS 7.5
-
-Need a good copy
-
-#### Mac OS 7.6.1 
-
-* 7.6.1 [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
-
-#### Mac OS 8.0
-
-* 8.0 [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
-
-#### Mac OS 8.1
-
-* 8.1 [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
-
-#### Mac OS 8.5
-
-* 8.5 [https://mega.nz/file/l0BiiYBJ#WG5haxss0LV3dm6hfqmE28UxUyWMAUK7BZnc9Rb__T4](https://mega.nz/file/l0BiiYBJ#WG5haxss0LV3dm6hfqmE28UxUyWMAUK7BZnc9Rb__T4)
-
-#### Mac OS 8.6
-
-* 8.6 [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
-
-#### Mac OS 9.0
-
-Need a good copy
-
-#### Mac OS 9.1
-
-* MacOS91CD.ZIP - 232b183883d5ecd4952014d58ce2b85d [https://macintoshgarden.org/apps/mac-os-91-91-update](https://macintoshgarden.org/apps/mac-os-91-91-update) #1
-
-#### Mac OS 9.2.2
-
+* 7.1, 7.5, 9.0 - Looking for bootable copies.
+* [7.6.1](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
+* [8.0](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
+* [8.1](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
+* [8.5](https://mega.nz/file/l0BiiYBJ#WG5haxss0LV3dm6hfqmE28UxUyWMAUK7BZnc9Rb__T4)
+* [8.6](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
+* [9.1](https://macintoshgarden.org/apps/mac-os-91-91-update) #1 MacOS91CD.ZIP - 232b183883d5ecd4952014d58ce2b85d
 * Mac OS 9.2.2 Universal 
   - [http://macos9lives.com/smforum/index.php?topic=2109.0](http://macos9lives.com/smforum/index.php?topic=2109.0)
   - [https://macintoshgarden.org/apps/mac-os-922-universal](https://macintoshgarden.org/apps/mac-os-922-universal)
-
 
 ## Other Systems
 
