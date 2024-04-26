@@ -10,13 +10,13 @@ Refer to the list of emulators below for specific compatibility information.
 
 [Infinite Mac](https://infinitemac.org/) is an emulator that runs in your browser and backed by Mini vMac, Basilisk, and Sheepshaver (depending on your choice of OS). You can import or export files as well as use BlueSCSI disk images.
 
-A video tutorial of how to use it: https://www.youtube.com/watch?v=2KCb7tuE9Io
+A video tutorial of how to use it: <https://www.youtube.com/watch?v=2KCb7tuE9Io>
 
 ## Mini vMac
 
 Best for System 6 and early System 7.
 
-You must use a patched version of Mini vMac that will allow mounting of BlueSCSI images. It can be found here https://github.com/erichelgeson/minivmac/releases/tag/2023.09.24
+You must use a patched version of Mini vMac that will allow mounting of BlueSCSI images. It can be found here <https://github.com/erichelgeson/minivmac/releases/>
 
 ## Basilisk II / Sheep Shaver
 
