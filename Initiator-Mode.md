@@ -78,6 +78,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Maxtor 73455SR
 * Seagate ST-296N
 * Seagate ST-138N
+* Seagate ST-157N
 * Fujitsu M2513A6 640MB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
 * Fujitsu MCJ3230SS 2.3GB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
 * NEC CD-3010A CD-ROM Drive
