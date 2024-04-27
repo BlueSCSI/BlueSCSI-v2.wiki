@@ -70,6 +70,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Quantum ProDrive
 * Quantum Fireball
 * Quantum CTS80S
+* Quantum XP34300
 * IBM 4GB OEM (Apple)
 * Conner CP30175E
 * Conner CP3040A
