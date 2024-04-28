@@ -52,7 +52,7 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 #### Apple IIGS:
 * Apple Rev C SCSI Card
-* RAMFast Rev C SCSI Card
+* RAMFast Rev C & Rev D SCSI Card
 * Apple Hi-Speed SCSI Card
 * CMS II SCSI Card
 * GG Labs SCSI Card
