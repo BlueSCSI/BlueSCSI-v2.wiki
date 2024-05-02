@@ -124,6 +124,25 @@ Design Decisions:
 ***
 # Centronics 50 Pin
 
+## 2024.03a
+
+Features Added:
+* Dual footprint design for SCSI termination voltage, accepts both static and adjustable voltage regulators
+  * BOM is provided for both options in prod files
+* Termination Power Back-Feed from USB
+  * Useful for certain interface adapters which require termpower to be fed by the hard drive
+
+Features Removed:
+* Option Switch Jumpers (these have been unused in the code)
+* Switchable Termination (termination is now always on)
+* SCSI Bus Reset Button (using too much space)
+* Mounting screw location removed (using space, not very helpful)
+
+Design Decisions:
+* Similar to DB25, the original C50 design was very long
+* Options were removed which were used uncommonly or not at all to enable the shorter design
+* Shorter by over 1cm
+
 ## 2023.03a
 
 [Interactive BOM](https://bluescsi.com/boms/2023.10a-Centronics.html)
