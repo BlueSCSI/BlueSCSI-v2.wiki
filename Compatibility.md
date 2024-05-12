@@ -140,6 +140,11 @@ HeadsPerCylinder=1
 * [MacroSystem Evolution 2000](https://amiga.resource.cx/exp/evolution2000) card for the Amiga 2000  
 Works out of the box! :))
 
+## Commodore 8-bit
+
+### Working
+* [CMD HD](https://www.c64-wiki.com/wiki/CMD-HD) SCSI controller/drive for the C64/C128 works fine with a suitably-named disk image (for example, a dump of a previously-configured HDD).
+
 ## NeXT
 
 ### Working
