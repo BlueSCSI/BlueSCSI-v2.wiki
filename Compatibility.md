@@ -147,6 +147,8 @@ Works out of the box! :))
 
   Termination must be enabled on the BlueSCSI.  The CMD controller can address multiple "drives", but the first/main disk image must appear as SCSI ID 0, LUN 0, and thus be named `HD00 xxxxx.hda` (xxxxx being optional of course, but something descriptive such as "CMD-HD" is a good idea).
 
+  It is unknown whether the CMD controller can provide termination power, so it is recommended that you construct a cable to get power from the controller's header to the BlueSCSI via its Berg connector.  This header has the standard 5v/GND/GND/12v pinout, with 5v being on the pin next to resistor R2, and a Berg connector with its middle latch bump shaved off fits it, so this cable can be easily made from salvaged wiring (say from a defunct ATX power supply).
+
 ## NeXT
 
 ### Working
