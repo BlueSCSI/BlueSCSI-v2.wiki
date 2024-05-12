@@ -143,7 +143,9 @@ Works out of the box! :))
 ## Commodore 8-bit
 
 ### Working
-* [CMD HD](https://www.c64-wiki.com/wiki/CMD-HD) SCSI controller/drive for the C64/C128 works fine with a suitably-named disk image (for example, a dump of a previously-configured HDD).
+* [CMD HD](https://www.c64-wiki.com/wiki/CMD-HD) SCSI controller/drive for the C64/C128 works fine with a suitably-named disk image.  A dump of a previously-configured HDD is a good place to start since it'll have the controller's DOS and partition table ready-to-go.
+
+Termination must be enabled on the BlueSCSI.  The CMD controller can address multiple "drives", but the first/main disk image must appear as SCSI ID 0, LUN 0, and thus be named `HD00 xxxxx.hda` (xxxxx being optional of course, but something descriptive such as "CMD-HD" is a good idea).
 
 ## NeXT
 
