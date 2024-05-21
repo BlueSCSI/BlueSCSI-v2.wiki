@@ -38,6 +38,19 @@ System="MacPlus"
 
 Enable or disable Debug logs, **`0` off (default)** or `1` on.
 
+
+### DebugLogMask
+
+`global`
+
+Filter the debug log to only ID's that match the mask, represented as an `int`. 
+Debug must be on for this to have an effect.
+
+```ini
+Debug=1 ; Debug must be on
+DebugLogMask=9 ; Will log only SCSI ID 0 and 3 as b`1001` == `9`
+```
+
 ### SelectionDelay 
 
 `global`
