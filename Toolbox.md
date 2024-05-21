@@ -1,12 +1,13 @@
-BlueSCSI Toolbox is a set of Macintosh utilities that interact with a BlueSCSI. It requires BlueSCSI firmware [v2023.10.12 or later](https://github.com/BlueSCSI/BlueSCSI-v2/releases).
+BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It requires BlueSCSI firmware [v2023.10.12 or later](https://github.com/BlueSCSI/BlueSCSI-v2/releases).
 
-# Download
+# Classic Macintosh
+## Download
 
 You can download the BlueSCSI toolbox from [bluescsi.com/toolbox](https://bluescsi.com/toolbox)
 
-# Utilities
+## Utilities
 
-## Transfer Utility
+### Transfer Utility
 ![BlueSCSI SD Transfer Tool Screen](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/6b8e3858-64a5-48d5-be96-fd6427cb76c5)
 
 This utility allows you to transfer files from your SD card to and from your Mac. 
@@ -15,14 +16,48 @@ This utility allows you to transfer files from your SD card to and from your Mac
 * Use your modern computer and place files in the `shared` folder of your SD card. You can try this with files downloaded from such sites as [macintoshgarden.org](https://macintoshgarden.org/)
 * Use the Transfer Utility to copy them to your vintage computer.
 
-## CD Switcher
+### CD Switcher
 ![BlueSCSI CD Changer Screen](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/4a821888-cb14-49a8-bb68-f9b856e5b9e8)
 
 This utility allows you eject and insert another CD. Place up to 100 images in a folder called `CD3` (where 3 is the SCSI ID you wish to use) on the root of your SD card. When clicking "Switch" it will eject the old CD and mount the new one.
 
-## Wi-Fi Desk Accessory
+### Wi-Fi Desk Accessory
 ![bluescsi-connected-364x90](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/665059d8-a1f5-411b-89c1-5f305094a251)
 
 Allows you to quickly configure the WiFi interface from the Mac OS when using a Pico-W board and DaynaPORT SCSI/Link emulation. Works under System 6 or 7.
 
 [https://jcs.org/bluescsi](https://jcs.org/bluescsi)
+
+# Amiga
+
+## Toolbox Apps
+
+Supports CD changer, and SD file transfer.
+
+https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga/files/15381295/BlueSCSI-toolbox-Amiga_v1.2b.zip
+
+via @paulroberthill
+
+https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga
+
+## WiFi
+
+Amiga can also use BlueSCSI's WiFi feature - it is actively being worked on and you can grab the latest beta from https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release
+
+via @RobSmithDev
+
+# DOS
+
+Requires v2024.05.21 release or newer. Supports CD changer, and SD file transfer.
+
+Note we will be providing pre-configured images and instructions on which SCSI drivers to use soon!
+
+https://github.com/nielsmh/escsitoolbox/releases
+
+via @nielsmh
+
+# NeXT
+
+Please follow along here
+
+https://tinkerdifferent.com/threads/bluescsi-toolbox-next-edition.3536/
