@@ -57,7 +57,7 @@ via @RobSmithDev
 
 Requires v2024.05.21 release or newer. Supports CD changer, and SD file transfer.
 
-Note we will be providing pre-configured images and instructions on which SCSI drivers to use soon!
+A pre-installed and configured DOS SCSI image is available from our [[Images]] page under the PC section.
 
 https://github.com/nielsmh/escsitoolbox/releases
 
