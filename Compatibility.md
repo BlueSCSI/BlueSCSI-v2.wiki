@@ -155,6 +155,7 @@ Works out of the box! :))
 
 * NeXTstation
 * 25MHz 68040 NeXTStation Color
+* Intel NeXTStep 3.3 with AHA-2940
 
 The [[ROM Drive]] feature of the BlueSCSI can prevent the system from booting. Be sure to disable this functionality before using it on a NeXT system.
 
