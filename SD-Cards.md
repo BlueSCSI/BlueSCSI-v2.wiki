@@ -8,6 +8,8 @@ The choice of SD card is important to get the most out of your BlueSCSI, especia
 
 ## Recommended cards
 
+Note: This is not meant to be an exhaustive list, but recommendations for known good (or bad) cards. Any SD card will work.
+
 ### High Endurance 
 
 High Endurance cards are recommended due to the constant read/writes of the disk images. They usually only cost a few dollars more.
