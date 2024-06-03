@@ -14,7 +14,6 @@ Note: This is not meant to be an exhaustive list, but recommendations for known 
 
 High Endurance cards are recommended due to the constant read/writes of the disk images. They usually only cost a few dollars more.
 
-* Samsung EVO Select
 * Western Digital Purple
 * Samsung High Endurance
 
@@ -22,6 +21,7 @@ High Endurance cards are recommended due to the constant read/writes of the disk
 
 These have been tested without issue.
 
+* Samsung EVO Select
 * Micrcenter SD
 * Amazon Basics
 
