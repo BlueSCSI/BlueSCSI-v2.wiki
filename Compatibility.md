@@ -62,7 +62,7 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 
 ### Working
 
-* BeBox
+* BeBox Dual PPC 603e - Rev. 6 motherboard
 ```ini
 [SCSI]
 System="Generic"
