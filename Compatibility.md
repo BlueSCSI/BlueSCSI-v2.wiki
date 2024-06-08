@@ -57,6 +57,17 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 * CMS II SCSI Card
 * GG Labs SCSI Card
 
+
+## BeBox
+
+### Working
+
+* BeBox
+```ini
+[SCSI]
+System="Generic"
+```
+
 ## Silicon Graphics (SGI)
 
 ### Working
