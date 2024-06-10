@@ -43,13 +43,13 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 ## Using MacTCP
 
-1. Load [this .hda image](https://mega.nz/file/414TnAaJ#xGL8F1q2UqwiN4RSNhqDDLHFUZ0EfOuNHR94TDNMk3c) to your BlueSCSI, it has the following software installers:
+1. Load [this .hda image](https://mega.nz/file/J8wykBxT#-QBYCwpgP8G8MNYxKW91RW3OhIbsGpavtZM04VxNNj8) to your BlueSCSI, it has the following software installers:
   - MacTCP 2.1
   - DaynaPORT Drivers
   - MacTCP Ping
   - Various other Internet utilities and Disk management tools. 
 
-2. Install MacTCP 2.1 by dragging it to the System Folder in System 6. For System 7, drag it into the Control Panels folder. Restart your Mac.
+2. **System 6**: Install MacTCP 2.1 by dragging it to the System Folder. For **System 7+**, drag it into the Control Panels folder. Restart your Mac.
 
 > Note: If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
 
