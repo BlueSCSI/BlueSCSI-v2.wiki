@@ -2,7 +2,7 @@
 
 BlueSCSI Toolbox is a set of apps for vintage computers that uses SCSI Vendor commands to interact with the BlueSCSI. It allows the Host machine to do things like Change CD's, get or send files, and connect to Wi-Fi.
 
-BlueSCSI Toolbox is currently on 4 platforms: Classic Macintosh, Amiga, NeXT, and DOS/Win.
+BlueSCSI Toolbox is currently on 5 platforms: Classic Macintosh, Amiga, NeXT, BeOS, and DOS/Win.
 
 For BlueSCSI Toolbox usage, see [[Toolbox]]. The documentation below is for Toolbox Application Developers.
 
