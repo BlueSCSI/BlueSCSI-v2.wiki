@@ -8,11 +8,9 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 * Create your own custom disk images with [Disk Jockey](https://bluescsi.onegeekarmy.eu/diskjockey/)
 
-* A collection of blanks and premade images - [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg)
+* A collection of blanks, premade, and bootstrap images - [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg)
 
 * If you'd like to use the image with an emulator checkout the [[Emulators]] page.
-
-* Premade for PiSCSI work on BlueSCSI too - Rename the files based on the [[Usage]] page - [https://macintoshgarden.org/apps/piscsi-rascsi](https://macintoshgarden.org/apps/piscsi-rascsi)
 
 * A nice image that works with the **Mac Plus** with 1000 apps/games - [MacPack](https://archive.org/details/macpack)
   - Remember the Mac Plus needs a special `bluescsi.ini` setting to work - see the [[Compatibility]] page.
