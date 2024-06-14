@@ -15,7 +15,7 @@ Note: This is not meant to be an exhaustive list, but recommendations for known 
 High Endurance cards are recommended due to the constant read/writes of the disk images. They usually only cost a few dollars more.
 
 * Western Digital Purple
-* Samsung High Endurance
+* Samsung PRO High Endurance
 
 ### Regular
 
