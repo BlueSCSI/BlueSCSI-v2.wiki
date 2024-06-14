@@ -123,6 +123,8 @@ Example: RDBFlags Device cybscsi.device UNIT 1 SYNC
 
 * Amiga [A2091](https://blog.worldofjani.com/?p=7485)
 
+* Amiga [Supradrive 500XP](https://blog.worldofjani.com/?p=8148)
+
 * Amiga 500 GVP HD8
 
 * Amiga 500 A590 Rom V.7 Kickstart 1.3 & 3.2
