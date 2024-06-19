@@ -18,6 +18,15 @@ which leads you to this page.
 * Copy all the files over to your SD Card one at a time.
 * The files should no longer be fragmented on the SD card.
 
+### Mac OS
+
+* Exclude the SD Card from Spotlight
+  - `System Settings` -> `Siri & Spotlight` -> `Spotlight Privacy...`
+  - Exclude the SD Card
+* Disable `.DS_Store` creation on removable drives
+  - Open `Terminal`
+  - Run `defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true`
+
 ### Defrag (Windows)
 
 * Use a defrag utility like [Defraggler](https://www.ccleaner.com/defraggler) to defrag the image file on the SD card.
