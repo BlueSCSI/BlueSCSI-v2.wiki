@@ -7,6 +7,7 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 * [DOS](#dos)
 * [Windows](#windows)
 * [NeXT](#NeXT)
+* [IRIX](#IRIX)
 
 # Classic Macintosh
 ## Download
@@ -78,3 +79,7 @@ For Windows 95, NT 4.0 or newer, the native drivers work without any additional 
 Please follow along here
 
 https://tinkerdifferent.com/threads/bluescsi-toolbox-next-edition.3536/
+
+# IRIX
+
+https://github.com/SonnyJim/bstoolbox
