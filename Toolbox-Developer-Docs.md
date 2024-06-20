@@ -6,9 +6,21 @@ BlueSCSI Toolbox is currently on 5 platforms: Classic Macintosh, Amiga, NeXT, Be
 
 For BlueSCSI Toolbox usage, see [[Toolbox]]. The documentation below is for Toolbox Application Developers.
 
+## Identifying a valid BlueSCSI 
+
+A BlueSCSI Toolbox app must correctly identify that is talking to a BlueSCSI.
+
+* Scan the SCSI bus by sending an `Inquiry` `0x12` command.
+* Check the `Inquiry` vendor response. It will contain a text representation of the BlueSCSI Firmware version, eg: `BlueSCSI v2024.05.22-rel`
+  - Note: Some drive types can not support this additional vendor data such as Networking or ZIP drives.
+* Check the BlueSCSI Toolbox API Version (uint8) to ensure your app supports the API version. (See Versions below)
+* Once a BlueSCSI drive is found, send a `MODE SENSE` `0x1A` command for page `0x31`. Validate it against the `BlueSCSIVendorPage` (see: `mode.c`)
+* To find all other devices this BlueSCSI is emulating (including Networking or ZIP) send the `BLUESCSI_TOOLBOX_LIST_DEVICES` command.
+  - Note: there maybe be more than one BlueSCSI on the bus, so scan the rest of the ID's that are not handled by this BlueSCSI.
+
 ## Versions
 
-The current Toolbox API Version is `0`. If the version is not available or unset it is safe to assume it is 0.
+The current BlueSCSI Toolbox API Version is `0`. If the version is not available or unset it is safe to assume it is 0.
 
 Toolbox Apps must check the version to understand the compatibility of the APIs they are using. They also must give the user actionable error messages about updating the firmware or Toolbox app. This will be enforced when version 1 onward.
 
@@ -24,7 +36,7 @@ The Host machine can read files directly off the SD card and write them to the H
 
 To receive files 
 * Count and list the files with BLUESCSI_TOOLBOX_COUNT_FILES `0xD2` and BLUESCSI_TOOLBOX_LIST_FILES `0xD0`.
-* Use the file index and byte offset to tranfer the desird file with BLUESCSI_TOOLBOX_GET_FILE `0xD1`.
+* Use the file index and byte offset to transfer the desired file with BLUESCSI_TOOLBOX_GET_FILE `0xD1`.
 
 ### Sending Files
 
