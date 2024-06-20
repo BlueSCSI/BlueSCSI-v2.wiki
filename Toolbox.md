@@ -47,15 +47,15 @@ Allows you to quickly configure the WiFi interface from the Mac OS when using a 
 
 Supports CD changer, and SD file transfer.
 
-https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga/files/15381295/BlueSCSI-toolbox-Amiga_v1.2b.zip
+<https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga/files/15381295/BlueSCSI-toolbox-Amiga_v1.2b.zip>
 
 via @paulroberthill
 
-https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga
+<https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga>
 
 ## WiFi
 
-Amiga can also use BlueSCSI's WiFi feature - it is actively being worked on and you can grab the latest beta from https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release
+Amiga can also use BlueSCSI's WiFi feature - it is actively being worked on and you can grab the latest beta from <https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release>
 
 via @RobSmithDev
 
@@ -69,7 +69,7 @@ NOTE: If using EZ-SCSI 5.0 or newer (for Ultra 2 or Ultra 3 cards especially), y
 
 A pre-installed and configured DOS SCSI image is available from our [[BlueSCSI-Images#pc]] page.
 
-https://github.com/nielsmh/escsitoolbox/releases
+<https://github.com/nielsmh/escsitoolbox/releases>
 
 via @nielsmh
 
@@ -82,8 +82,8 @@ For Windows 95, NT 4.0 or newer, the native drivers work without any additional 
 
 Please follow along here
 
-https://tinkerdifferent.com/threads/bluescsi-toolbox-next-edition.3536/
+<https://tinkerdifferent.com/threads/bluescsi-toolbox-next-edition.3536/>
 
 # IRIX
 
-https://github.com/SonnyJim/bstoolbox
+<https://github.com/SonnyJim/bstoolbox>
