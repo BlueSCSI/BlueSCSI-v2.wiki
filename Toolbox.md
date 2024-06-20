@@ -6,8 +6,12 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 * [Amiga](#Amiga)
 * [DOS](#dos)
 * [Windows](#windows)
-* [NeXT](#NeXT)
 * [IRIX](#IRIX)
+
+## In Progress
+
+* [NeXT](#NeXT)
+* BeOS
 
 # Classic Macintosh
 ## Download
