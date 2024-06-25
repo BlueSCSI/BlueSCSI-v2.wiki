@@ -1,0 +1,31 @@
+**RAW Mode** allows you to use the entire SD Card or partitions of the SD card as the drives instead of images (think the way the old SCSI2SD's worked)
+
+> [!WARNING] 
+> RAW mode is for _**advanced users**_. There is no speed advantage to using this over file based images and setup is much more complex.
+
+> [!NOTE] 
+> You will not be able to use many of the advanced configuration or other features of BlueSCSI in RAW mode.
+
+## Full SD Card
+
+The simplest way to use RAW mode is to place no image files on the SD card. Upon startup the entire SD card will be presented as a Fixed Disk at SCSI ID 1 with a 512 block size.
+
+Note there will be no log file - logs will only be available via USB Serial logging. 
+
+## Partitions
+
+Create a small FAT32/ExFAT partition at the beginning of the card. This will store the [[bluescsi.ini]] file and the log file.
+
+Create partitions you wish to present as SCSI ID's on the rest of the card.
+
+Find the Partition offsets, you will need them to setup the `bluescsi.ini` file
+
+```ini
+[SCSI2]
+IMG0 = RAW:0x12345678:0x22345678
+
+[SCSI4]
+Type = 2 ; CD
+BlockSize = 2048
+IMG0 = RAW:0x22345679:0xFFFFFFFF ; Remainder of SD card, calculated automatically
+```
