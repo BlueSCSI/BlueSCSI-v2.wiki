@@ -1,4 +1,4 @@
-**RAW Mode** allows you to use the entire SD Card or partitions of the SD card as the drives instead of file based images (think the way the old SCSI2SD's worked)
+**RAW Mode** allows you to use the entire SD Card as a drive or partitions of the SD card as the drives instead of file based images (think the way the old SCSI2SD's worked)
 
 > [!WARNING] 
 > RAW mode is for _**advanced users**_. There is no speed advantage to using this over file based images and setup is much more complex.
