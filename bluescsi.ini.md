@@ -231,12 +231,14 @@ https://www.staff.uni-mainz.de/tacke/scsi/SCSI2-08.html
 
 ### Raw
 
-`global`
+`device`
 
 Raw sector range from SD card can be passed through
 
 Format is `RAW:first_sector:last_sector` where sector numbers can be decimal or hex.
 If end sector is beyond end of SD card, it will be adjusted automatically.
+
+See also [[RAW Mode]]
 
 Only useful for migrating a SD card from SCSI2SD v5/6.
 
