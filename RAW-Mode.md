@@ -29,3 +29,10 @@ Type = 2 ; CD
 BlockSize = 2048
 IMG0 = RAW:0x22345679:0xFFFFFFFF ; Remainder of SD card, calculated automatically
 ```
+
+## Silly Things
+
+You can use file based and RAW mode at the same time - though I'd backup your data before attempting.
+
+An example of this:
+https://tinkerdifferent.com/threads/doing-something-silly-dangerous-and-potentially-useful-with-bluescsi.3346/
