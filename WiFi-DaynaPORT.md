@@ -112,10 +112,12 @@ Connecting to WiFi SSID "UniFi" with WPA/WPA2 PSK
 Successfully connected to WiFi SSID UniFi
 ```
 
+The Raspberry Pi Pico-W is equipped with a 2.4GHz wireless interface and cannot connect to 5GHz Wi-Fi networks.
+
+Power the BlueSCSI via a USB wall plug (phone charger, etc) - the Pico-W may draw more power than available if just powering via the SCSI bus.
+
 # Performance
 
 You will not want to use this on a Power Mac where an AAUI or built in ethernet is an option, but for many 68k machines it will allow you to get on to your favorite BBS, FTP site, or browse the web with FrogFind!
 
 A real DaynaPORT connected to a PowerBook 180 using Fetch gets approximately 80kb/sec. The same machine with a BlueSCSI v2 Pico-W gets 60kb/sec.
-
-The Raspberry Pi Pico W is equipped with a 2.4GHz wireless interface and cannot connect to 5GHz Wi-Fi networks.
