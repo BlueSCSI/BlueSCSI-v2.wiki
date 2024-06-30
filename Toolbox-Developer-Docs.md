@@ -14,7 +14,7 @@ A BlueSCSI Toolbox app must correctly identify that is talking to a BlueSCSI.
 * Check the `Inquiry` vendor response. It will contain a text representation of the BlueSCSI Firmware version, eg: `BlueSCSI v2024.05.22-rel`
   - Note: Some drive types can not support this additional vendor data such as Networking or ZIP drives.
 * Check the BlueSCSI Toolbox API Version (uint8) to ensure your app supports the API version. (See Versions below)
-* Once a BlueSCSI drive is found, send a `MODE SENSE` `0x1A` command for page `0x31`. Validate it against the `BlueSCSIVendorPage` (see: `mode.c`)
+* Once a BlueSCSI drive is found, send a `MODE SENSE` `0x1A` command for page `0x31`. Validate it against the `BlueSCSIVendorPage` (see: [lib/SCSI2SD/src/firmware/mode.c](https://github.com/BlueSCSI/BlueSCSI-v2/blob/19633f4fc952ec90c7ccf8666947e09b34c6bab0/lib/SCSI2SD/src/firmware/mode.c#L249))
 * To find all other devices this BlueSCSI is emulating (including Networking or ZIP) send the `BLUESCSI_TOOLBOX_LIST_DEVICES` command.
   - Note: there maybe be more than one BlueSCSI on the bus, so scan the rest of the ID's that are not handled by this BlueSCSI.
 
