@@ -29,6 +29,24 @@ The BOM (Bill of Materials) and PNP (Pick and Place) files for each board are in
 
 > **Note:** You can substitute berg connector and 50pin connector with normal pin headers, but attention to polarity is required.
 
+#### Part Numbers from various vendors
+
+##### DB25
+
+| Location  |  Part Number  | Description  |  Quantity  | Vendor  |  Cost |
+| -------- | ------- | ------- | ------- | ------- | ------- |
+| J2 |   L717SDB25P1ACH4R  |  DB25 Jack PCB Mount  |  1  |  Mouser |   $2.58 |
+
+##### 50 pin
+
+| Location  |  Part Number  | Description  |  Quantity  | Vendor  |  Cost |
+| -------- | ------- | ------- | ------- | ------- | ------- |
+| Various  |  10129378-920001BLF | Pin Headers  |  1  |  Mouser  |  $0.43 |
+| Various  | 609002115121  | Jumpers | 5 |  Mouser  |  $0.30 |
+| J2  |  75867-108LF  |  50 Pin IDC connector 90deg  |  1   | Mouser  |  $2.27 |
+| J3  |  171826-4  |  4 Pin Berg Power Connector  |  1  |  Mouser  |  $0.58 |
+
+
 ## Assembly for Desktop 50-pin
 
 * [Flash the Pico](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware)
