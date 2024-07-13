@@ -60,7 +60,7 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 ## Pippin Prototype
 
 ### Working - HD and CD and BlueSCSI Toolbox changing CD!
-[Mac84 - A PROTOTYPE Apple Pippin Game Console!?](https://www.youtube.com/live/LJ7HrORFYMk?si=jAzzJCQjK9bmRmdF)
+* [Mac84 - A PROTOTYPE Apple Pippin Game Console!?](https://www.youtube.com/live/LJ7HrORFYMk?si=jAzzJCQjK9bmRmdF)
 
 ## BeBox
 
