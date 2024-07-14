@@ -6,7 +6,7 @@ It is built by a community of makers, and you! Checkout the BlueSCSI v2 announce
 
 ## Just received a BlueSCSI?
 
-> [!IMPORTANT] 
+> [!NOTE] 
 > If you received a BlueSCSI kit, please refer to these [[Kit Assembly Instructions]].
 
 This section will help get you started with using your BlueSCSI. This wiki has plenty of helpful pages located on the sidebar of this page, in addition you can use the search function to help find a topic.
