@@ -5,7 +5,9 @@ BlueSCSI is an open source, open hardware, and open design SCSI solution for vin
 It is built by a community of makers, and you! Checkout the BlueSCSI v2 announcement [here.](https://bluescsi.com/v2)
 
 ## Just received a BlueSCSI?
-> * If you received a BlueSCSI kit, please refer to these [[Kit Assembly Instructions]].
+
+> [!IMPORTANT] 
+> If you received a BlueSCSI kit, please refer to these [[Kit Assembly Instructions]].
 
 This section will help get you started with using your BlueSCSI. This wiki has plenty of helpful pages located on the sidebar of this page, in addition you can use the search function to help find a topic.
 
