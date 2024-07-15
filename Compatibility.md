@@ -234,6 +234,11 @@ Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so a
 * S-760 (external power supply for the pico might be necessary if the bluescsi DB25 version is connected externally to the S-760)
 * XV-5080
 
+#### Yamaha
+* A4000
+* A5000
+* EX5R (tested externally with DB25 version, desktop version internally not working so far / unconfirmed)
+
 ## Professional Audio Gear
 
 ### Working
