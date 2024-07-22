@@ -15,7 +15,7 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 * A nice image that works with the **Mac Plus** with 1000 apps/games - [MacPack](https://archive.org/details/macpack)
   - Remember the Mac Plus needs a special `bluescsi.ini` setting to work - see the [[Compatibility]] page.
 
-### Known good Macintosh Bootable images
+### Known good Macintosh Bootable CD images
 
 #### Apple Legacy Recovery CD
 
@@ -24,7 +24,7 @@ Bootable System folder is 7.6
 * https://macintoshgarden.org/apps/apple-legacy-software-recovery-cd (#1)
   - Contains installers from System 6 through Mac OS 8.1 and various Apple software and tools
 
-#### Mac OS 
+#### Mac OS CD Installers
 
 * 7.1, 7.5, 9.0 - Looking for bootable copies.
 * [7.6.1](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/ll4HCQQB)
