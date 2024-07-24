@@ -4,6 +4,7 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 
 * [Classic Macintosh](#Classic-Macintosh)
 * [Amiga](#Amiga)
+* [Atari](#Atari)
 * [DOS](#dos)
 * [Windows](#windows)
 * [IRIX](#IRIX)
@@ -58,6 +59,12 @@ via @paulroberthill
 Amiga can also use BlueSCSI's WiFi feature - it is actively being worked on and you can grab the latest beta from <https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release>
 
 via @RobSmithDev
+
+# Atari
+
+## WiFi
+
+BlueSCSI Wi-Fi DA: a Wi-Fi status and control Desk Accessory for BlueSCSI (Atari ST version) Written by Thorsten Otto <https://github.com/th-otto/wifi_da>
 
 # DOS
 
