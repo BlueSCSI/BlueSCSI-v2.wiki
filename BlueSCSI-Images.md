@@ -50,13 +50,8 @@ Bootable System folder is 7.6
 * [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/o8ZCwDwL](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/o8ZCwDwL)
 
 ### PC
-For PCs, there are a handful of premade images located here: [https://1drv.ms/f/s!Am7uRChgPDfoh_sZUp99MjLDEaUEVg?e=uaJdwd](https://1drv.ms/f/s!Am7uRChgPDfoh_sZUp99MjLDEaUEVg?e=uaJdwd)
-Images are available in the following sizes:
-- 512MB - DOS 6.22/Windows 3.11
-- 2GB - DOS 6.22/Windows 3.11
-- 4GB - FAT32 formatted, ready for Windows 95/98 installation
 
-Each image is formatted, bootable, and will present you with the option to load either ISA or PCI card drivers for most of Adaptec's SCSI card range.
+See [[PC-Disk-Drives]]
 
 ### Sharp X68000
 
