@@ -21,7 +21,7 @@ The BlueSCSI can be **powered** by the SCSI termination power provided by your c
 ## Looking for Support?
 
 * Try the new and improved [[Troubleshooting]] guide first!
-* [Open Retro SCSI Discord](https://discord.gg/GKcvtgU7P9)
+* [Open Retro SCSI Discord](https://discord.gg/RQwuSCabn5)
 * [TinkerDifferent](https://tinkerdifferent.com)
 * [GitHub Discussions](https://github.com/BlueSCSI/BlueSCSI-v2/discussions)
 
