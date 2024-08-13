@@ -74,6 +74,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * IBM 4GB OEM (Apple)
 * Conner CP30175E
 * Conner CP3040A
+* Digital RZ23 / Conner CP3100D
 * IBM Type DCHS
 * Maxtor 73455SR
 * Seagate ST-296N
