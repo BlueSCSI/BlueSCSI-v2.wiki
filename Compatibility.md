@@ -282,7 +282,7 @@ IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/b
 
 ### Seagate ST02
 
-This 8-bit ISA adapter may not work out of the box and needs a newer BIOS (3.2 or 3.3) that can be obtained from [minuszerodegrees.net](https://www.minuszerodegrees.net/bios/bios.htm) and burned to an EPROM/EEPROM. Use the following `bluescsi.ini` settings to be able to boot from a disk image:
+This 8-bit ISA adapter may not work out of the box and needs a newer BIOS (3.2 or 3.3) that can be obtained from [minuszerodegrees.net](https://www.minuszerodegrees.net/rom/rom.htm) and burned to an EPROM/EEPROM. Use the following `bluescsi.ini` settings to be able to boot from a disk image:
 
 ```ini
 [SCSI]
