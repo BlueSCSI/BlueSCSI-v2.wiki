@@ -280,6 +280,18 @@ IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/b
 
 <sup>1</sup> Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
 
+### Seagate ST02
+
+This 8-bit ISA adapter may not work out of the box and needs a newer BIOS (3.2 or 3.3) that can be obtained from [minuszerodegrees.net](https://www.minuszerodegrees.net/bios/bios.htm) and burned to an EPROM/EEPROM. Use the following `bluescsi.ini` settings to be able to boot from a disk image:
+
+```ini
+[SCSI]
+EnableSCSI2=0 ; Off
+
+[SCSI0]
+HeadsPerCylinder=4 ; Any small value should work such as 4, 6, 8  
+```
+
 ## PC Laptops Working
 
 * Samsung S5200
