@@ -101,6 +101,23 @@ When configured to use "EtherTalk Alternative" in the Network Control Panel, App
 
 Since this traffic is sent as multicast though, some wireless access points will not forward it properly.  Multicast traffic must also be sent at the lowest "[mandatory data rate](https://wirelesslywired.com/2019/05/02/multicast-over-wireless/)" of a Wi-Fi network since it has to be sent to all clients on the network, which means it will be very slow (often slower than wired LocalTalk) and can drop packets.
 
+# Tethering
+
+You can use your phones hotspot to share your internet connection on the go with your vintage machine using the following steps:
+
+## iPhone Personal Hotspot
+
+* Settings -> Personal Hot Spot
+  - Enable `Allow Others to Join`
+  - Enable `Maximize Compatibility`
+  - Note the SSID below, eg `Names iPhone 15`
+* Setup your `bluescsi.ini` file as normal or use the [WiFi DA](https://jcs.org/bluescsi) to connect
+* TCP/IP settings
+  - IP: `172.20.10.2`
+  - Gateway: `172.20.10.1`
+  - NetMask: `255.255.255.0`
+  - DNS: `1.1.1.1`
+
 # Troubleshooting
 
 Review the `log.txt` on the SD card - you should see a network Initialization section if you configured a Network device:
