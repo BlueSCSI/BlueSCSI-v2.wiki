@@ -37,6 +37,15 @@ $ brew install gcc-arm-embedded
 #    utils/analyze_crashlog.sh log.txt path   # read log from file and find firmware at path
 ```
 
+## Release
+
+* On `main` edit `src/BlueSCSI_config.h` - set the date and `rel`, commit and tag, eg `v2024.09.15`
+* Edit `src/BlueSCSI_config.h` back to date + 1 and `dev`
+* Push tag `git push origin v2024.09.15`
+* While action is running, create a release off the tag (GH Action should really do this itself)
+* Generate release notes, note any commits or PR's. 
+* Once action is done and notes updated push main.
+
 ## List of SCSI Commands implemented
 
 I wrote this up quite a while ago, so may be outdated. Clause sections are in [https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html](https://www.staff.uni-mainz.de/tacke/scsi/SCSI2.html)
