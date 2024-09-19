@@ -103,10 +103,12 @@ System="Generic"
 ### Working
 
 * Atari TT via SCSI  
-Note that special care has to be taken with termination. If you have internal and external devices, testing shows that the internal device's termination has to be OFF for the chain to work, since the DB25 has an always-on termination and the TT considers both on the same chain.
+> [!NOTE]
+> Special care has to be taken with termination. If you have internal and external devices, testing shows that the internal device's termination has to be OFF for the chain to work, since the DB25 has an always-on termination and the TT considers both on the same chain.
 
 * Atari MegaSTE via internal SCSI/ASCI adapter  
-Note that with the MegaSTEs internal host adapter you cannot use the the DaynaPort emulation together with a bootable hard drive. The DaynaPort drivers for STiNG and MiNT require LUN 0, just like the bootable hard drive. This means that you cannot have both. Whether the authors of these drivers (both still active developers for the Atari) are going to improve this is not clear. Both are aware of this problem. Other software like ExtenDOS 4 might also be affected.
+> [!NOTE]
+> With the MegaSTEs internal host adapter you cannot use the the DaynaPort emulation together with a bootable hard drive. The DaynaPort drivers for STiNG and MiNT require LUN 0, just like the bootable hard drive. This means that you cannot have both. Whether the authors of these drivers (both still active developers for the Atari) are going to improve this is not clear. Both are aware of this problem. Other software like ExtenDOS 4 might also be affected.
 There is a <a href="https://www.hddriver.net/en/news.html#hddriver_12_patch">potential makeshift</a>, though.
 
 ## Amiga
@@ -259,7 +261,8 @@ Used Initiator mode to dump a very loud Quantum Fireball ST and then target mode
 
 IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/bus power. <br>
 
-**Please Note!** The boot drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. The _System Partition_ on the boot drive appears to have some kind of check that makes the drive setup hardware specific. Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, **never ever** open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
+> [!NOTE]
+> The boot drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. The _System Partition_ on the boot drive appears to have some kind of check that makes the drive setup hardware specific. Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, **never ever** open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
 
 
 ## Intel Professional Workstation LP486E
@@ -299,6 +302,8 @@ HeadsPerCylinder=4 ; Any small value should work such as 4, 6, 8
 ## X68000
 
 ### Working
+
+#### SCSI interface
 For X68000 with SCSI interface
 
 * Turn termination off on the board
@@ -308,6 +313,8 @@ For X68000 with SCSI interface
 [SCSI]
 System="X68000"
 ```
+
+#### SASI interface
 For X68000 with SASI interface (original/ACE/PRO (centronics 50 pin connector marked as "HARD DISK"))
 
 * Turn termination off on the board
@@ -320,6 +327,9 @@ For X68000 with SASI interface (original/ACE/PRO (centronics 50 pin connector ma
 System="X68000"
 EnableParity = 0
 ```
+
+> [!NOTE] 
+> You may need to mount the drive on ID 3.
 
 ## Arcade 
 
