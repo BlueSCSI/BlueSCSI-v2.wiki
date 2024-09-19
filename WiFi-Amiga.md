@@ -17,7 +17,7 @@ For example, follow the instructions in <https://github.com/cnvogelg/plipbox/blo
 
 For this driver to work it needs to be configured.
 Included in this archive is a file called `scsidayna.prefs`
-This file needs editing and then copying to `ENVARC`:
+This file needs editing and then copying to `ENVARC:`
 
 ### scsidayna.prefs
 
