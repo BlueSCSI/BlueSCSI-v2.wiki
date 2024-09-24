@@ -30,6 +30,9 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 * If you have a Desktop 2023.09a or Desktop 2023.10a version verify the setting of the Initiator / Target jumper block. For general use, the jumper should be on the **Target** side. Only place the jumper on the Initiator side when using [[Initiator Mode]].
 * Some computers do not provide any, or not enough, termination power for the BlueSCSI to properly function, even if the LED appears to be on. Try using an external power source, such as a Berg power or USB charger (1Amp) to power the device. The `log.txt` file on the BlueSCSI's SD card will record the voltage detected on the Pico board to help you troubleshoot any low power problems.
 * Check the `log.txt` file to verify the BlueSCSI sees the disk images you placed on the SD card and note any errors.
+  * If you can't see a log.txt file:
+    * Check the section [About the LED patterns](Troubleshooting#About-the-LED-patterns-on-the-BlueSCSI) to see if your SD card has been detected.
+    * Advanced users could also try using USB Serial Debug, which is covered on the [[Developers-(Advanced)]] page, to see if there is any log information.
 
 
 ## The BlueSCSI isn’t seeing my SD card (the LED flashes 5 times in a pattern)
@@ -101,6 +104,8 @@ The BlueSCSI has two LED lights for power and activity (labeled `PWR` and `ACT`)
 The BlueSCSI automatically creates a helpful log file on your SD card when it's powered on. This can be very helpful in troubleshooting common issues or simply confirming information, such as the amount of voltage your Raspberry Pi Pico board is getting, or if your hard drive images are being detected properly.
 
 Every time your BlueSCSI gets power a `log.txt` file is written to the root directory of your SD card. Please note, the log file is overwritten every time the BlueSCSI is turned on, so be sure to copy your log file to your PC if you need to save it.
+
+If you do not see a log file, then check the section above [About the LED patterns](Troubleshooting#About-the-LED-patterns-on-the-BlueSCSI) to see if your SD card has been detected. Advanced users can also try using USB Serial Debug, which is covered on the [[Developers-(Advanced)]] page, to see if there is any log information.
 
 ### Enabling Debug mode for advanced logs:
 You can optionally enable a debug mode to log additional information to the log file. This may help you narrow down a specific issue. To do this create a new text file named `bluescsi.ini` and place it in the root directory of your SD card. Edit this `.ini` file with the following text:
