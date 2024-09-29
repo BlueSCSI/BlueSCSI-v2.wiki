@@ -125,6 +125,9 @@ There is a <a href="https://www.hddriver.net/en/news.html#hddriver_12_patch">pot
 Example: RDBFlags Device cybscsi.device UNIT 1 SYNC
 2. Set your Mask in HDToolBox to `0xFFFFFFFE`. This is not the default setting.
 
+* Amiga 4000 TF4060 with A4091 or Fastlane Z3
+1. The mask value in the partition configuration has to be changed to `0x0FFFFFFF`. This is to limit DMA to the first 128 MB of RAM. DMA over this address range results in a crash.
+
 * Commodore CDTV (Original or Matze clone SCSI card) - Same as 1&2 for Amiga 3000.
 
 * Amiga [A2091](https://blog.worldofjani.com/?p=7485)
