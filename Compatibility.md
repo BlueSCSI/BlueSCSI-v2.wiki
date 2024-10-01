@@ -231,7 +231,7 @@ Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so a
 * K2000
 * K2500
 
-[!NOTE]
+> [!NOTE]
 > The SCSI cable may need to be plugged in backwards(!) See this [Discussion](https://github.com/erichelgeson/BlueSCSI/discussions/155#discussioncomment-10806902) for details.
 
 #### Peavey
