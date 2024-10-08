@@ -11,7 +11,7 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 
 * SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, IIcx, IIfx, Quadra 605, Quadra 610, Quadra 650, Quadra 660av, Quadra 700, Performa 575, Performa 630
 
-* Power Macintosh 6100, 6300/160, 6500/300, 7300, 7600, 8100, 8500, 8600, 9600, G3, TAM
+* Power Macintosh 6100, 6300/160, 6500/300, 7300, 7600, 8100, 8500, 8600, 9600, G3, TAM, ANS
 
 * PowerBook 140/170, 180, 520/540
 
