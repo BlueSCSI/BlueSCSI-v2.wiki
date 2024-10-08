@@ -9,27 +9,36 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 
 (not exhaustive, assume all work)
 
-* SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi, IIcx, IIfx, Quadra 605, Quadra 610, Quadra 650, Quadra 660av, Quadra 700, Performa 575, Performa 630
+* Plus[*](#plus), Portable[*](#portable), SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi[*](#iisi), IIcx, IIfx, Quadra 605, Quadra 610, Quadra 650, Quadra 660av, Quadra 700, Performa 575, Performa 630
 
 * Power Macintosh 6100, 6300/160, 6500/300, 7300, 7600, 8100, 8500, 8600, 9600, G3, TAM, ANS
 
 * PowerBook 140/170, 180, 520/540
 
 #### NuBus SCSI Cards
+
 * PLI QuickSCSI-F
 * MicroNet NuPort III (Hard Disk images only, CD images will cause a crash on boot)
 
 ### Working with caveats
 
-* Macintosh Plus
+#### Plus
   - Requires some special configuration. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
   - The Plus does not have an internal 50 pin SCSI bus. DB25 only. There is a mod called the [Clipper Plus](https://jcm-1.com/product/clipper-plus/) which can add an internal 50 pin connector.
   - The Mac Plus does not provide term power. You will have to provide power via USB or do the [diode mod](https://tinkerdifferent.com/resources/mac-plus-scsi-term-power-mod.123/).
   - SCSI upgrade cards for the Macintosh 128K and 512K, like the Dove MacSnap, use Macintosh Plus ROMs and will work with the appropriate Mac Plus `.ini` configuration file
 
-* Macintosh Portable
+#### Portable
   - Requires some special configuration. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
   - Requires a 34 pin adapter.
+
+#### IIsi
+
+The IIsi does not provide `TERM POWER`. It must be powered via the Berg connector or USB.
+
+From the IIsi service manual:
+
+    "The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
 
 ### 10 MB/sec Bus Macs
 
