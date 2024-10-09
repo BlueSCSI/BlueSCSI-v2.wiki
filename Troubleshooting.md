@@ -85,6 +85,16 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 * In addition, the Macintosh Plus does not provide termination power. You’ll need to power the BlueSCSI via a USB power adapter (1A) or perform a diode modification on the logic board.
 * FYI - the Macintosh Portable requires the same `.ini` file as the Macintosh Plus and also requires you to power the BlueSCSI via a USB power adapter (1A) as it does not provide termination power.
 
+### I am seeing log messages stating "SDIO card reports write CRC error"
+* Update to the latest firmware release, the SDIO interface has been improved to decrease the likelihood of seeing these errors
+* If these errors persist after updating to the latest firmware, try the following INI file configuration option:
+```
+[SDIO]
+AddClockDelay=1
+```
+* This setting should make BlueSCSI more able to tolerate electrically noisy environments
+* If adding some clock delay resolves the write CRC errors then consider adding EMI shielding around BlueSCSI to decrease electrical noise propagation from other components in your system
+
 # About the LED patterns on the BlueSCSI
 ![BlueSCSI_Ext_Blink](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/0868a5c1-4bd5-4be1-9211-60c7829e35b9)
 
