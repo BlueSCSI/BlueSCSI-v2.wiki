@@ -28,9 +28,10 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
   - The Plus does not have an internal 50 pin SCSI bus. DB25 only. There is a mod called the [Clipper Plus](https://jcm-1.com/product/clipper-plus/) which can add an internal 50 pin connector.
   - The Mac Plus does not provide term power. You will have to provide power via USB or do the [diode mod](https://tinkerdifferent.com/resources/mac-plus-scsi-term-power-mod.123/).
   - SCSI upgrade cards for the Macintosh 128K and 512K, like the Dove MacSnap, use Macintosh Plus ROMs and will work with the appropriate Mac Plus `.ini` configuration file
+  - Debug is currently not supported when using `System=MacPlus`
 
 #### Portable
-  - Requires some special configuration. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
+  - Requires configuration file. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download an `.ini` configuration file, place it in the root of your SD card.
   - Requires a 34 pin adapter.
 
 #### IIsi
