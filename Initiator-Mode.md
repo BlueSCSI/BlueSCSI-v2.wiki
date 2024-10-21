@@ -67,6 +67,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 
 * IBM DPSS-309170 (SCSI-3)
 * Iomega Zip 100 (Power the drive on after the BlueSCSI is powered)
+* Iomega Zip 250 Model Number Z250S (We found we had to remove BlueSCSI termination and terminate the Zip drive for it to work)
 * Quantum ProDrive
 * Quantum Fireball
 * Quantum CTS80S
@@ -86,3 +87,4 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Fujitsu M2513A6 640MB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
 * Fujitsu MCJ3230SS 2.3GB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
 * NEC CD-3010A CD-ROM Drive
+* Plextor CD-RW Model PX-W4012TS
