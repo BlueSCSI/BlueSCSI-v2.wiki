@@ -87,7 +87,7 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 
 ### I am seeing log messages stating "SDIO card reports write CRC error"
 * Update to the latest firmware release, the SDIO interface has been improved to decrease the likelihood of seeing these errors
-* If these errors persist after updating to the latest firmware, try the following INI file configuration option:
+* If these errors persist after updating to the latest firmware, then in all releases since v2024-10-21 (nightly), you can try adding the following INI file configuration option:
 ```
 [SDIO]
 AddClockDelay=1
