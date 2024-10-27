@@ -203,6 +203,12 @@ Override ROM drive's SCSI ID, default `2`.
 
 Puts the BlueSCSI into initiator mode instead of Target mode for cloning drives. See [[Initiator-Mode]] for more details on its usage.
 
+### `InitiatorParity`
+
+`global`
+
+Disables parity when in Initiator mode. Useful for very old drives that do not support Parity.
+
 ## Less common
 
 ### DisableConfigHook
