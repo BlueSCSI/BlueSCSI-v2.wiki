@@ -209,6 +209,17 @@ Puts the BlueSCSI into initiator mode instead of Target mode for cloning drives.
 
 Disables parity when in Initiator mode. Useful for very old drives that do not support Parity.
 
+## SDIO
+
+The following should only be used if directed to when troubleshooting issues.
+
+## [SDIO]
+
+### AddClockDelay
+
+Adds a clock cycle delay to the SDIO communications. 1 or 2 are valid.
+
+
 ## Less common
 
 ### DisableConfigHook
