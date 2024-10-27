@@ -190,14 +190,9 @@ Works out of the box! :))
 * 25MHz 68040 NeXTStation Color
 * Intel NeXTStep 3.3 with AHA-2940
 
-The [[ROM Drive]] feature of the BlueSCSI can prevent the system from booting. Be sure to disable this functionality before using it on a NeXT system.
-
-NeXTStep 3.3 required some physical geometry to be set. For example if you had an image on SCSI ID 0:
-
 ```ini
-[SCSI0]
-SectorsPerTrack=139
-HeadsPerCylinder=4
+[SCSI]
+System="NeXT"
 ```
 
 ## Acorn 
@@ -329,7 +324,7 @@ For X68000 with SCSI interface
 
 ```ini
 [SCSI]
-System="X68000"
+System="X68000-SCSI"
 ```
 
 #### SASI interface
@@ -342,8 +337,7 @@ For X68000 with SASI interface (original/ACE/PRO (centronics 50 pin connector ma
 
 ```ini
 [SCSI]
-System="X68000"
-EnableParity = 0
+System="X68000-SASI"
 ```
 
 > [!NOTE] 
