@@ -2,24 +2,42 @@ Hard Disk image files are placed in the root directory of a `exFAT` (preferred, 
 
 > **Note**:  BlueSCSI images are compatible with the [PiSCSI](https://piscsi.com) and other [[Emulators]].
 
+### Premade BlueSCSI Images
+
+You can find a list of premade, blanks, and more under the [[BlueSCSI Images]] page.
+
+### Image Files
+
 The naming convention is as follows (file name max 64 characters). Note you may use multiple images at a time with different SCSI ID's.
 
 `HDxy_512.hda`, `CDxy_2048.iso`
 
 Image Type (required):
-```
-HD - Hard Disk
-CD - Optical
-FD - Floppy
-MO - Magneto Optical
-RE - Removable
-TP - Sequential Tape
-```
+* `HD` - Hard Disk
+* `CD` - Optical
+* `FD` - Floppy
+* `MO` - Magneto Optical
+* `RE` - Removable
+* `TP` - Sequential Tape
+* `ZP` - Zip100 Drive
+
 `x` - Image SCSI ID - optional, if not provided defaults to `1`. `0-7`. Supports up to 7 devices at a time.
 
 `y` - LUN(Logical Unit Number) - (Optional, defaults to `0`, currently only supports `0`)
 
 `512` - Sector size. Optional - only set if you need to change. Defaults to `512` if unsure. `256`, `512`, `1024`, `2048`, `4096`, & `8192` supported.
+
+### Image Directories
+
+Multiple images can be cycled automatically when a removable drive is ejected (CDROM, Floppy, Tape, Zip, etc)
+
+Create a folder on the SD card named `CDX` where `X` is the SCSI ID you wish to use and `CD` is the type (eg: `CD3`) . Then copy in any number of images files into the folder.
+
+Other examples: 
+* Tapes on ID 1: `TP1`
+* Floppy Disks on ID 2: `FD2`
+
+> **Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry).<br>You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Toolbox) to switch CD images.
 
 ### Examples
 
@@ -39,20 +57,9 @@ If you'd like a video walk through of these steps here are a few:
 * [Tutorial - SD Card Prep BlueSCSI (GeekyBit)](https://youtu.be/WuXM1oGt8cE)
 * [Tutorial - Blank Image BlueSCSI (GeekyBit)](https://youtu.be/2O-2HR9pJlI)
 * [Giving a Mac Plus a hard drive with Disk Jockey and BlueSCSI (One Geek Army)](https://youtu.be/iYZ_fzYy1yY)
+
 #### Bad 
 
 `HD99_712 foo bar fizz buzz buzz buzz foo bar fizz buzz bang.hda` Over 64 chars and invalid SCSI/LUN/Block size
 
 If no image files are found, the green LED on the Pico module will pulse on and off. Check the `log.txt` on the root of the SD card for any errors.
-
-### BlueSCSI Images
-
-You can find a list of pre-made, blanks, and more under the [[BlueSCSI Images]] page.
-
-### CD-ROM Image Sets
-
-Multiple CD-ROM images can be cycled automatically when CD-ROM drive is ejected (dragged to trash).
-
-Create a folder on the SD card named `CDX` where `X` is the SCSI ID you wish to use (eg: `CD3`). Then copy in any number of iso, bin/cue, toast, etc image files into the folder.
-
-> **Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry).<br>You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Toolbox) to switch CD images.
