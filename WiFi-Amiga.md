@@ -1,7 +1,7 @@
 
 A driver for the Amiga has been created by @RobSmithDev to use the DaynaPORT emulation in BlueSCSI. You will need to install the Amiga driver from [https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release](https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release).
 
-Note: You should now use the "[Nightly](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/latest)" firmware from BlueSCSI instead.
+Note: Use the [v2024.10.26](https://github.com/BlueSCSI/BlueSCSI-v2/releases) or newer.
 
 ## BlueSCSI Configuration
 
