@@ -88,3 +88,4 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Fujitsu MCJ3230SS 2.3GB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
 * NEC CD-3010A CD-ROM Drive
 * Plextor CD-RW Model PX-W4012TS
+* MiniScribe 20
