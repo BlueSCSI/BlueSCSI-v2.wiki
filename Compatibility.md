@@ -110,18 +110,27 @@ System="Generic"
 * DEC AlphaServer 800, tested Windows NT 4, OpenVMS 8.4
 * Compaq Alphaserver DS10, tested OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
 
+Use 512K sectors. Example for DEC-like CD-ROM emulation, which may be necessary on VAXen:
+```ini
+[SCSI6]
+Type=2 # CD
+Vendor="DIGITAL"
+Product="RRD42 (C) DEC 4.5d"
+BlockSize=512
+```
+
 ## Sun
 
 ### Working
 
 * Sun SPARCstation 5 (_Aurora_), tested in firmware and Solaris 2.6
 
-Use 512K sectors. Both OpenBoot prompt (device `cdrom`) and Solaris expect the drive at SCSI ID 5 per default. Example config for Sun-like CD emulation:
+Use 512K sectors. Both OpenBoot prompt (device `cdrom`) and Solaris expect the drive at SCSI ID 5 per default. Example config for Sun-like CD-ROM emulation, not neccessary but fun:
 ```ini
 [SCSI5]
 Type=2 # CD
 Vendor="TOSHIBA"
-Product="CD-ROM XM4101B"
+Product="XM-4101TASUNSLCD"
 BlockSize=512
 ```
 
