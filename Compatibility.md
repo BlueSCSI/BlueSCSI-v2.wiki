@@ -110,6 +110,21 @@ System="Generic"
 * DEC AlphaServer 800, tested Windows NT 4, OpenVMS 8.4
 * Compaq Alphaserver DS10, tested OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
 
+## Sun
+
+### Working
+
+* Sun SPARCstation 5 (_Aurora_), tested in firmware and Solaris 2.6
+
+Use 512K sectors. Both OpenBoot prompt (device `cdrom`) and Solaris expect the drive at SCSI ID 5 per default. Example config for Sun-like CD emulation:
+```ini
+[SCSI5]
+Type=2 # CD
+Vendor="TOSHIBA"
+Product="CD-ROM XM4101B"
+BlockSize=512
+```
+
 ## Atari
 
 ### Working
