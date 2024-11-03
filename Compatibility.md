@@ -104,6 +104,7 @@ System="Generic"
 
 ### Working
 
+* DEC VAX 4000 (_Pele_), tested in console, OpenVMS 7.3, seems to work without VMS quirks mode
 * DEC AlphaServer 300 (_Melmac_), tested SRM console, OpenVMS 6.2-1H3, Windows NT 3.51 SP5
 * DEC Alpha PWS a-series, later revision (_MiataGL_) with onboard QLogic 1040 controller (tested in SRM)
 * DEC AlphaServer 800, tested Windows NT 4, OpenVMS 8.4
