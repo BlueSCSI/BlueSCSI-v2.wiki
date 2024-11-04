@@ -32,13 +32,15 @@ Image Type (required):
 
 Multiple images can be cycled automatically when a removable drive is ejected (CDROM, Floppy, Tape, Zip, etc)
 
-Create a folder on the SD card named `CDX` where `X` is the SCSI ID you wish to use and `CD` is the type (eg: `CD3`) . Then copy in any number of images files into the folder.
+Create a folder on the SD card named `CDX` where `X` is the SCSI ID you wish to use and `CD` is the type (eg: `CD3`, `ZP2`) . Then copy in any number of images files into the folder. The images are cycled in alphabetical order.
 
 Other examples: 
 * Tapes on ID 1: `TP1`
 * Floppy Disks on ID 2: `FD2`
+* etc...
 
-> **Note**: If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry).<br>You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Toolbox) to switch CD images.
+> [!NOTE]
+> If your CD is not re-inserted you may need to enable [ReinsertCDOnInquiry](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/bluescsi.ini#ReinsertCDOnInquiry).<br>You can also use the CD Changer application from the [BlueSCSI Toolbox](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Toolbox) to switch CD images.
 
 ### Examples
 
