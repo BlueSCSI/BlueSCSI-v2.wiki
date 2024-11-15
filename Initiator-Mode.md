@@ -89,3 +89,4 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * NEC CD-3010A CD-ROM Drive
 * Plextor CD-RW Model PX-W4012TS
 * MiniScribe 20
+* SCSI2SD
