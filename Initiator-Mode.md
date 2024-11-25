@@ -82,6 +82,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Seagate ST-296N
 * Seagate ST-138N
 * Seagate ST-157N
+* Seagate ST-1096N
 * Seagate ST-32151N
 * Seagate ST-3283N
 * Seagate ST-150176LC
