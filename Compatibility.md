@@ -42,6 +42,11 @@ From the IIsi service manual:
 
     "The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
 
+#### Apple Network Server (ANS)
+
+Install CD must be on the internal bus on ID0 and disconnect the original CD drive.
+The internal bus does not provide `TERM POWER`, though the external DB25 bus does.
+
 ### 10 MB/sec Bus Macs
 
 These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI v2's speed:
