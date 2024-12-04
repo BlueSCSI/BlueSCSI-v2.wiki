@@ -92,3 +92,8 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Plextor CD-RW Model PX-W4012TS
 * MiniScribe 20
 * SCSI2SD
+* Conner CP2105S
+* Iomega Jaz 2GB Model number V2000S (tested with 1GB Jaz disk)
+* Insite I325VM Floptical (tested with 1.44MB floppy)
+* Seagate ST-1480N
+* Seagate ST-12550N
