@@ -4,6 +4,8 @@ BlueSCSI v2 is based on surface mount components. We suggest having a board hous
 
 ## Gerbers
 
+Gerbers for all models can be found in the [`hardware/`](https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/hardware) directory. Please review the [license](https://github.com/BlueSCSI/BlueSCSI-v2/blob/main/hardware/LICENSE.adoc) before using. 
+
 ## BOM
 
 ### Surface mount components:
