@@ -66,3 +66,17 @@ If you'd like a video walk through of these steps here are a few:
 `HD99_712 foo bar fizz buzz buzz buzz foo bar fizz buzz bang.hda` Over 64 chars and invalid SCSI/LUN/Block size
 
 If no image files are found, the green LED on the Pico module will pulse on and off. Check the `log.txt` on the root of the SD card for any errors.
+
+
+### CD Images
+
+Any raw format of CD images may be used such as `.iso`, `.bin/.cue`, and some `.toast` images.
+
+Examples:
+
+* `CD3-Myst.iso`
+* `CD1-DOOM.toast`
+* `CD6-Civ II.bin/CD6-Civ II.cue (bin/cue must be named the same.`
+
+> [!NOTE]
+> Some `.toast` images are not actually CD images but HFS partitions. Use Disk Jockey to convert them to a `.hda` image.
