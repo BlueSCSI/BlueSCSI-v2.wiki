@@ -1,5 +1,9 @@
 This document is a DRAFT and is not ready for prime-time use. The USB bridge functionality is highly experimental and (for now) should only be used by the brave.
 
+Limitations:
+- Performance is SLOW. With a real SCSI-2 drive, around 15kB/s
+- Only tested with fixed (non-removable) hard disks. Other SCSI devices behavior is not tested.
+
 WIP screenshots......
 ![image](https://github.com/user-attachments/assets/f6a94295-72e2-4a04-b29b-fb9433a948d1)
 ![image](https://github.com/user-attachments/assets/9acc994d-0c3f-4af6-9331-8fd16ac7c269)
