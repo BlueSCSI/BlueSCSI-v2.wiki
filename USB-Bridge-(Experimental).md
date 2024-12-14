@@ -1,0 +1,9 @@
+This document is a DRAFT and is not ready for prime-time use. The USB bridge functionality is highly experimental and (for now) should only be used by the brave.
+
+WIP screenshots......
+![image](https://github.com/user-attachments/assets/f6a94295-72e2-4a04-b29b-fb9433a948d1)
+![image](https://github.com/user-attachments/assets/9acc994d-0c3f-4af6-9331-8fd16ac7c269)
+![image](https://github.com/user-attachments/assets/09944423-2dec-4187-83df-4d48ec238900)
+
+![image](https://github.com/user-attachments/assets/25f49490-f789-4a05-a7ac-976a35daee50)
+![image](https://github.com/user-attachments/assets/066d3fc3-fa74-485a-afc0-9104b83e93da)
