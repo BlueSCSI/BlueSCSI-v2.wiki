@@ -3,6 +3,7 @@ This document is a DRAFT and is not ready for prime-time use. The USB bridge fun
 Limitations:
 - Performance is SLOW. With a real SCSI-2 drive, around 15kB/s
 - Only tested with fixed (non-removable) hard disks. Other SCSI devices behavior is not tested.
+- Only tested with Pico (original). PicoW and Pico2 versions have not been tested yet.
 
 WIP screenshots......
 ![image](https://github.com/user-attachments/assets/f6a94295-72e2-4a04-b29b-fb9433a948d1)
