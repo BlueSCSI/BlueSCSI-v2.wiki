@@ -5,6 +5,27 @@ Limitations:
 - Only tested with fixed (non-removable) hard disks. Other SCSI devices behavior is not tested.
 - Only tested with Pico (original). PicoW and Pico2 versions have not been tested yet.
 
+# Build instructions
+These are only needed until the code is merged into the main BlueSCSI repository.
+```
+# Download and install Pico SDK 2.1.0
+# Check you have an environment variable set to point to it:
+#     PICO_SDK_PATH=/Users/akuker/projects/pico-sdk
+
+git clone https://github.com/akuker/BlueSCSI-v2
+cd BlueSCSI-v2
+git checkout bridge
+git submodule update --init --recursive
+cd src_bridge
+mkdir build
+cd build
+cmake .. -GNinja -DCMAKE_BUILD_TYPE=Debug -DPICO_DEOPTIMIZED_DEBUG=1
+ninja
+
+# Reboot BlueSCSI into firmware update mode (hold boot sel)
+cp scsibridge.uf2 /Volumes/RPI-RP2 
+```
+
 WIP screenshots......
 ![image](https://github.com/user-attachments/assets/f6a94295-72e2-4a04-b29b-fb9433a948d1)
 ![image](https://github.com/user-attachments/assets/9acc994d-0c3f-4af6-9331-8fd16ac7c269)
