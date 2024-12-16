@@ -5,13 +5,23 @@ Limitations:
 - Only tested with fixed (non-removable) hard disks. Other SCSI devices behavior is not tested.
 - Only tested with Pico (original). PicoW and Pico2 versions have not been tested yet.
 
+# Pre-build instructions
+These instructions assume you're using a Mac or Linux device
+
+`sudo apt install cmake python3 build-essential gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib`
+
+Install Pico SDK version 2.1.0
+
+Download and install Pico SDK 2.1.0
+https://github.com/raspberrypi/pico-sdk/releases/tag/2.1.0
+
+Check you have an environment variable set to point to it:
+     PICO_SDK_PATH=/Users/akuker/projects/pico-sdk
+
 # Build instructions
+
 These are only needed until the code is merged into the main BlueSCSI repository.
 ```
-# Download and install Pico SDK 2.1.0
-# Check you have an environment variable set to point to it:
-#     PICO_SDK_PATH=/Users/akuker/projects/pico-sdk
-
 git clone https://github.com/akuker/BlueSCSI-v2
 cd BlueSCSI-v2
 git checkout bridge
