@@ -26,6 +26,9 @@ which leads you to this page.
 * Disable `.DS_Store` creation on removable drives
   - Open `Terminal`
   - Run `defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true`
+* Remove extended attributes before copying files
+  - Open `Terminal`
+  - Run `xattr -c MyFileName.hda`
 
 ### Defrag (Windows)
 
