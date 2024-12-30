@@ -11,6 +11,7 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 
 ## In Progress
 
+* [Web](#Web)
 * [NeXT](#NeXT)
 * BeOS
 
@@ -95,3 +96,9 @@ Please follow along here
 # IRIX
 
 <https://github.com/SonnyJim/bstoolbox>
+
+# Web
+
+Follow along here
+
+<https://tinkerdifferent.com/threads/announcing-bluescsi-toolbox-web-edition.4046/>
