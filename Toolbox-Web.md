@@ -39,7 +39,7 @@ Power up your BlueSCSI - your BlueSCSI Toolbox web sever should also be powered 
 
 If your network supports [mdns](https://en.wikipedia.org/wiki/Multicast_DNS) (most do) you should be able to access the BlueSCSI Web Toolbox at `http://bluescsi.local` once the LED light on the Toolbox Pico-W is solid. 
 
-> [NOTE]
+> [!NOTE]
 > This is `http` not `http*s*` - some modern web browsers will attempt to redirect you to https, so type in the full address.
 
 You may access it via IP. You may need to connect the Toolbox Pico via [Serial USB](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) and grab the IP. If you have an `i2c` 1306 screen hooked up it will display the IP.
