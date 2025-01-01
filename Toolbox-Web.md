@@ -24,7 +24,10 @@ Flash the `BlueSCSI-Toolbox-Web.uf2` to the Toolbox Pico-W.
 
 Flash the BlueSCSI with the matching provided `i2c` BlueSCSI firmware.
 
-The Web Toolbox will grab the SSID and Password from the BlueSCSI's `ini` file defined the same way it is for Daynaport networking. Note your BlueSCSI does not have to be Wi-Fi enabled.
+The Web Toolbox will grab the SSID and Password from the BlueSCSI's `ini` file defined the same way it is for Daynaport networking. 
+
+> [!NOTE]
+> Your BlueSCSI does not have to be Wi-Fi enabled, only the Toolbox Pico must have Wi-Fi.
 
 ```ini
 [SCSI]
@@ -34,7 +37,10 @@ WiFiPassword=pass123
 
 Power up your BlueSCSI - your BlueSCSI Toolbox web sever should also be powered up via `i2c`. It is connected and ready once the LED is solid green.
 
-If your network supports [mdns](https://en.wikipedia.org/wiki/Multicast_DNS) (most do) you should be able to access the BlueSCSI Web Toolbox at `http://bluescsi.local` once the LED light on the Toolbox Pico-W is solid. NOTE: this is http not https - some modern web browsers will attempt to redirect you to http, so type in the full address.
+If your network supports [mdns](https://en.wikipedia.org/wiki/Multicast_DNS) (most do) you should be able to access the BlueSCSI Web Toolbox at `http://bluescsi.local` once the LED light on the Toolbox Pico-W is solid. 
+
+> [NOTE]
+> This is `http` not `http*s*` - some modern web browsers will attempt to redirect you to https, so type in the full address.
 
 You may access it via IP. You may need to connect the Toolbox Pico via [Serial USB](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) and grab the IP. If you have an `i2c` 1306 screen hooked up it will display the IP.
 
