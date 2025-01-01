@@ -1,3 +1,5 @@
+![image](https://github.com/user-attachments/assets/7c116e2e-8dde-4fde-bd5b-1b5301afdd86)
+
 **BlueSCSI Toolbox - Web Edition** allows for you to control your BlueSCSI via a Web interface - from your phone, modern computer, or even your retro computer!
 
 It supports mounting drive images, ejecting images, runtime configuration of the BlueSCSI, and a lot more.
