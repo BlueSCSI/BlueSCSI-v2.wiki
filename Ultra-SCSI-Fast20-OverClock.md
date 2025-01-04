@@ -1,7 +1,7 @@
 BlueSCSI can support the Ultra SCSI Fast20 SCSI timings with an overclock. 
 
 > [!WARNING]
-> While overclocking a Pi Pico is generally safe you do so at your own risk.
+> While overclocking a Pi Pico is generally safe - but you do so at your own risk.
 
 ## Prerequisites
 
