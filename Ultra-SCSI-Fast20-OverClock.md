@@ -13,13 +13,13 @@ Flash the Alpha uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/actions/
 
 * Adaptec 2940W PCI (Mac, Pico1)
   - 16MB/sec Read, 10MB/sec Write
-* Symbios 22801 PCI (WinXP)
+* Symbios 22801 PCI (WinXP, Pico2)
   - 12MB/sec Read, 4MB/sec Write
-* SGI O2 via 50p CDROM connector
+* SGI O2 via 50p CDROM connector (IRIX 6.5.30, Pico2)
   - 16MB/sec Read, 8MB/sec Write
 
 ### Unstable
-* Adaptec 2940U2B PCI (WinXP)
+* Adaptec 2940U2B PCI (WinXP, Pico2)
 
 ### Not working
 
