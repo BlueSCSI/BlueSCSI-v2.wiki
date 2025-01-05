@@ -9,11 +9,14 @@ You will need an SCSI card that supports Ultra SCSI (Fast20) with a 50 pin conne
 
 Flash the Alpha uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/actions/runs/12614338879/artifacts/2386416061>
 
-### Working cards
+### Working
 
 * Adaptec 2940W PCI (Mac) 
-  - 16MB/sec Read, 10MB/Sec write
+  - 16MB/sec Read, 10MB/sec Write
 * Symbios 22801 PCI (WinXP)
+  - 12MB/sec Read, 4MB/sec Write
+* SGI O2 via 50p CDROM connector
+  - 16MB/sec Read, 8MB/sec Write
 
 ### Unstable
 * Adaptec 2940U2B PCI (WinXP)
