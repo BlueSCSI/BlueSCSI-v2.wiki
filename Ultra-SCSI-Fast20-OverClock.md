@@ -11,7 +11,7 @@ Flash the Alpha uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/actions/
 
 ### Working
 
-* Adaptec 2940W PCI (Mac) 
+* Adaptec 2940W PCI (Mac, Pico1)
   - 16MB/sec Read, 10MB/sec Write
 * Symbios 22801 PCI (WinXP)
   - 12MB/sec Read, 4MB/sec Write
