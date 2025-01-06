@@ -46,8 +46,8 @@ You may access it via IP. You may need to connect the Toolbox Pico via [Serial U
 
 ### Known Issues and coming features
 
-* Bug: Accessing the site before the http server starts (LED is on) may cause it to crash (bug in LWIP)
-* Bug: Displayed logs are truncated
+* ~~Bug: Accessing the site before the http server starts (LED is on) may cause it to crash (bug in LWIP)~~
+* ~~Bug: Displayed logs are truncated~~
 * Bug: Create Drive does not check free space
 * Bug: Create Drive images are not zeroed out or formatted
 * Bug: Unable to re-enable images (only disable)
