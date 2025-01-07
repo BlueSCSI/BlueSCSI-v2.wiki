@@ -20,15 +20,31 @@ which leads you to this page.
 
 ### Mac OS
 
+Modern MacOS has extended attributes on files which can not be copied to FAT/exFAT file systems and cause fragmentation when attempting to copy. Here are a few work rounds:
+
+
+* Copy the file without extended attributes
+  - `cp -X MyFileName.hda /Volumes/MySDCard/`
+
+or
+
+* Remove extended attributes before copying files
+  - Open `Terminal`
+  - Run `xattr -c MyFileName.hda`
+  - Run `xattr -d com.apple.provenance MyFileName.hda`
+     - Can only be run from Terminal.app ([not iTerm/etc](https://apple.stackexchange.com/questions/450118/what-is-the-com-apple-provenance-xattr-extended-attribute-and-how-can-i-dele/463956#463956))
+  - Copy via Finder or CLI.
+
+#### Stop MacOS from placing metadata files:
+
+It is also a good idea to stop MacOS from updating metadata files on the drive:
+
 * Exclude the SD Card from Spotlight
   - `System Settings` -> `Siri & Spotlight` -> `Spotlight Privacy...`
   - Exclude the SD Card
 * Disable `.DS_Store` creation on removable drives
   - Open `Terminal`
   - Run `defaults write com.apple.desktopservices DSDontWriteUSBStores -bool true`
-* Remove extended attributes before copying files
-  - Open `Terminal`
-  - Run `xattr -c MyFileName.hda`
 
 ### Defrag (Windows)
 
