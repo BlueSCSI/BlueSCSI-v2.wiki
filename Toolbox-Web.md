@@ -48,10 +48,10 @@ You may access it via IP. You may need to connect the Toolbox Pico via [Serial U
 
 * ~~Bug: Accessing the site before the http server starts (LED is on) may cause it to crash (bug in LWIP)~~
 * ~~Bug: Displayed logs are truncated~~
+* ~~Bug: Free Space is reported incorrectly~~
 * Bug: Create Drive does not check free space
 * Bug: Create Drive images are not zeroed out or formatted
 * Bug: Unable to re-enable images (only disable)
-* Bug: Free Space is reported incorrectly
 * Continue to polish UI.
 * Feature: Generic file management in UI (backend done)
 * Feature: Upload small files to the BlueSCSI SD card.
