@@ -5,6 +5,7 @@ There are a couple pre-made images with:
 * DOS 6.2.2
 * Windows for Workgroups 3.11
 * Open source CDROM/Mouse drivers
+These include drivers for the vast majority of Adaptech ISA and Ultra 2 or lower PCI cards as well. The CONFIG.SYS and AUTOEXEC.BAT files are commented as well should you wish to fine tune/remove excess drivers. Drivers for more cards are in the works.
 
 These images are available in 512MB and 2GB sizes currently and are available below:
 * [512MB Image](https://1drv.ms/u/c/e8373c602844ee6e/EW7uRChgPDcggOit8gEAAAABibFFf5e-oPtZIv3Si6WbuA?e=CrI8L5)
