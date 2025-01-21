@@ -59,6 +59,7 @@ Bootable System folder is 7.6
 #### GS/OS 6.0.1 and 6.0.4
 * [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/o8ZCwDwL](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/o8ZCwDwL)
 
+[Back to Top](#top)
 ### <a name="PC"> PC Compatible </a>
 * [512MB Image](https://1drv.ms/u/c/e8373c602844ee6e/EW7uRChgPDcggOit8gEAAAABibFFf5e-oPtZIv3Si6WbuA?e=CrI8L5)
 * [2GB Image](https://1drv.ms/u/c/e8373c602844ee6e/EW7uRChgPDcggOiu8gEAAAABLgRWqowiMrtLu2kpDp-zoA?e=N7XDdy)
