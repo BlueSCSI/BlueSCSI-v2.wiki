@@ -252,6 +252,7 @@ Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so a
 #### E-mu
 * E5000
 * Emax
+* Emulator E4K
 * ESI-2000
 * ESI-4000
 
