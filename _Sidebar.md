@@ -6,7 +6,7 @@
     * [Kit Assembly Instructions](Kit-Assembly-Instructions)
     * [Usage](Usage)
         * [IBM/PC Systems](PC-Disk-Drives)
-        * [DOS SCSI Drivers]
+        * [DOS SCSI Drivers](DOS-SCSI-Drivers)
     * [Images](BlueSCSI-Images)
     * [Emulators](Emulators)
     * [**Troubleshooting**](Troubleshooting)
