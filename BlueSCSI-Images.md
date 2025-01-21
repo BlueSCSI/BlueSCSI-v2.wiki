@@ -7,7 +7,7 @@
 |[PC Compatible](#PC)|
 |[Sharp X68000](X68000)|
 |[A/UX](#AUX)|
-|[Custom Disk Images](#Custom)|
+|[DIY Disk Images](#Custom)|
 
 ## <a name="Macintosh"> Macintosh </a>
 
