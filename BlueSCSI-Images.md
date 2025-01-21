@@ -1,3 +1,4 @@
+<a name="top">Below is a list of validated BlueSCSI images. They will work on BlueSCSI v2 or v1. </a>
 |Systems Quick Jump|
 |:----------------:|
 |[Macintosh](#Macintosh)|
@@ -7,8 +8,6 @@
 |[Sharp X68000](X68000)|
 |[A/UX](#AUX)|
 |[Custom Disk Images](#Custom)|
-
-<a name="top">Below is a list of validated BlueSCSI images. They will work on BlueSCSI v2 or v1. </a>
 
 ## <a name="Macintosh"> Macintosh </a>
 
@@ -46,8 +45,8 @@ Bootable System folder is 7.6
 * Mac OS 9.2.2 Universal 
   - [http://macos9lives.com/smforum/index.php?topic=2109.0](http://macos9lives.com/smforum/index.php?topic=2109.0)
   - [https://macintoshgarden.org/apps/mac-os-922-universal](https://macintoshgarden.org/apps/mac-os-922-universal)
-[Back to Top](#top)
 
+[Back to Top](#top)
 ## Other Systems
 ### <a name="AppleII"> Apple IIe (PDS Card for Macintosh) </a>
 
