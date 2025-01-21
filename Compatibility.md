@@ -129,10 +129,56 @@ BlockSize=512
 ### Working
 
 * Sun SPARCstation 5 (_Aurora_), tested in firmware and Solaris 2.6
+* Sun SPARCstation IPX, tested in firmware (PROM v2.4), SunOS 4.1.4, and Solaris 2.6
 
-Use 512K sectors. Both OpenBoot prompt (device `cdrom`) and Solaris expect the drive at SCSI ID 5 per default. Example config for Sun-like CD-ROM emulation, not neccessary but fun:
+#### Hard drives
+
+SunOS/Solaris are picky about drive geometry - file system creation may fail using default settings.  Use the ```HeadsPerCylinder``` and ```SectorsPerTrack``` settings to change them to a value more in line with what is expected.  When in doubt, it's been reported that ```HeadsPerCylinder = 16``` and ```SectorsPerTrack = 128``` work as good general values.
+
+You can also use the values in the Sun installation media's ```format.dat``` to set up drives matching pre-defined configurations.  This is especially helpful for SunOS 4.x which does not have any autodetection of drive parameters.  The following example is the line for the "SUN2.1G" preset:
+
+```
+disk_type = "SUN2.1G" \
+: ctlr = SCSI : fmt_time = 4 \
+: ncyl = 2733 : acyl = 2 : pcyl = 3500 : nhead = 19 : nsect = 80 \
+: rpm = 5400 : bpt = 44823
+```
+
+Using the data from that entry, create a disk image of size ```(ncyl + acyl) * (nhead * nsect * 512)``` bytes.  Then, in ```bluescsi.ini```, set ```HeadsPerCylinder``` to the value of ```nhead``` and ```SectorsPerTrack``` to the value of ```nsect```.
+
+Example ```bluescsi.ini``` entry for a drive matching the above SUN2.1G specification:
+
 ```ini
-[SCSI5]
+[SCSI3]
+Vendor = "SEAGATE"
+Product = "ST32550N"
+Version = "1.0"
+Serial = "T3751351"
+HeadsPerCylinder = 19
+SectorsPerTrack = 80
+```
+
+The following table has the values for all the standard Sun disk configurations provided in SunOS 4.1.4:
+
+| Drive definition | ncyl | acyl | nhead | nsect | # of 512-byte sectors | Disk image size (bytes) | 
+| --- | --- | --- | --- | --- | --- | --- | 
+| SUN0104 | 974 | 2 | 6 | 35 | 204,960 | 104,939,520 |
+| SUN0121 | 1520 | 2 | 4 | 39 | 237,432 | 121,565,184 |
+| SUN0207 | 1254 | 2 | 9 | 36 | 406,944 | 208,355,328 |
+| SUN0327 | 1545 | 2 | 9 | 46 | 640,458 | 327,914,496 |
+| SUN0424 | 1151 | 2 | 9 | 80 | 830,160 | 425,041,920 |
+| SUN0535 | 1866 | 2 | 7 | 80 | 1,046,080 | 535,592,960 |
+| SUN0669 | 1614 | 2 | 15 | 54 | 1,308,960 | 670,187,520 |
+| SUN1.0G | 1703 | 2 | 15 | 80 | 2,046,000 | 1,047,552,000 |
+| SUN1.05 | 2036 | 2 | 14 | 72 | 2,054,304 | 1,051,803,648 |
+| SUN1.3G | 1965 | 2 | 17 | 80 | 2,675,120 | 1,369,661,440 |
+| SUN2.1G | 2733 | 2 | 19 | 80 | 4,157,200 | 2,128,486,400 |
+
+#### CD-ROMs
+
+512 byte sectors need to be used, otherwise you may encounter ```data transfer overrun``` errors. Both the OpenBoot prompt (device `cdrom`) and Solaris expect the drive at SCSI ID 6 per default. Example config for Sun-like CD-ROM emulation, not necessary but fun:
+```ini
+[SCSI6]
 Type=2 # CD
 Vendor="TOSHIBA"
 Product="XM-4101TASUNSLCD"
