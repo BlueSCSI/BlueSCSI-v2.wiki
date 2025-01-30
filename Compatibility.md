@@ -108,6 +108,7 @@ System="Generic"
 * HP 9000 Series 362/382 Controller
 Example of ```bluescsi.ini``` file
 
+```ini
 [SCSI]
 System="Generic"
 [SCSI6]
@@ -115,7 +116,7 @@ Vendor="HP"
 Product="Blue"
 SectorsPerTrack=123
 HeadsPerCylinder=4
-
+```
 name of the file ```HD60_C2203.hpi``` 
 
 
