@@ -105,6 +105,21 @@ System="Generic"
 
 * HP 715 Series
 
+* HP 9000 Series 362/382 Controller
+Example of ```bluescsi.ini``` file
+
+[SCSI]
+System="Generic"
+[SCSI6]
+Vendor="HP"
+Product="Blue"
+SectorsPerTrack=123
+HeadsPerCylinder=4
+
+name of the file ```HD60_C2203.hpi``` 
+
+
+
 ## DEC / Compaq
 
 ### Working
