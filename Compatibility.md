@@ -105,8 +105,9 @@ System="Generic"
 
 * HP 715 Series
 
-* HP 9000 Series 362/382 Controller - tested dumping and using HDD images from original drive and usage of 3rd party images
-Example of ```bluescsi.ini``` file
+* HP 9000 Series 362/382 Controller - tested dumping and using HDD images from original drive and usage of 3rd party images.
+
+Example of bluescsi.ini file:
 
 ```ini
 [SCSI]
@@ -117,7 +118,7 @@ Product="Blue"
 SectorsPerTrack=123
 HeadsPerCylinder=4
 ```
-name of the file ```HD60_C2203.hpi``` 
+Name of the file with image - ```HD60_C2203.hpi``` .
 
 
 
