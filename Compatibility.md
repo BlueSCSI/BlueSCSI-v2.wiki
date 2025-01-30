@@ -107,17 +107,17 @@ System="Generic"
 
 * HP 9000 Series 362/382 Controller - tested dumping and using HDD images from original drive and usage of 3rd party images. Both HP Basic and HP-UX booting and working fine.
 
-> Example of bluescsi.ini file for 362/382:
-> ```ini
-> [SCSI]
-> System="Generic"
-> [SCSI6]
-> Vendor="HP"
-> Product="Blue"
-> SectorsPerTrack=123
-> HeadsPerCylinder=4
-> ```
-> Name of the file with image - ```HD60_C2203.hpi``` .
+Example of bluescsi.ini file for 362/382:
+```ini
+[SCSI]
+System="Generic"
+[SCSI6]
+Vendor="HP"
+Product="Blue"
+SectorsPerTrack=123
+HeadsPerCylinder=4
+```
+Name of the file with image - ```HD60_C2203.hpi``` .
 
 
 
