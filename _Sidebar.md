@@ -5,7 +5,7 @@
     * [Build It Yourself](Build-it-Yourself)
     * [Kit Assembly Instructions](Kit-Assembly-Instructions)
     * [Usage](Usage)
-        * [IBM/PC Systems](IBM/PC Systems)
+        * [IBM/PC Systems](IBM-PC-Systems)
         * [DOS SCSI Drivers](DOS-SCSI-Drivers)
     * [Images](BlueSCSI-Images)
     * [Emulators](Emulators)
