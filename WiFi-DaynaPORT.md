@@ -69,7 +69,9 @@ You will need to set up a static IP of your wireless network. For example, if yo
 
 Click "More..." to fill out the rest of the networking.
 
-The subnet mask is usually `255.255.255.0`. For DNS (name server) you can use `1.1.1.1` or `8.8.8.8` or your ISP’s DNS server - be sure to set one as the **default** option. 
+The subnet mask is usually `255.255.255.0`. 
+
+Domain Name Server Information(DNS) you can use `1.1.1.1` or `8.8.8.8` or your ISP’s DNS server - be sure to set one as the **default** option. Domain is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
 
 When closing MacTCP - you may be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and test with MacTCP Ping.
 
