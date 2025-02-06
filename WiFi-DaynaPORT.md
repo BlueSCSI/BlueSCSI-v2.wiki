@@ -136,6 +136,8 @@ The Raspberry Pi Pico-W is equipped with a 2.4GHz wireless interface and cannot 
 
 Power the BlueSCSI via a USB wall plug (phone charger, etc) - the Pico-W may draw more power than available if just powering via the SCSI bus.
 
+Delete the [MacTCP Prefs](http://users.erols.com/teammac/techinfo/corrupt_mactcp_prefs.html) file if it complains about the IP Address being invalid.
+
 # Performance
 
 You will not want to use this on a Power Mac where an AAUI or built in ethernet is an option, but for many 68k machines it will allow you to get on to your favorite BBS, FTP site, or browse the web with FrogFind!
