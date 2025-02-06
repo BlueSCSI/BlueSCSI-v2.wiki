@@ -63,13 +63,14 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 ![BS_MTCP1w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/bddc546b-af95-45bb-9942-f3ca75abc193)
 
-> Note that yours will not match the image above - the image is just an example.
+> [!IMPORTANT]
+> Yours will not match the image above - the image is just an example.
 
 You will need to set up a static IP of your wireless network. For example, if your router is at `192.168.1.1` choose an unused static IP in that range, say `192.168.1.73`. 
 
 Click "More..." to fill out the rest of the networking.
 
-The subnet mask is usually `255.255.255.0`. 
+Subnet mask is usually `255.255.255.0`. 
 
 Domain Name Server Information(DNS) you can use `1.1.1.1` or `8.8.8.8` or your ISP’s DNS server - be sure to set one as the **default** option. Domain is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
 
