@@ -82,7 +82,8 @@ These will be different for everyone. Find this info by using another computer o
 
 4. Now we’ll configure MacTCP. Open MacTCP and select "Ethernet Built-In" and click "More.."
 
-![IMG_6759 2 Medium](https://github.com/user-attachments/assets/e693b09b-4d06-4086-840a-87246ebc0d2a)
+<img width="341" alt="image" src="https://github.com/user-attachments/assets/47697655-050a-4adf-bc45-172ac59ec5dd" />
+
 
 > [!IMPORTANT]
 > You will _not_ enter the IP yet. Yours will not match the image above - the image is just an example.
