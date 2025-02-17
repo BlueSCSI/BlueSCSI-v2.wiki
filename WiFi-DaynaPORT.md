@@ -109,14 +109,13 @@ Click `OK` to to back to the main MacTCP window.
 
 ##### Static IP
 
-You can now set static IP for your Macintosh on your wireless network. For example, if your router is at `192.168.1.1` choose an unused static IP in that range, say `192.168.1.234`.
+You can now set `IP Address` for your Macintosh. For example, if your router is at `192.168.1.1` choose an unused IP, say `192.168.1.234`.
 
 Close MacTCP and restart.
 
 Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. 
 
 Close MacTCP and test with `MacTCP Ping`.
-
 
 ### Testing with MacTCP Ping
 
