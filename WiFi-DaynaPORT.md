@@ -94,21 +94,19 @@ These will be different for everyone. Find this info by using another computer o
 
 ##### Subnet
 
-Subnet mask is usually `255.255.255.0`. 
+* Subnet mask is usually `255.255.255.0`. 
 
 ##### Router
 
-The IP address of your router. Usually `192.168.1.1`.
+* The IP address of your router. Usually `192.168.1.1`.
 
 ##### Domain Name Server Information (DNS)
 
-**Domain** is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
+* **Domain** is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
+* **IP Address** use `1.1.1.1` or your ISP’s DNS server.
+* Click the Radio button to set it as the **default** option. 
 
-**IP Address** use `1.1.1.1` or your ISP’s DNS server.
-
-Click the Radio button to set it as the **default** option. 
-
-Hit `OK`
+Click `OK` to to back to the main MacTCP window.
 
 ##### Static IP
 
