@@ -84,9 +84,8 @@ These will be different for everyone. Find this info by using another computer o
 
 <img width="341" alt="image" src="https://github.com/user-attachments/assets/47697655-050a-4adf-bc45-172ac59ec5dd" />
 
-
 > [!IMPORTANT]
-> You will _not_ enter the IP yet. Yours will not match the image above - the image is just an example.
+> You will _not_ enter the IP yet.
 
 #### Enter the network information you gathered in the first step
 
