@@ -41,7 +41,23 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 
 > Note: Open Transport was included by default in System 7.5.2 and later. You can install Open Transport manually on System 7.1 on Macs with a Motorola 68030 CPU or better and 5 MB of RAM. Version 1.1.2 or 1.3 of Open Transport are strongly recommended for this guide.
 
+
 ## Using MacTCP
+
+### Find your local network information
+
+> [!CAUTION]
+> Do not move on till you have all this for information _your_ network!
+
+You will need:
+* An **unused IP address** on _your_ WiFi Network
+* The **Subnet Mask** of _your_ WiFi Network
+* The **Router IP address** of _your_ WiFi Network
+* A **DNS server for** _your_ WiFi Network
+
+These will be different for everyone. Find them from another computer or phone connected to your WiFi network.
+
+### Installing 
 
 1. Load [this .hda image](https://mega.nz/file/J8wykBxT#-QBYCwpgP8G8MNYxKW91RW3OhIbsGpavtZM04VxNNj8) to your BlueSCSI, it has the following software installers:
   - MacTCP 2.1
@@ -49,15 +65,20 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
   - MacTCP Ping
   - Various other Internet utilities and Disk management tools. 
 
-2. **System 6**: Install MacTCP 2.1 by dragging it to the System Folder. For **System 7+**, drag it into the Control Panels folder. Restart your Mac.
+2. Install MacTCP: 
+  - **System 6**: Install MacTCP 2.1 by dragging it to the System Folder. Restart your Mac.
+  - **System 7+**: drag it into the Control Panels folder. Restart your Mac.
 
-> Note: If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
+> [!NOTE]
+> If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
 
 3. Install the DaynaPORT 7.5.3 drivers via the provided disk image. You must mount the DaynaPORT image file on your desktop as the installer cannot be run from a subdirectory. Once the installer completes - Restart your Mac.
 
-> Note: If using System 6 you can use `MountImage` cdev (included on the image) to mount the image. Drag MoutImage into your System Folder and restart. Then open Control Panels, select MountImage. Select the first floppy icon. You MUST check "allow changes to the disk image" then select the DC4 (DiskCopy 4) DayanPORT Installer image.
+> [!NOTE]
+> If using System 6 you can use `MountImage` cdev (included on the image) to mount the image. Drag MoutImage into your System Folder and restart. Then open Control Panels, select MountImage. Select the first floppy icon. You MUST check "allow changes to the disk image" then select the DC4 (DiskCopy 4) DayanPORT Installer image.
 
-> Note: If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
+> [!NOTE]
+> If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
 
 4. Now we’ll configure MacTCP. Open MacTCP and select "Ethernet Built-In".
 
@@ -72,15 +93,17 @@ Click "More..." to fill out the rest of the networking.
 
 Subnet mask is usually `255.255.255.0`. 
 
-Domain Name Server Information(DNS) you can use `1.1.1.1` or `8.8.8.8` or your ISP’s DNS server - be sure to set one as the **default** option. Domain is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
+Domain Name Server Information(DNS) you can use `1.1.1.1` or your ISP’s DNS server - be sure to set one as the **default** option. Domain is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
 
-When closing MacTCP - you may be asked to restart. Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. Close MacTCP and test with MacTCP Ping.
+When closing MacTCP - you may be asked to restart. 
+Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. 
+Close MacTCP and test with `MacTCP Ping`.
 
-![BS_MTCP2w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/2c2ed8d4-a711-49cf-a3d8-8e271a7d8beb)
+![Screenshot_20250217_085642](https://github.com/user-attachments/assets/54d0b8c7-2e2b-4b98-96fd-464a50314531)
 
 ### Testing with MacTCP Ping
 
-Now open "MacTCP Ping" and try to ping `1.1.1.1` - if you get a success back, your vintage Mac is now online!
+Now open `MacTCP Ping` and try to ping `1.1.1.1` and `bluescsi.com` - if you get a success back, your vintage Mac is now online!
 
 ![BS_MTCP3w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/e067d922-5f1f-4f93-b11c-1dbcd12f96cc)
 
@@ -92,7 +115,8 @@ Now open "MacTCP Ping" and try to ping `1.1.1.1` - if you get a success back, yo
 
 2. Install the DaynaPORT 7.5.3 drivers via the provided disk image. Restart your Mac.
 
-> Note: If you use the 'Easy Install' option the installer may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead choose 'Customize' and select 'DaynaPORT SCSI/Link'. This will only install the DaynaPORT driver and not any Open Transport or Apple networking software.
+> [!NOTE]:
+> If you use the 'Easy Install' option the installer may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead choose 'Customize' and select 'DaynaPORT SCSI/Link'. This will only install the DaynaPORT driver and not any Open Transport or Apple networking software.
 
 3. Open the TCP/IP control panel. From the Connect via drop-down menu choose "Alternate Ethernet". You can then configure your network settings. In most cases, choosing the "Using DHCP Server" option is the easiest. Close the control panel and select Save.
 
