@@ -39,8 +39,8 @@ You’ll need **MacTCP** or **Open Transport** installed on your Mac so you can 
 
 MacTCP will work on System 6 or System 7. Open Transport will work on System 7 or later. Open Transport gives you the option of configuring your IP address via DHCP. If you install Open Transport it will often disable MacTCP.
 
-> Note: Open Transport was included by default in System 7.5.2 and later. You can install Open Transport manually on System 7.1 on Macs with a Motorola 68030 CPU or better and 5 MB of RAM. Version 1.1.2 or 1.3 of Open Transport are strongly recommended for this guide.
-
+> [!NOTE]
+> Open Transport was included by default in System 7.5.2 and later. You can install Open Transport manually on System 7.1 on Macs with a Motorola 68030 CPU or better and 5 MB of RAM. Version 1.1.2 or 1.3 of Open Transport are strongly recommended for this guide.
 
 ## Using MacTCP
 
@@ -80,42 +80,61 @@ These will be different for everyone. Find them from another computer or phone c
 > [!NOTE]
 > If you use the ‘Easy Install’ option the installer it may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead go back and choose ‘Customize’ and select ‘DaynaPORT SCSI/Link’. This will only install the DaynaPORT driver and not any Apple networking software.
 
-4. Now we’ll configure MacTCP. Open MacTCP and select "Ethernet Built-In".
+4. Now we’ll configure MacTCP. Open MacTCP and select "Ethernet Built-In" and click "More.."
 
-![BS_MTCP1w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/bddc546b-af95-45bb-9942-f3ca75abc193)
+![IMG_6759 2 Medium](https://github.com/user-attachments/assets/e693b09b-4d06-4086-840a-87246ebc0d2a)
 
 > [!IMPORTANT]
-> Yours will not match the image above - the image is just an example.
+> You will _not_ enter the IP yet. Yours will not match the image above - the image is just an example.
 
-You will need to set up a static IP of your wireless network. For example, if your router is at `192.168.1.1` choose an unused static IP in that range, say `192.168.1.73`. 
+#### Enter the network information you gathered in the first step
 
-Click "More..." to fill out the rest of the networking.
+![Screenshot_20250217_085642](https://github.com/user-attachments/assets/54d0b8c7-2e2b-4b98-96fd-464a50314531)
+
+##### Subnet
 
 Subnet mask is usually `255.255.255.0`. 
 
-Domain Name Server Information(DNS) you can use `1.1.1.1` or your ISP’s DNS server - be sure to set one as the **default** option. Domain is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
+##### Router
 
-When closing MacTCP - you may be asked to restart. 
+The IP address of your router. Usually `192.168.1.1`.
+
+##### DNS
+
+Domain Name Server Information(DNS) you can use `1.1.1.1` or your ISP’s DNS server.
+
+Be sure to set one as the **default** option. 
+
+Domain is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
+
+Hit `OK`
+
+##### Static IP
+You will need give your Macintosh a static IP on your wireless network. For example, if your router is at `192.168.1.1` choose an unused static IP in that range, say `192.168.1.234`.
+
+Close MacTCP and restart.
+
 Upon the reboot - go back into MacTCP and ensure "Ethernet Built-In" is selected. 
+
 Close MacTCP and test with `MacTCP Ping`.
 
-![Screenshot_20250217_085642](https://github.com/user-attachments/assets/54d0b8c7-2e2b-4b98-96fd-464a50314531)
 
 ### Testing with MacTCP Ping
 
 Now open `MacTCP Ping` and try to ping `1.1.1.1` and `bluescsi.com` - if you get a success back, your vintage Mac is now online!
 
-![BS_MTCP3w](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/e067d922-5f1f-4f93-b11c-1dbcd12f96cc)
+![IMG_6758 Medium](https://github.com/user-attachments/assets/e5374519-cb80-4be6-b5fd-ed991461ed44)
 
 ## Using Open Transport
 
 1. Install Open Transport 1.1.2 or 1.3. Restart your Mac.
 
-> Note: You must have Open Transport version 1.1.1 already installed before installing version 1.1.2. All versions of Open Transport can be found on [MacintoshGarden.org](https://macintoshgarden.org/). For more information about installing Open Transport, see the [PiSCSI guide here](https://github.com/PiSCSI/piscsi/wiki/Dayna-Port-SCSI-Link#open-transport). 
+> [!NOTE]
+> You must have Open Transport version 1.1.1 already installed before installing version 1.1.2. All versions of Open Transport can be found on [MacintoshGarden.org](https://macintoshgarden.org/). For more information about installing Open Transport, see the [PiSCSI guide here](https://github.com/PiSCSI/piscsi/wiki/Dayna-Port-SCSI-Link#open-transport). 
 
 2. Install the DaynaPORT 7.5.3 drivers via the provided disk image. Restart your Mac.
 
-> [!NOTE]:
+> [!NOTE]
 > If you use the 'Easy Install' option the installer may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead choose 'Customize' and select 'DaynaPORT SCSI/Link'. This will only install the DaynaPORT driver and not any Open Transport or Apple networking software.
 
 3. Open the TCP/IP control panel. From the Connect via drop-down menu choose "Alternate Ethernet". You can then configure your network settings. In most cases, choosing the "Using DHCP Server" option is the easiest. Close the control panel and select Save.
