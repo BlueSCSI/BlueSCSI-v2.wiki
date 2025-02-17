@@ -99,18 +99,19 @@ Subnet mask is usually `255.255.255.0`.
 
 The IP address of your router. Usually `192.168.1.1`.
 
-##### DNS
+##### Domain Name Server Information (DNS)
 
-Domain Name Server Information(DNS) you can use `1.1.1.1` or your ISP’s DNS server.
+**Domain** is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
 
-Be sure to set one as the **default** option. 
+**IP Address** use `1.1.1.1` or your ISP’s DNS server.
 
-Domain is the [Search Domain](https://en.wikipedia.org/wiki/Search_domain) - Use `local` if you don't know what this means.
+Click the Radio button to set it as the **default** option. 
 
 Hit `OK`
 
 ##### Static IP
-You will need give your Macintosh a static IP on your wireless network. For example, if your router is at `192.168.1.1` choose an unused static IP in that range, say `192.168.1.234`.
+
+You can now set static IP for your Macintosh on your wireless network. For example, if your router is at `192.168.1.1` choose an unused static IP in that range, say `192.168.1.234`.
 
 Close MacTCP and restart.
 
