@@ -36,7 +36,7 @@ Router: 192.168.1.1
 
 Lastly get the DNS server by running:
 ```
-$ ipconfig getoption en0 domain_name_server
+ipconfig getoption en0 domain_name_server
 ```
 eg:
 ```
@@ -44,7 +44,14 @@ $ ipconfig getoption en0 domain_name_server
 192.168.1.150
 ```
 
-# Finding a free static IP on your network
+### Windows
+
+Start->Run->cmd
+
+Run: 
+`ifconfig /all`
+
+## Finding a free static IP on your network
 
 After you've found your IP - lets say it is 192.168.1.27. Use the `ping` command on your computer to find another one that does not respond. This is the one we'll use.
 
