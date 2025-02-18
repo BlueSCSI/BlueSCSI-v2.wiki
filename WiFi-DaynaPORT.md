@@ -55,7 +55,7 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 * The **Router IP address** of _your_ WiFi Network
 * A **DNS server for** _your_ WiFi Network
 
-These will be different for everyone. Find this info by using another computer or phone connected to your WiFi network.
+Find this info by using another computer or phone connected to your WiFi network, details on how to find them here: [[Find Network Info]]
 
 ### Installing 
 
