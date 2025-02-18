@@ -13,7 +13,7 @@ At minimum you'll need the following:
 
 If your iPhone is connected to the same network as you wish to connect your BlueSCSI you can find the information.
 
-Goto Settings -> Wi-Fi under "My Networks click on the blue I next to your Wi-Fi name for Info.
+Goto Settings -> Wi-Fi under "My Networks" click on the blue I next to your Wi-Fi name for Info.
 Scroll down to "IPV4 ADDRESS" section.
 
 Here you will see an IP Address, Subnet, and Router. Make note of these.
