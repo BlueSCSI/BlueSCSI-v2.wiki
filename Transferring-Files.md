@@ -8,9 +8,9 @@ You can use the BlueSCSI [[Toolbox]] SD Transfer Utility to transfer files to an
 
 See the [[Emulators]] page for a list and caveats on emulators that support "drive" based images.
 
-## CiderPress (Windows)
+## CiderPress 2
 
-[CiderPress](https://a2ciderpress.com/) is a Windows utility that allows you to add or remove files from a HFS image. Runs fine in Wine too.
+[CiderPress 2](https://github.com/fadden/CiderPress2/releases/tag/v1.0.6) is a utility that allows you to add or remove files from a HFS image. Runs fine in Wine too.
 
 ## MacOS X 10.5 or lower
 
