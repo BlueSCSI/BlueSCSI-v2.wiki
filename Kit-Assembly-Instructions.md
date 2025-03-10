@@ -158,12 +158,13 @@ If you suspect you are missing pieces please reach out to the individual you ord
 > * Raspberry Pico board
 > * Long 20-pin headers (x2) for the Raspberry Pico
 > * 40-pin SCSI header
-> * 2-pin terminator power header & jumper
+> * 3-pin terminator power header & 2-pin jumper
 ### 3. Solder on and adjust the 40-pin SCSI connector:
 The BlueSCSI PCB has a label noting "Connector On Underside", the bulk of the connector must be on the underside of the board, with the pins being soldered into place on the side with this text.
 
-_Please note:_ One pin from this 40-pin connector must be cut in order for most laptop SCSI cables to connect to them. This is pin is noted on the BlueSCSI PCB.
-### 4. Solder on 2-pin termination header:
+_Please note:_ One pin from this 40-pin connector must be cut in order for most laptop SCSI cables to connect to them. This is pin is noted on the BlueSCSI PCB. If the connector is shrouded, you may need to cut the shroud left of the notch (when face up) to make space for 50-pin SCSI cables.
+
+### 4. Solder on 3-pin termination header:
 
 
 # Testing your newly assembled BlueSCSI
