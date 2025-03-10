@@ -6,6 +6,7 @@ You’ll need the following to get started:
   - A BlueSCSI v2 with a Pico W board already installed
   - The [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
   - A Macintosh with System 6 or 7 installed or Atari ST.
+  - It has been [reported and confirmed](https://tinkerdifferent.com/threads/mac-os-8-1-on-se-30-and-rascsi-daynaport.1900/) that even System 8.1 will work but you have to choose "Custom" installation with the Daynaport Installer and select only the driver
   - A beta for Amiga is available as well - [[WiFi-Amiga]] 
 
 ## Hardware and Wi-Fi Configuration
