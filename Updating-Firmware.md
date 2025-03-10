@@ -22,7 +22,7 @@ You can easily update the BlueSCSI v2 firmware via a USB cable or through the SD
 
 The SD Card method has been problematic for some users, the USB update method is recommended if you run into issues.
 
-* Download the latest `.bin` from the [releases page](https://github.com/BlueSCSI/BlueSCSI-v2/releases) and place it on the root of a FAT or ExFAT formatted SD Card. 
+* Download the latest `dev.zip` from the [releases page](https://github.com/BlueSCSI/BlueSCSI-v2/releases), unzip it, and place the relevant (Pico or Pico2) `.bin` on the root of a FAT or ExFAT formatted SD Card. 
 * Insert the SD card into your BlueSCSI. The next time your BlueSCSI boots up it will flash the latest release and remove the bin file. Do not power off the device while it is updating!
 
 > [!NOTE] 
