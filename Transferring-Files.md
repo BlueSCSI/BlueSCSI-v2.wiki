@@ -1,4 +1,4 @@
-# Macintosh
+# Macintosh HFS
 
 ## Using the BlueSCSI SD Transfer Utility
 
@@ -16,6 +16,10 @@ See the [[Emulators]] page for a list and caveats on emulators that support "dri
 
 Old versions of Disk Utility on MacOSX can mount these HFS images if the file extension is `.img`
 
-# FAT16/32
+# DOS/Win FAT16/32
 
-[WinImage](https://www.winimage.com/download.htm)
+* [WinImage](https://www.winimage.com/download.htm)
+* [OSFMount](https://www.osforensics.com/tools/mount-disk-images.html)
+* [ImDisk Toolkit](https://imdisktoolkit.com/)
+* [WinCDEmu](https://wincdemu.sysprogs.org/download/)
+* [7-zip](https://www.7-zip.org/)
