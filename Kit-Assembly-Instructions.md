@@ -165,7 +165,7 @@ The BlueSCSI PCB has a label noting "Connector On Underside", the bulk of the co
 _Please note:_ One pin from this 40-pin connector must be cut in order for most laptop SCSI cables to connect to them. This is pin is noted on the BlueSCSI PCB. If the connector is shrouded, you may need to cut the shroud left of the notch (when face up) to make space for 50-pin SCSI cables.
 
 ### 4. Solder on 3-pin termination header:
-
+Set the jumper to the ON position when installing into a laptop or other device where the BlueSCSI will be on one end of the SCSI chain.
 
 # Testing your newly assembled BlueSCSI
 
