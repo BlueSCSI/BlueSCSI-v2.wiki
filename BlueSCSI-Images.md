@@ -21,8 +21,7 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 * If you'd like to use the image with an emulator checkout the [[Emulators]] page.
 
-* A nice image that works with the **Mac Plus** with 1000 apps/games - [MacPack](https://archive.org/details/macpack)
-  - Remember the Mac Plus needs a special `bluescsi.ini` setting to work - see the [[Compatibility]] page.
+* A nice image with 1000 apps/games - [MacPack](https://archive.org/details/macpack)
 
 ### Known good Macintosh Bootable CD images
 
