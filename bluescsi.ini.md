@@ -196,7 +196,7 @@ Disable the ROM drive if it has been loaded to flash, default enabled. `1` to di
 
 `global`
 
-Override ROM drive's SCSI ID, default `2`.
+Override ROM drive's SCSI ID.
 
 ### InitiatorMode
 
