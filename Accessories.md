@@ -28,7 +28,7 @@ Printables collection of many community built cases: <https://www.printables.com
 * [Stock](https://www.printables.com/model/826125-bluescsi-v2-centronics-stock-case-202303a)
 
 # Other
-* [Atari MegaSTE caddy](https://www.thingiverse.com/thing:6989116)
+* [Atari MegaSTE caddy by UnderTheRain](https://www.thingiverse.com/thing:6989116/files)](https://www.thingiverse.com/thing:6989116)
 
 ## Bezels
 
