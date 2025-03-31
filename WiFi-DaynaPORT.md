@@ -129,9 +129,9 @@ Now open `MacTCP Ping` and try to ping `1.1.1.1` and `bluescsi.com` - if you get
 1. Install Open Transport 1.1.2 or 1.3. Restart your Mac.
 
 > [!NOTE]
-> You must have Open Transport version 1.1.1 already installed before installing version 1.1.2. All versions of Open Transport can be found on [MacintoshGarden.org](https://macintoshgarden.org/). For more information about installing Open Transport, see the [PiSCSI guide here](https://github.com/PiSCSI/piscsi/wiki/Dayna-Port-SCSI-Link#open-transport). 
+> You must have Open Transport version 1.1.1 already installed before installing version 1.1.2. All versions of Open Transport can be found on [MacintoshGarden.org](https://macintoshgarden.org/).
 
-2. Install the DaynaPORT 7.5.3 drivers via the provided disk image. Restart your Mac.
+2. Install the DaynaPORT 7.5.3 drivers via the [provided disk image](https://mega.nz/file/J8wykBxT#-QBYCwpgP8G8MNYxKW91RW3OhIbsGpavtZM04VxNNj8). Restart your Mac.
 
 > [!NOTE]
 > If you use the 'Easy Install' option the installer may produce an error saying it cannot overwrite newer versions of Network (and similar) files on your disk. If this happens, instead choose 'Customize' and select 'DaynaPORT SCSI/Link'. This will only install the DaynaPORT driver and not any Open Transport or Apple networking software.
