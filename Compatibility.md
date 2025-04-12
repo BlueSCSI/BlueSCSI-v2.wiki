@@ -92,12 +92,12 @@ System="Generic"
 
 ### Working
 
-* O2
-* Fuel
+* O2 - IRIX 6.5.30
+* Fuel - IRIX 6.5.30
 
 ## IBM RS/6000
 
-* 43p-140 running AIX 5.1L
+* 43p-140 - AIX 5.1L
 
 ## HP / Agilent
 
