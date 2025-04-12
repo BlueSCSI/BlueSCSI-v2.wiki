@@ -95,6 +95,10 @@ System="Generic"
 * O2
 * Fuel
 
+## IBM RS/6000
+
+* 43p-140 running AIX 5.1L
+
 ## HP / Agilent
 
 ### Working
