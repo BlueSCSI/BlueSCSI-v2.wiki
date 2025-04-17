@@ -10,7 +10,7 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 > [!NOTE]
 > Assume all work! This is not an exhaustive list.
 
-* Plus[*](#plus), Portable[*](#portable), SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi[*](#iisi), IIcx, IIfx, Quadra 605, Quadra 610, Quadra 650, Quadra 660av, Quadra 700, Quadra 950, Performa 575, Performa 600CD, Performa 630
+* Plus[*](#plus), Portable[*](#portable), SE, SE/30, LC, LC II, LC III, LC 475, Classic, Classic II, Color Classic, IIci, IIsi[*](#iisi), IIcx, IIfx, Quadra 605, Quadra 610, Quadra 650, Quadra 660av, Quadra 700, Quadra 950, Performa 575, Performa 600, Performa 630
 
 * Power Macintosh 4400, 6100, 6300/160, 6500/300, 7300, 7600, 8100, 8500, 8600, 9600, G3, TAM, ANS[*](#apple-network-server-ans)
 
