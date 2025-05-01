@@ -97,6 +97,7 @@ typedef struct {
 **NOTE**: File names are truncated to 32 chars - but can still be transferred.
 **NOTE**: You may need to convert characters that are valid file names on FAT32/ExFat to support the hosts native character encoding and file name limitations.
 **NOTE**: Currently the response is limited to 100 entries, Will return 
+**NOTE**: BlueSCSI only transfers as many entries as are actually present. You should request the file count first, then size your receive buffer to match that number of entries.
 
 Example CDB:
 ```
@@ -119,7 +120,7 @@ Transfers a file from the `ToolBoxSharedDir` (Default `/shared`) to the Host com
 
 `CDB[1]` contains the index of the file to transfer.
 
-`CDB[2..5]` contains the offset of the file in 4096 byte blocks.
+`CDB[2..5]` contains the offset in the file in 4096 byte blocks. Big endian.
 
 Example CDB:
 ```
@@ -131,7 +132,9 @@ Example response (This is some text in a test file):
 00000000  74:65:73:74:66:69:6c:65:0a                       'testfile.'
 ```
 
-**NOTE**: When offset is `0` the file is opened. When the last block is read it is closed.
+**NOTE**: When offset is `0` the file is opened. When the last block is read it is closed. You must always start a transfer by requesting offset `0`, and close the transfer by requesting the final block number.
+
+**NOTE**: When the final block of the file is smaller than 4096 bytes, the transfer will only be as many bytes as remain in the file. You must retrieve the file size with BLUESCSI_TOOLBOX_LIST_FILES first, calculate the number of blocks to transfer, and for the final block size your receive buffer to match the size of the final block (file size modulo 4096).
 
 ### BLUESCSI_TOOLBOX_TOGGLE_DEBUG `0xD6`
 
@@ -166,21 +169,23 @@ The file name is 33 char name sent in the SCSI data, null terminated. The name s
 
 If the file is not able to be created a `CHECK_CONDITION` `ILLEGAL_REQUEST` is set as the sense.
 
-Example CDB (disable debug):
+Example CDB (create a file named `newfile.txt`):
 ```
 D3:00:00:00:00:00:00:00:00:00
-newfile.txt\0 # File name In SCSI Data.
+newfile.txt\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0 # File name In SCSI Data, padded to 33 bytes.
 ```
 
 ### BLUESCSI_TOOLBOX_SEND_FILE_10 `0xD4`
 
 Receive data from the host in blocks of 512 bytes.
 
-`CDB[1..2]` - Number of bytes sent in this request.
+`CDB[1..2]` - Number of bytes sent in this request. Big endian. Minimum 1, maximum 512.
 
-`CDB[3..5]` - Offset in the file for these bytes.
+`CDB[3..5]` - Block number in the file for these bytes. Big endian.
 
 If the file has a write error sense will be set as `CHECK_CONDITION` `ILLEGAL_REQUEST`. You may try to resend the block or fail and call `BLUESCSI_TOOLBOX_SEND_FILE_END`
+
+**NOTE**: The number of bytes sent should be 512 in all but the final block of the file.
 
 ### BLUESCSI_TOOLBOX_SEND_FILE_END `0xD5`
 
