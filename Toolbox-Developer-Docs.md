@@ -276,7 +276,21 @@ These APIs are not currently considered part of the major version of the API and
 
 ### BLUESCSI_TOOLBOX_LIST_DEVICES `0xD9`
 
-Responds with 8 bytes, Each bytes index corresponds to an image or device type this BlueSCSI is currently emulating.
+Responds with 8 bytes. Each bytes index corresponds to an ID on the SCSI bus. The BlueSCSI device responding to the command will set the value for each device ID it emulates to the `S2S_CFG_TYPE` corresponding to the device type, and fill `0xFF` for the device IDs it is not emulating.
+
+The values possible for each byte are:
+
+| S2S_CFG_TYPE | Description                    |
+|--------------|--------------------------------|
+| 0x00         | Fixed disk                     |
+| 0x01         | Removable disk                 |
+| 0x02         | Optical disc                   |
+| 0x03         | Floppy disk                    |
+| 0x04         | Magneto-optical disk           |
+| 0x05         | Sequential access media (tape) |
+| 0x06         | Network interface (DaynaPORT)  |
+| 0x07         | ZIP100 disk                    |
+| 0xFF         | No device                      |
 
 **NOTE**: Currently, an unstable API and should not be relied on, will change in future versions.
 
@@ -289,6 +303,8 @@ Example Response:
 ```
 00000000  ff:00:ff:02:06:07:00:ff                          '........'
 ```
+
+This response indicates that the BlueSCSI responding is emulating a fixed disk at ID 1, an optical disc at ID 3, a DaynaPORT device at ID 4, a ZIP100 at ID 5, another fixed disk at ID 6, and will not respond on IDs 0, 2, and 7.
 
 ## Source
 
