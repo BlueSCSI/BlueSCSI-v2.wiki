@@ -18,6 +18,8 @@ Flash the Beta uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/releases/
   - Note: you must use the 68-pin connector to get 20MB/sec negotiation
 * Symbios 22801 PCI (WinXP, Pico2)
   - 12MB/sec Read, 4MB/sec Write
+* Symbios 22801 PCI (Solaris 8 Sparc, Pico2)
+  - 14MB/sec Read, 5.7MB/s Write
 * SGI O2 via 50p CDROM connector (IRIX 6.5.30, Pico2)
   - 16MB/sec Read, 8MB/sec Write
 
