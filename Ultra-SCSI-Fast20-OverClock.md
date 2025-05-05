@@ -10,6 +10,8 @@ Flash the Beta uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/releases/
 
 * Adaptec 2940W PCI (Mac, Pico1)
   - 16MB/sec Read, 10MB/sec Write
+* Adaptec 2940W PCI (Win98 SE, Pico2)
+  - 14.4MB/sec Read, 8.9MB/sec Write
 * Adaptec 2940UW PCI (Win7 32, Pico1)
   - 9.5MB/sec Read, 5.35MB/sec Write
   - Note: you must use the 68-pin connector to get 20MB/sec negotiation
