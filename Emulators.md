@@ -1,4 +1,4 @@
-# Macintosh Emulators
+## Macintosh Emulators
 
 Macintosh emulators are a convenient way to run a vintage Mac OS on your modern system. However, the disk images created by these emulators are often not designed for real Macs and do not emulate SCSI. Therefore, they may not contain the SCSI driver partition that real Macs require and won’t be of any use on a BlueSCSI.
 
@@ -6,19 +6,19 @@ Thankfully, there is an easy solution that lets you use a BlueSCSI compatible di
 
 Refer to the list of emulators below for specific compatibility information.
 
-## Infinite Mac
+### Infinite Mac
 
 [Infinite Mac](https://infinitemac.org/) is an emulator that runs in your browser and backed by Mini vMac, Basilisk, and Sheepshaver (depending on your choice of OS). You can import or export files as well as use BlueSCSI disk images.
 
 A video tutorial of how to use it: <https://www.youtube.com/watch?v=2KCb7tuE9Io>
 
-## Mini vMac
+### Mini vMac
 
 Best for System 6 and early System 7.
 
 You must use a patched version of Mini vMac that will allow mounting of BlueSCSI images. It can be found here <https://github.com/erichelgeson/minivmac/releases/>
 
-## Basilisk II / Sheep Shaver
+### Basilisk II / Sheep Shaver
 
 Best for System 7.5+ through 9.
 
@@ -28,10 +28,16 @@ You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.
 
 Those images will include the SCSI driver partition needed for real Macintosh systems, but will also work fine in these emulators.
 
-## PCE / MAME
+### PCE / MAME
 
 These emulators DO emulate SCSI! You can use images created from these emulators with the BlueSCSI and vice versa without issue.
 
 ## Fixing a disk to work with BlueSCSI
 
 If you just spent hours making a disk image and your BlueSCSI says it's Not a Valid Macintosh disk - fret not. Drag it on top of [Disk Jockey](https://diskjockey.onegeekarmy.eu/) to convert it to a 'drive' image. 
+
+## Amiga
+
+### WinUAE
+
+WinUAE is able to load images and create them - <https://www.winuae.net/>
