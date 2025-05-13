@@ -12,4 +12,5 @@ There have been a large number of SCSI cards made in 8/16-bit ISA, PCI, PCI-X (6
 
 * This card uses an NEC chip for SCSI, and has a floppy controller built-in. Unique to this card is the floppy controller can be configured as a secondary, allowing you to maintain any onboard floppy controllers or, with a second DTC3X80 card, use up to 4 floppy drives or floppy based tape drives. The drivers here are for DOS, Windows 3.1, Netware 4 and older, and SCO Unix for PCs only. 
 
-* __CAUTION__: In testing, this card would cause a system freeze on a Pentium/Socket 7 motherboard running AMIBios but worked just fine on a 486 motherboard. 
+> [!WARNING]
+> In testing, this card would cause a system freeze on a Pentium/Socket 7 motherboard running AMIBios but worked just fine on a 486 motherboard. 
