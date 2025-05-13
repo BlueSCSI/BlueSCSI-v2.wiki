@@ -3,16 +3,16 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 # Platforms
 
 * [Classic Macintosh](#Classic-Macintosh)
-* [Amiga](#Amiga)
-* [Atari](#Atari)
+* [Amiga](#amiga)
+* [Atari](#atari)
 * [DOS](#dos)
 * [Windows](#windows)
-* [IRIX](#IRIX)
+* [IRIX](#irix)
 
 ## In Progress
 
-* [Web](#Web)
-* [NeXT](#NeXT)
+* [Web](#web)
+* [NeXT](#next)
 * BeOS
 
 # Classic Macintosh
@@ -50,7 +50,7 @@ Allows you to quickly configure the WiFi interface from the Mac OS when using a 
 
 Supports CD changer, and SD file transfer.
 
-<https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga/files/15381295/BlueSCSI-toolbox-Amiga_v1.2b.zip>
+<https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga/releases/tag/v1.2c>
 
 via @paulroberthill
 
