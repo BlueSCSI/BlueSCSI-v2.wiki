@@ -1,13 +1,12 @@
 <a name="top">Below is a list of validated BlueSCSI images. They will work on BlueSCSI v2 or v1. </a>
-|Systems Quick Jump|
-|:----------------:|
-|[Macintosh](#Macintosh)|
-|[Apple IIe PDS card](#AppleII)|
-|[Apple IIgs](#IIGS)|
-|[PC Compatible](#PC)|
-|[Sharp X68000](X68000)|
-|[A/UX](#AUX)|
-|[DIY Disk Images](#Custom)|
+
+* [Macintosh](#Macintosh)
+* [Apple IIe PDS card](#AppleII)
+* [Apple IIgs](#IIGS)
+* [PC Compatible](#PC)
+* [Sharp X68000](X68000)
+* [A/UX](#AUX)
+* [DIY Disk Images](#Custom)
 
 ## <a name="Macintosh"> Macintosh </a>
 
@@ -46,24 +45,29 @@ Bootable System folder is 7.6
   - [https://macintoshgarden.org/apps/mac-os-922-universal](https://macintoshgarden.org/apps/mac-os-922-universal)
 
 [Back to Top](#top)
+
 ## Other Systems
+
 ### <a name="AppleII"> Apple IIe (PDS Card for Macintosh) </a>
 
 #### Total Replay, Instant Replay, and ProDOS 5
 * [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/gsokHTRC](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/gsokHTRC)
 
 [Back to Top](#top)
+
 ### <a name="IIGS"> Apple IIGS </a>
 
 #### GS/OS 6.0.1 and 6.0.4
 * [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/o8ZCwDwL](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg/folder/o8ZCwDwL)
 
 [Back to Top](#top)
+
 ### <a name="PC"> PC Compatible </a>
 * [512MB Image](https://1drv.ms/u/c/e8373c602844ee6e/EW7uRChgPDcggOit8gEAAAABibFFf5e-oPtZIv3Si6WbuA?e=CrI8L5)
 * [2GB Image](https://1drv.ms/u/c/e8373c602844ee6e/EW7uRChgPDcggOiu8gEAAAABLgRWqowiMrtLu2kpDp-zoA?e=N7XDdy)
 
 These images are preloaded with:
+
 * DOS 6.2.2
 * Windows for Workgroups 3.11
 * Open source CDROM/Mouse drivers
@@ -106,7 +110,7 @@ The following instructions demonstrates the process using [dd](https://ss64.com/
    * The output file from the command is "example.hda". This can be changed in the `of=example.hda` field.
 3. Place the new blank disk image in the root directory of your SD card.
 
-For windows, use [this](http://www.chrysocome.net/dd). No need to install, navigate to the folder and execute command in CMD. Your total disk size would be bs*count.
+For windows, use [this](http://www.chrysocome.net/dd). No need to install, navigate to the folder and execute command in CMD. Your total disk size would be `bs` multiplied by `count`.
 
 #### Format HFS for Macs
 
