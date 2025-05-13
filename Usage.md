@@ -14,6 +14,7 @@ The naming convention is as follows (file name max 64 characters). Note you may 
 `HDxy_512.hda`, `CDxy_2048.iso`
 
 Image Type (required):
+
 * `HD` - Hard Disk
 * `CD` - Optical
 * `FD` - Floppy
