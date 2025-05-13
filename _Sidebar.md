@@ -26,5 +26,6 @@
 * Developers
   * [Developer Notes](Developers-(Advanced))
   * [bluescsi.ini](bluescsi.ini)
+  * [Toolbox Developer Docs](Toolbox-Developer-Docs)
 * Hardware
   * [Hardware](Hardware)
