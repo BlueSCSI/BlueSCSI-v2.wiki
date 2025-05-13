@@ -24,15 +24,15 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 ### Working with caveats
 
 #### Plus
-  - Requires some special configuration. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
-  - The Plus does not have an internal 50 pin SCSI bus. DB25 only. There is a mod called the [Clipper Plus](https://jcm-1.com/product/clipper-plus/) which can add an internal 50 pin connector.
-  - The Mac Plus does not provide term power. You will have to provide power via USB or do the [diode mod](https://tinkerdifferent.com/resources/mac-plus-scsi-term-power-mod.123/).
-  - SCSI upgrade cards for the Macintosh 128K and 512K, like the Dove MacSnap, use Macintosh Plus ROMs and will work with the appropriate Mac Plus `.ini` configuration file
-  - Debug is currently not supported when using `System=MacPlus`
+* Requires some special configuration. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download a special `.ini` configuration file, place it in the root of your SD card.
+* The Plus does not have an internal 50 pin SCSI bus. DB25 only. There is a mod called the [Clipper Plus](https://jcm-1.com/product/clipper-plus/) which can add an internal 50 pin connector.
+* The Mac Plus does not provide term power. You will have to provide power via USB or do the [diode mod](https://tinkerdifferent.com/resources/mac-plus-scsi-term-power-mod.123/).
+* SCSI upgrade cards for the Macintosh 128K and 512K, like the Dove MacSnap, use Macintosh Plus ROMs and will work with the appropriate Mac Plus `.ini` configuration file
+* Debug is currently not supported when using `System=MacPlus`
 
 #### Portable
-  - Requires configuration file. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download an `.ini` configuration file, place it in the root of your SD card.
-  - Requires a 34 pin adapter.
+* Requires configuration file. Go to <https://ini.bluescsi.com> and click `Mac Plus` to download an `.ini` configuration file, place it in the root of your SD card.
+* Requires a 34 pin adapter.
 
 #### IIsi
 
@@ -40,7 +40,7 @@ The IIsi does not provide `TERM POWER`. It must be powered via the Berg connecto
 
 From the IIsi service manual:
 
-    "The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
+> "The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
 
 #### Apple Network Server (ANS)
 
@@ -136,6 +136,7 @@ Name of the file with image - ```HD60_C2203.hpi``` .
 * Compaq Alphaserver DS10, tested OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
 
 Use 512K sectors. Example for DEC-like CD-ROM emulation, which may be necessary on VAXen:
+
 ```ini
 [SCSI6]
 Type=2 # CD
@@ -197,6 +198,7 @@ The following table has the values for all the standard Sun disk configurations 
 #### CD-ROMs
 
 512 byte sectors need to be used, otherwise you may encounter ```data transfer overrun``` errors. Both the OpenBoot prompt (device `cdrom`) and Solaris expect the drive at SCSI ID 6 per default. Example config for Sun-like CD-ROM emulation, not necessary but fun:
+
 ```ini
 [SCSI6]
 Type=2 # CD
