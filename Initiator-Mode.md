@@ -31,22 +31,22 @@ InitiatorMode=1
 4. Install a jumper on the standalone `Initiator` jumper near a screw hole toward the middle of the board (by C21, C15)
 5. Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
 6. Remember termination considerations, both ends of the bus need to be terminated
-    * Some Target devices can terminate the bus, but require Termination Power to do so
-    * BlueSCSI can send power to the Termination Power line with the `Back Feed` jumper set, when powered via the floppy power connector or USB-C (2023.09a only).  2023.10a can be powered via MicroUSB on the Pico stick.
-    * BlueSCSI has a built-in terminator that can terminate one side of the bus, set `TRM_ON` by the SCSI connector
+  * Some Target devices can terminate the bus, but require Termination Power to do so
+  * BlueSCSI can send power to the Termination Power line with the `Back Feed` jumper set, when powered via the floppy power connector or USB-C (2023.09a only).  2023.10a can be powered via MicroUSB on the Pico stick.
+  * BlueSCSI has a built-in terminator that can terminate one side of the bus, set `TRM_ON` by the SCSI connector
 7. Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this, as they usually also include a floppy power connector)
 8. Apply Power to BlueSCSI
-    * Power can be via USB, SCSI Bus (if target device supplies TERM Power), or the Berg(floppy type) connector on the BlueSCSI
-    * BlueSCSI will now scan the bus for Targets
-    * During Target scan, the Pico stick LED will blink regularly
-    * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
-    * You can connect a USB cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
+  * Power can be via USB, SCSI Bus (if target device supplies TERM Power), or the Berg(floppy type) connector on the BlueSCSI
+  * BlueSCSI will now scan the bus for Targets
+  * During Target scan, the Pico stick LED will blink regularly
+  * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
+  * You can connect a USB cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
 9. When a Target device is discovered by BlueSCSI, the drive image process starts
-    * The Pico stick LED will blink more rapidly during data copy
-    * Testing has achieved up to 3 megabytes per second of transfer speed during data copy, but this will vary substantially per Target device
+  * The Pico stick LED will blink more rapidly during data copy
+  * Testing has achieved up to 3 megabytes per second of transfer speed during data copy, but this will vary substantially per Target device
 10. After data copy is complete, the Pico onboard LED will blink slowly again and continue scanning the bus until power is removed
 11. Assuming there is only one Target device on the bus (multiple are supported), after the fast blinking stops and slow blinking is seen again power can be removed at any time
-    * If you have several Targets, it's best to wait for at least 30 seconds of slow blinking before removing power from everything to ensure that BlueSCSI has started and completed the copy process across all Targets
+  * If you have several Targets, it's best to wait for at least 30 seconds of slow blinking before removing power from everything to ensure that BlueSCSI has started and completed the copy process across all Targets
 
 ### After The Copy
 
