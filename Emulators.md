@@ -1,3 +1,8 @@
+This page contains a list of software emulators for various vintage systems that are known to work with images used in BlueSCSI.
+
+* [Macintosh](#macintosh-emulators)
+* [Amiga](#amiga)
+
 ## Macintosh Emulators
 
 Macintosh emulators are a convenient way to run a vintage Mac OS on your modern system. However, the disk images created by these emulators are often not designed for real Macs and do not emulate SCSI. Therefore, they may not contain the SCSI driver partition that real Macs require and won’t be of any use on a BlueSCSI.
@@ -24,7 +29,7 @@ Best for System 7.5+ through 9.
 
 These emulators don’t emulate SCSI, but they can use a BlueSCSI image that was created outside of the emulator.
 
-You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.eu/) _(choose "BlueSCSI" or "RaSCSI" under the "use with" section)_ or use one of the **pre-made** blanks on the [[BlueSCSI Images]] page for this to work properly.
+You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.eu/) _(choose "BlueSCSI" or "PiSCSI" under the "use with" section)_ or use one of the **pre-made** blanks on the [BlueSCSI Images](BlueSCSI-Images) page for this to work properly.
 
 Those images will include the SCSI driver partition needed for real Macintosh systems, but will also work fine in these emulators.
 
