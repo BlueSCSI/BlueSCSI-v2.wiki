@@ -28,9 +28,11 @@ Features Added:
 * USB-C power port onboard
 
 Features Removed:
+
 * Option Switch Jumpers (these have been basically unused)
 
 Design Decisions:
+
 * The termination switch chip was discontinued, changed to using LVTH245 plus a discrete mosfet switch.  LVTH handles 8 lines of termination and the mosfet handles the last one (SCSI uses two banks of 9 signals, and most chips these days only do 8 or 16 bits at a time).
 
 ## 2023.03a
