@@ -60,20 +60,22 @@ If you've worked with PCs before, then you're aware that each card needs its own
 
 IRQ List|DMA List
 --------|--------
-5, 9, 10, 11|2, 3
+9, 10, 11|3, 4, 5, 6, 7
 
-NOTE: The following table of IRQs should _**never**_ be used, as they're typically used for the following:
 
-IRQ Number|Used by
-----------|-------
-3|COM/Serial Ports 2 & 4
-4|COM/Serial Ports 1 & 3
-7|Parallel Port (Especially ECP and EPP modes)
-12|PS/2 Mouse port
-14|Primary IDE Channel
-15|Secondary IDE Channel
+NOTE: The following table of IRQs/DMAs should _**never**_ be used and what device they're typically used for:
 
-SCSI cards _cannot_ share IRQs with these devices. Of course, if the device in the list is not present or disabled, then that IRQ will be safe to use, but these are typical ports/devices on many 486, and especially Pentium Socket 5/7 motherboards, so it's best to just avoid them as a rule of thumb.
+IRQ Number|Used by|DMA Number|Used by
+----------|-------|----------|-------
+3|COM/Serial Ports 2 & 4|0|Sound cards typically
+4|COM/Serial Ports 1 & 3|1|Sound cards typically
+5|Sound cards typically|2|Floppy disk controllers
+7|Parallel Port (Especially ECP and EPP modes)||
+12|PS/2 Mouse port||
+14|Primary IDE Channel||
+15|Secondary IDE Channel||
+
+SCSI cards _cannot_ share IRQs with these devices. Of course, if the device in the list is not present or disabled, then that IRQ/DMA will be safe to use, but these are typical ports/devices on many 486, and especially Pentium Socket 5/7 motherboards. Unless you're certain, it's best to just avoid them as a rule of thumb.
 
 [Back to Top](#top)
 
