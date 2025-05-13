@@ -28,7 +28,7 @@ Premade images are handy to just drop onto your SD card and go. Use [one of thes
 
 Bootable System folder is 7.6
 
-* https://macintoshgarden.org/apps/apple-legacy-software-recovery-cd (#1)
+* <https://macintoshgarden.org/apps/apple-legacy-software-recovery-cd> (#1)
   - Contains installers from System 6 through Mac OS 8.1 and various Apple software and tools
 
 #### Mac OS CD Installers
