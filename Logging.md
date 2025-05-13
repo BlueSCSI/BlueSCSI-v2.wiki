@@ -25,6 +25,7 @@ SD Name: SD16G, MID: 0x27, OID: 0x50 0x48
 ```
 
 If you cannot find the file:
+
 * This implies that the Pico cannot find the SD card. Check your SD card is working. Even if it seems to work, it's suggested you also try to format your SD card with the [SD Memory Card Formatter tool](https://www.sdcard.org/downloads/formatter/) with the **"Overwrite format"** option selected.
 * If it still fails, you should also confirm all the solder joints/tracks between the SD card socket and the Pico board are fine and no shorts exist. You can find interactive BOMs under [[Hardware]] for each BlueSCSI variant, which will allow you to trace the tracks on the PCB to other components.
 
@@ -96,8 +97,9 @@ This is due to the image size not being a multiple of the number of heads (max 2
 Most of the time this is usually not an issue. Some devices like sequencers or really early SCSI/SASI/ACSI systems may have issues. See [[Compatibility]] your specific host system.
 
 Notes:
-- The original LBA specification usually limits the maximum drive size to 8.4GB (8422686720 bytes). BlueSCSI supports the LBA48 extension for larger drive sizes, but this relies on the attached host supporting LBA48.
-- Advanced users could define the number of sectors and heads specifically to get a different multiple in the [[bluescsi.ini]] file. This is not normally required should be left unset where possible.
+
+* The original LBA specification usually limits the maximum drive size to 8.4GB (8422686720 bytes). BlueSCSI supports the LBA48 extension for larger drive sizes, but this relies on the attached host supporting LBA48.
+* Advanced users could define the number of sectors and heads specifically to get a different multiple in the [[bluescsi.ini]] file. This is not normally required should be left unset where possible.
 
 ### WARNING: file /HDn-xxx.hda is fragmented
 
@@ -105,7 +107,9 @@ The disk image file isn't in one continuous section on the SD card. This can aff
 
 ### SDIO card reports write CRC error
 
-This usually means the SD card is faulty. The full entry will give more details, include which sector failed, etc.
+First update to the latest firmware as it resolves almost all SDIO CRC issues.
+
+This can mean the SD card is faulty. The full entry will give more details, include which sector failed, etc.
 
 Example:
 
@@ -125,6 +129,7 @@ Some systems don't support parity on the SCSI bus. For these systems, you need t
 If your system does support parity, you may have a connection issue. Check your SCSI cables and connectors for damage or try a new cable. You can also check the soldering on the BlueSCSI relating to the data pins for the SCSI bus. Remember to also check the host SCSI connections/boards if you're restoring an old machine as well (eg: corrosion or bad joints).
 
 For reference, the data/parity specific pins are:
+
 * 50 pin (Desktop):
   * Pins 2, 4, 6, 8, 10, 12, 14, 16, 18.
 * 25 pin (External):
