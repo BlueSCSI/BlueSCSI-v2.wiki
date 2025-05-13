@@ -1,4 +1,4 @@
-Hard Disk image files are placed in the root directory of a `exFAT` (preferred, allows larger drive images) or `FAT32` formatted SD card . Use a premade or blank disk below. You can have up to 7 image files on one BlueSCSI.
+Hard Disk image files are placed in the root directory of a `exFAT` (preferred, allows larger drive images) or `FAT32` formatted SD card. Use a premade or blank disk below. You can have up to 7 image files on one BlueSCSI.
 
 > [!NOTE]
 > BlueSCSI images are also compatible with the [PiSCSI](https://piscsi.com) and other [[Emulators]].
