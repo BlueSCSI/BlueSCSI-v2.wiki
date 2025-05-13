@@ -5,7 +5,7 @@ Hard Disk image files are placed in the root directory of a `exFAT` (preferred, 
 
 ### Premade BlueSCSI Images
 
-You can find a list of premade, blanks, and more under the [[BlueSCSI Images]] page.
+You can find a list of premade, blanks, and more under the [BlueSCSI Images](BlueSCSI-Images) page.
 
 ### Image Files
 
