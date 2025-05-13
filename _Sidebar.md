@@ -9,7 +9,7 @@
     * [DOS SCSI Drivers](DOS-SCSI-Drivers)
   * [Images](BlueSCSI-Images)
   * [Emulators](Emulators)
-  * [**Troubleshooting**](Troubleshooting)
+  * [Troubleshooting](Troubleshooting)
   * [Updating Firmware](Updating-Firmware)
   * [Accessories](Accessories)
   * [Performance](Performance)
