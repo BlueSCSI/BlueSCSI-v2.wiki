@@ -38,4 +38,4 @@ Printables collection of many community built cases: <https://www.printables.com
 
 ## Noise Maker
 
-[Beleths Drum](https://tinkerdifferent.com/threads/smc-presents-beleths-drum-bluescsi-hdd-sound-emulator.1124/)
+* [Beleths Drum](https://tinkerdifferent.com/threads/smc-presents-beleths-drum-bluescsi-hdd-sound-emulator.1124/)
