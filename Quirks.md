@@ -1,6 +1,6 @@
 Quirks is a setting that allows BlueSCSI to emulate differences vendors may have that may be required for different vintage machines.
 
-This can be set per-device in the [[bluescsi.ini]] file.
+This can be set per-device in the [bluescsi.ini](bluescsi.ini) file.
 
 Note: Quirks only changes SCSI behaviors, not any format of images.
 
