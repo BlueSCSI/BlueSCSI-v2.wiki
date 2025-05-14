@@ -35,7 +35,8 @@ Multiple images can be cycled automatically when a removable drive is ejected (C
 
 Create a folder on the SD card named `CDX` where `X` is the SCSI ID you wish to use and `CD` is the type (eg: `CD3`, `ZP2`) . Then copy in any number of images files into the folder. The images are cycled in alphabetical order.
 
-Other examples: 
+Other examples:
+
 * Tapes on ID 1: `TP1`
 * Floppy Disks on ID 2: `FD2`
 * etc...
