@@ -271,6 +271,8 @@ HeadsPerCylinder=1
 * [MacroSystem Evolution 2000](https://amiga.resource.cx/exp/evolution2000) card for the Amiga 2000  
 Works out of the box! :))
 
+* DataFlyer Plus (Revision 2.3) SCSI
+
 ## Commodore 8-bit
 
 ### Working
