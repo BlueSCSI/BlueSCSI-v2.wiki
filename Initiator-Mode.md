@@ -97,3 +97,4 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Insite I325VM Floptical (tested with 1.44MB floppy)
 * Seagate ST-1480N
 * Seagate ST-12550N
+* Bernoulli 150 External
