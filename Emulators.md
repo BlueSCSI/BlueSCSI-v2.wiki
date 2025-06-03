@@ -15,9 +15,8 @@ Refer to the list of emulators below for specific compatibility information.
 
 [Infinite Mac](https://infinitemac.org/) is an emulator that runs in your browser and backed by Mini vMac, Basilisk, and Sheepshaver (depending on your choice of OS). You can import or export files as well as use BlueSCSI disk images.
 
-Quick 3min overview: <https://www.youtube.com/watch?v=caHsAaqq024>
-
-A video tutorial of how to use it by Ron: <https://www.youtube.com/watch?v=2KCb7tuE9Io>
+* Quick 3min overview: <https://www.youtube.com/watch?v=caHsAaqq024>
+* A video tutorial of how to use it by Ron: <https://www.youtube.com/watch?v=2KCb7tuE9Io>
 
 ### Mini vMac
 
