@@ -444,6 +444,8 @@ System="X68000-SASI"
 > [!NOTE] 
 > You may need to mount the drive on ID 3.
 
+To get the X68000's HD BUSY LED to be controlled by the BlueSCSI, connect the centre (+) terminal of the BlueSCSI LED header to pin 34 of the SASI cable.  This is typically (but not always) a red wire, at the centre end of the run of 9 wires.  See [here](https://gamesx.com/wiki/lib/exe/detail.php?id=x68000%3Adon_t_have_a_sasi_scsi_cable&media=x68000:x68000_20pin_to_50pin_sasi_cable_diagram.jpg) for pinout.
+
 ## Arcade 
 
 ### Working
