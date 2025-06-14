@@ -23,8 +23,13 @@ which leads you to this page.
 Modern MacOS has extended attributes on files which can not be copied to FAT/exFAT file systems and cause fragmentation when attempting to copy. Here are a few work rounds:
 
 
-* Copy the file without extended attributes
-  - `cp -X MyFileName.hda /Volumes/MySDCard/`
+* Copy the file without extended attributes and force a sync:
+
+```bash
+sync -f /Volumes/MySDCard
+cp -X MyFileName.hda /Volumes/MySDCard/
+sync -f /Volumes/MySDCard
+```
 
 or
 
