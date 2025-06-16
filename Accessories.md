@@ -11,6 +11,7 @@ Printables collection of many community built cases: <https://www.printables.com
 * [Amiga 2000 Brackets for BlueSCSI V2 by RobSmithDev](https://www.thingiverse.com/thing:6366822)
 * [BlueSCSI v2 Drive Sled by branchus](https://www.thingiverse.com/thing:6367789)
 * [BlueSCSI v2 for 2023.10a board revision](https://www.printables.com/model/661675-desktop-bluescsi-v2-mount-for-board-revision-20231)
+* [ISA/PCI card slot mount by NolanGilmore_3355072](https://www.printables.com/model/1329072-bluescsi-v2-isa-style-mounting-bracket-for-vintage)
 
 ## DB25
 
