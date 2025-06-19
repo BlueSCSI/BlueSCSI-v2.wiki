@@ -305,8 +305,12 @@ System="NeXT"
 * Cumana 16/32bit SCSI II
 * Morley 16bit uncached
 * Morley 16bit cached
+* Oak Solutions
+* A680 motherboard
 
 Ensure `SCSIFSBuffers` is configured to 0 for Morley cards, or they throw all sorts of errors (not BlueSCSI specific).
+
+For CDROM access, the standard Acorn CDFSSoftSCSI driver (as per AKA35) doesn't work - you must softload the CDFSSoftSCSI2 / CDFSSoftPower module.
 
 ## Samplers
 
