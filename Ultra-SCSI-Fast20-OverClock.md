@@ -35,6 +35,6 @@ Flash the Beta uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/releases/
 
 ```ini
 [SCSI]
-SpeedGrade="TurboA"
+SpeedGrade="TurboMax"
 MaxSyncSpeed=20
 ```
