@@ -209,7 +209,8 @@ These issues were resolved in Desktop 50 Pin 2023.09a (and later), and PowerBook
 ![PB_2022_11b_SleepRework](https://github.com/BlueSCSI/BlueSCSI-v2/assets/3105206/85aefc2a-502a-4398-babb-0a3e63c93d84)
 
 
-
+*** GPIO Constraints
+Due to GPIO pin constraints, on a prototype the SCSI signal pins had the behavior whereby asserting RST will also assert SEL. Testing on a wide range of systems was successful with the prototype, and we moved forward with it as a final design. This design decision will only cause compatibility issues in a very small number of systems.
 
 
 
