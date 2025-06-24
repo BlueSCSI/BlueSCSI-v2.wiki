@@ -24,6 +24,8 @@ Features Added:
 
 * Initiator Mode
 * I2C connectivity
+  - Note: By adding both Initiator and I2C to the Pico it introduced an edge case incompatibility with three known systems. 
+  - See: [2023.09a GPIO Constraints](#202309a-gpio-constraints)
 * Dual SD Slots, one Micro and one Full Size (Use only one at a time)
 * USB-C power port onboard
 
@@ -209,8 +211,18 @@ These issues were resolved in Desktop 50 Pin 2023.09a (and later), and PowerBook
 ![PB_2022_11b_SleepRework](https://github.com/BlueSCSI/BlueSCSI-v2/assets/3105206/85aefc2a-502a-4398-babb-0a3e63c93d84)
 
 
-### GPIO Constraints
-Due to GPIO pin constraints, on a prototype the SCSI signal pins had the behavior whereby asserting RST will also assert SEL. Testing on a wide range of systems was successful with the prototype, and we moved forward with it as a final design. This design decision will only cause compatibility issues in a very small number of systems.
+### 2023.09a GPIO Constraints
 
+When adding I2C and Initiator Mode - two features not seen together on other Pico based SCSI devices - due to GPIO pin constraints the SCSI signal pins have the behavior whereby asserting RST will also assert SEL. Testing on a wide range of systems was successful with this design and we moved forward with it. 
+
+This design decision will only cause compatibility issues in a very small number of systems. Known systems are: AS/400, CISC 9404-F10, and VaxStation 2000.
+
+#### Work around
+
+Use an earlier version than 2023.09a, any DB25, or PowerBook model. They do not have Initiator and I2C.
+
+Modify your 2023.09a as described here <https://github.com/BlueSCSI/BlueSCSI-v2/discussions/253>
+
+This constraint will be addressed in the next version of BlueSCSI.
 
 
