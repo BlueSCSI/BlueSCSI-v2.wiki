@@ -186,6 +186,20 @@ Design Decisions:
 
 * Using Raspberry Pi Pico instead of embedding the RP2040
 
+# Using Raspberry Pi Pico instead of embedding the RP2040
+
+We've chosen to use the Raspberry Pi Pico dev boards for BlueSCSI v2. This decision has allowed us to have even our first rev of the BlueSCSI v2 PCB work with a Pico 2 (RP2350) with Wi-Fi. 
+
+When BlueSCSI came out the Wi-Fi feature of the Pico was not available. We didn't have to do any board redesign when the Pico-W came out.
+
+Similarly when the Pico 2 and Pico 2-W were released we made some framework updates and were the first Pico2/RP2350 SCSI emulator.
+
+The Pico boards provide a common platform and expanding features every few years, allowing users to get a "free" upgrade when new versions are released. Quality of Pico dev boards is great.
+
+The Pi Foundation does not (currently) allow for us to directly purchase the RM2 Wi-Fi Module in a cost effective manor. Wi-Fi is a huge feature of BlueSCSI so we want to make sure all of or BlueSCSI boards have all of the features users expect.
+
+There are challenges designing around this of course such as a more limited PIN count, but we've been able to work around this effectively, with one exception on three systems.
+
 ***
 # Hardware Tweaks / Fixes
 
