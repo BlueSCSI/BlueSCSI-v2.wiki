@@ -4,11 +4,11 @@ Buttons work like the eject/inject of a CD-ROM drive and will work across any re
 
 Note: Some hosts after eject is pressed will try to re-insert the disk. To disable this and only rely solely on button presses set `ReinsertCDOnInquiry=false` and `ReinsertAfterEject=false` in the `bluescsi.ini` file.
 
-Buttons are assigned automatically to removable devices. For example if you have folder `CD3` and `FD4` button 1 will be assigned to CD3 and button 2 will be assigned to FD4. These will be logged to log.txt as well.
+Buttons are assigned automatically to removable devices. For example if you have folder `CD3` and `FD4` button `1` will be assigned to `CD3` and button `2` will be assigned to `FD4`. These will be logged to log.txt as well.
 
 #### Customize
 
-If you have more than 2 removable devices and you'd like to customize the eject order you can add this to your `bluescsi.ini` file:
+If you have more than two removable devices and you'd like to customize the eject order you can add this to your `bluescsi.ini` file:
 
 ```ini
 ; This is only required to customize the buttons, not normally needed.
