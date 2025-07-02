@@ -12,13 +12,26 @@ The simplest way to use RAW mode is to place no image files on the SD card. Upon
 
 Note there will be no log file - logs will only be available via [[USB Serial|Developers-(Advanced)#usb-serial-debug]] logging. 
 
-## Partitions
+## Automated Partition Discovery on MBR Cards
 
-Create a small FAT32/ExFAT partition at the beginning of the card. This will store the [[bluescsi.ini]] file and the log file.
+> [!WARNING] 
+> This is a work in progress and not in a release yet!
+
+> [!NOTE]
+> It is useful to create a small initial FAT32 partition of at least 16MB for configuration and log files used by BlueSCSI.
+
+BlueSCSI will automatically find the partitions configured on your drive.
+
+## Manual Partitions
+
+> [!NOTE] 
+> It is useful to create a small initial FAT32 partition of at least 16MB for configuration and log files used by BlueSCSI.
+
+Create a small FAT32/ExFAT partition at the beginning of the card. This will store the [bluescsi.ini](bluescsi.ini) file and the log file.
 
 Create partitions you wish to present as SCSI ID's on the rest of the card.
 
-Find the Partition offsets, you will need them to setup the `bluescsi.ini` file
+Find the Partition offsets, you will need them to setup the `bluescsi.ini` file. Partition offsets can be found in most disk utilities or use the automated partition discovery above.
 
 ```ini
 [SCSI2]
