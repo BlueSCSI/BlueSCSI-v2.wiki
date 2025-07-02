@@ -37,7 +37,7 @@ If you are adding your own result to this page you MUST include the SD Card bran
 | SGI O2 | IRIX | WD Purple U1 | diskperf | 9.52 MB/s | 6.89 MB/s | External SCSI-2 |  N | Pico1 |
 | NeXTstation | NeXT | PNY Elite-X U3 | Drive Performance | 2.29 MB/s | 1.11 MB/s | Internal 50-pin (bus limited to 5MB) |  N | Pico1 |
 | PS/2 8556 | FAT16B | Sandisk Extreme Pro 64 GB UHS-3 | Norton System Info 6.0 | 2.8 MB/s | - | Internal (5Mb/s) |  N | Pico1 |
-| PS/2 9556 | FAT16B | Sandisk Ultra 128 GB UHS-1 | System Speed Test v4.70 | 2.4/3.8 MB/s(linear/buffered)| - | SCSI-1 Internal (5Mb/s) |  N | Pico1 |
+| PS/2 9556 | FAT16B | Sandisk Extreme Pro 128 GB UHS-I Class 10 U3 V30 | System Speed Test v4.70 | 2.4/3.8 MB/s(linear/buffered)| - | SCSI-1 Internal (5Mb/s) |  N | Pico1 |
 | HP B132L | exFAT | Samsung Pro Endurance 128 GB | hdparm | 8.57MB/s |-| External 50-pin (synchronous 10MB/s) ,Linux| N | Pico1 |
 
 <sup>1</sup> This PowerBook is badged 140 on the display but SCSI Director reports it as a 170.
