@@ -318,7 +318,7 @@ For CDROM access, the standard Acorn CDFSSoftSCSI driver (as per AKA35) doesn't 
 
 * Torch Triple X (Caretaker1.3 - assumed 1.2 should also work)
 
-Set 'Quirks' to 'OMTI'. Boot image must be HD00 otherwise Caretaker complains and halts.
+Set 'Quirks' to 'OMTI'. Boot image must be HD00.hda otherwise Caretaker complains and halts as it expects to boot from SCSI 0, LUN 0.
 
 ## Samplers
 
