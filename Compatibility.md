@@ -312,6 +312,14 @@ Ensure `SCSIFSBuffers` is configured to 0 for Morley cards, or they throw all so
 
 For CDROM access, the standard Acorn CDFSSoftSCSI driver (as per AKA35) doesn't work - you must softload the CDFSSoftSCSI2 / CDFSSoftPower module.
 
+## Torch
+
+### Working 
+
+* Torch Triple X (Caretaker1.3 - assumed 1.2 should also work)
+
+Set 'Quirks' to 'OMTI'. Boot image must be HD00 otherwise Caretaker complains and halts.
+
 ## Samplers
 
 ### Working
