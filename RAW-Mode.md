@@ -8,9 +8,9 @@
 
 ## Full SD Card
 
-The simplest way to use RAW mode is to place no image files on the SD card. Upon startup the entire SD card will be presented as a Fixed Disk at SCSI ID 1 with a 512 block size.
+The simplest way to use RAW mode is to place no image files and one partition on the SD card. Upon startup the entire SD card will be presented as a Fixed Disk at SCSI ID `1` with a `512` block size.
 
-Note there will be no log file - logs will only be available via [[USB Serial|Developers-(Advanced)#usb-serial-debug]] logging. 
+In this mode here will be no log file - logs will only be available via [[USB Serial|Developers-(Advanced)#usb-serial-debug]] logging. 
 
 ## Automated Partition Discovery on MBR Cards
 
@@ -18,16 +18,18 @@ Note there will be no log file - logs will only be available via [[USB Serial|De
 > This is a work in progress and not in a release yet!
 
 > [!NOTE]
-> It is useful to create a small initial FAT32 partition of at least 16MB for configuration and log files used by BlueSCSI.
+> It is useful to create a small initial FAT32 partition of at least 32MB for configuration and log files used by BlueSCSI.
 
 BlueSCSI will automatically find the partitions configured on your drive.
+
+If you would like to use the first partition for configuration and logs you may set `SkipFirstPartition=true` in `bluescsi.ini`.
+
+MBR is limited to 4 partitions.
 
 ## Manual Partitions
 
 > [!NOTE] 
-> It is useful to create a small initial FAT32 partition of at least 16MB for configuration and log files used by BlueSCSI.
-
-Create a small FAT32/ExFAT partition at the beginning of the card. This will store the [bluescsi.ini](bluescsi.ini) file and the log file.
+> It is useful to create a small initial FAT32 partition of at least 32MB for configuration and log files used by BlueSCSI.
 
 Create partitions you wish to present as SCSI ID's on the rest of the card.
 
@@ -35,7 +37,7 @@ Find the Partition offsets, you will need them to setup the `bluescsi.ini` file.
 
 ```ini
 [SCSI2]
-IMG0 = RAW:0x12345678:0x22345678
+IMG0 = RAW:2048:32678
 
 [SCSI4]
 Type = 2 ; CD
