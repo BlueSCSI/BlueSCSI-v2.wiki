@@ -19,6 +19,8 @@
 * Features
   * [BlueSCSI Toolbox Apps](Toolbox)
   * [Transferring Files](Transferring-Files)
+  * [USB Bridge](USB-Bridge)
+  * [USB Thumb Drive Mode](USB-Thumb-Drive-Mode)
   * [WiFi DaynaPORT](WiFi-DaynaPORT)
   * [WiFi Amiga](WiFi-Amiga)
   * [Initiator Mode](Initiator-Mode)
