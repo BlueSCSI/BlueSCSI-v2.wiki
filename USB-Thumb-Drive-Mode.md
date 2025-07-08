@@ -9,7 +9,7 @@ Plug in the BlueSCSI to a computer via USB. By default the SD card will show up 
 
 To disable this behavior such as when you wish to power the device via a computer add this to your `bluescsi.ini` file:
 
-``ini
+```ini
 [SCSI]
 EnableUSBMassStorage=false
 ```
