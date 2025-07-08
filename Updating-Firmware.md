@@ -19,7 +19,7 @@ Requires release **`v2025.07.07`** and later.
 <img src="https://user-images.githubusercontent.com/79212210/215590851-fab5f598-503d-46d5-96e9-367ead1a2051.jpg" width=50%>
 
 * The Pico will appear as a USB drive labeled "RPI-RP2". You can now release the button.
-* Copy the `.uf2` file to Pico's mounted USB drive. After the file has been copied the Pico will automatically eject and restart. If you inserted an SD card before starting the firmware update, you can verify your BlueSCIS has the new version by looking at the `log.txt` file on the SD card.
+* Copy the `.uf2` file to Pico's mounted USB drive. After the file has been copied the Pico will automatically eject and restart. If you inserted an SD card before starting the firmware update, you can verify your BlueSCSI has the new version by looking at the `log.txt` file on the SD card.
 
 * If you're still having an issue you can use the [flash_nuke.uf2](https://github.com/dwelch67/raspberrypi-pico/blob/main/flash_nuke.uf2) file to completely wipe the Pico and start over. This is usually unnecessary but easy to try if you are experiencing an odd issue.
 
