@@ -12,6 +12,8 @@ For the 2023.09a and above move the two jumpers to initiator and add this to you
 ```ini
 [SCSI]
 InitiatorMSC=true
+InitiatorMode=true
+EnableUSBMassStorage=false
 ```
 
 This mode replaces expensive and hard to find vintage SCSI bridges such as Adaptech USBXchange,USB2Xchange, Iomega, XpressSCSI, Castlewood, Microtech, and Ratoc among others.
