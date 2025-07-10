@@ -151,6 +151,7 @@ BlockSize=512
 
 * Sun SPARCstation 5 (_Aurora_), tested in firmware and Solaris 2.6
 * Sun SPARCstation IPX, tested in firmware (PROM v2.4), SunOS 4.1.4, and Solaris 2.6
+* Sun SPARCstation 20, tested in firmware and Solaris 8
 
 #### Hard drives
 
