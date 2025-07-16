@@ -18,9 +18,15 @@ Refer to the list of emulators below for specific compatibility information.
 * Quick 3min overview: <https://www.youtube.com/watch?v=caHsAaqq024>
 * A video tutorial of how to use it by Ron: <https://www.youtube.com/watch?v=2KCb7tuE9Io>
 
+### Snow
+
+Best for System 6 and System 7.
+
+<https://snowemu.com/>
+
 ### Mini vMac
 
-Best for System 6 and early System 7.
+Good for System 6 an System 7.
 
 You must use a patched version of Mini vMac that will allow mounting of BlueSCSI images. It can be found here <https://github.com/erichelgeson/minivmac/releases/>
 
