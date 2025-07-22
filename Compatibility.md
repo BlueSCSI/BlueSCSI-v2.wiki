@@ -386,11 +386,12 @@ Used Initiator mode to dump a very loud Quantum Fireball ST and then target mode
 
 ### Working
 
-IBM PS/2 Model 56SX type 8556. Internal SCSI on the motherboard, supplies term/bus power. <br>
+IBM PS/2 Model 56SX type 8556 and Model 56SCL2 type 9556. Internal SCSI on the motherboard, supplies term/bus power. <br>
 
 > [!NOTE]
 > The boot drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. The _System Partition_ on the boot drive appears to have some kind of check that makes the drive setup hardware specific. Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, **never ever** open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
 
+For accessing emulated CD-ROM drive images use and install "SCSI CD-ROM Driver Disk" (SCSICDRM.EXE) available at https://www.ardent-tool.com/storage/CDROM.html#Instal_IBMCDROM.
 
 ## Intel Professional Workstation LP486E
 
