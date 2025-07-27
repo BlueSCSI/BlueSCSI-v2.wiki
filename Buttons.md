@@ -37,6 +37,8 @@ DisableI2C=true ; disables i2c in favor of simple buttons
 
 You may now use the I2C `qwiic` connection like `SW1`/`SW2` above.
 
+A button press is detected when the GPIO is pulled to ground (black wire).
+
 ### BlueSCSI with no SW or I2C
 
 TODO: Manual button setup. Requires soldering.
