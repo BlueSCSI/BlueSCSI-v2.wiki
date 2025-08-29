@@ -14,7 +14,7 @@
 
 Premade images are handy to just drop onto your SD card and go. Use [one of these methods](https://github.com/erichelgeson/BlueSCSI/wiki/Transferring-files-(Mac)) on your modern machine to transfer files & software from places like the [Macintosh Garden](https://macintoshgarden.org) to your vintage mac.
 
-* Create your own custom disk images with [Disk Jockey](https://bluescsi.onegeekarmy.eu/diskjockey/)
+* Create your own custom disk images with [Disk Jockey](https://diskjockey.onegeekarmy.eu/)
 
 * A collection of blanks, premade, and bootstrap images - [https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg](https://mega.nz/folder/8hA3AQCJ#pWUq92L70yDXlogy9lk5Dg)
 
