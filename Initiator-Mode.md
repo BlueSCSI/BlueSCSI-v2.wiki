@@ -72,6 +72,7 @@ Expect broad compatibility with SCSI Hard Disks. If you find one that doesn't wo
 The following drives have been imaged with Initiator Mode successfully.  Reports of successful drive imaging are appreciated.
 
 * Bernoulli 150 External
+* Conner CFA540S
 * Conner CP2105S
 * Conner CP30175E
 * Conner CP3040A
