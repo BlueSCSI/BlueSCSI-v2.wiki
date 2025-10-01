@@ -427,6 +427,12 @@ HeadsPerCylinder=4 ; Any small value should work such as 4, 6, 8
 
 * Samsung S5200
 
+## FM Towns
+
+### Working
+
+FM Towns II FRESH E
+
 ## X68000
 
 ### Working
