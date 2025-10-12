@@ -48,13 +48,17 @@ Allows you to quickly configure the WiFi interface from the Mac OS when using a 
 
 ## Toolbox Apps
 
+### BlueSCSI-toolbox-Amiga via @paulroberthill
+
 Supports CD changer, and SD file transfer.
 
 <https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga/releases/tag/v1.2c>
 
-via @paulroberthill
-
 <https://github.com/paulroberthill/BlueSCSI-toolbox-Amiga>
+
+### toolbox via dlundqvist
+
+<https://github.com/dlundqvist/toolbox>
 
 ## WiFi
 
