@@ -22,8 +22,9 @@ High Endurance cards are recommended due to the constant read/writes of the disk
 These have been tested without issue.
 
 * Samsung EVO Select
-* Micrcenter SD
+* Microcenter SD
 * Amazon Basics
+* Walmart ONN. SD
 
 ## Avoid
 
