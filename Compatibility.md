@@ -405,8 +405,18 @@ For accessing emulated CD-ROM drive images use and install "SCSI CD-ROM Driver D
 
 * Adaptec AHA-29160 32-bit PCI card (term/bus power, tested in DOS, Win98SE)
 * Adaptec AHA-2930CU 32-bit PCI card (term/bus power, tested in DOS, Win98SE, Win XP)
+* Adaptec AHA-2940 & AHA-2940UW 32-bit PCI card (term/bus power, tested in DOS, Win95)
+* AMD PCscsi II (AM53C974 controller) 32-bit PCI card (term/bus power, tested in DOS)
+* Promise SCSIPLUS (SYMBIOS 53C815 controller) 32-bit PCI card (term/bus power, tested in DOS)
 * Adaptec AHA-1542C 16-bit ISA card (term/bus power, tested in DOS, Win95, Win98SE)
+* Adaptec AHA-1742a 32-bit EISA card (term/bus power, tested in DOS, Win95)
+* Adaptec AHA-2742a 32-bit EISA card (term/bus power, tested in DOS, Win95)
 * Future Domain TMC-850 8-bit ISA card (term/bus power, tested in DOS)
+* Data Technology DTC-3280AS 16-bit ISA card (term/bus power, tested in DOS)
+* BusLogic BT-542B 16-bit ISA card (term/bus power, tested in DOS)
+* SIIG SCSI Pro 16-bit ISA card (term/bus power, tested in DOS)
+
+
 * Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <sup>1</sup>
 
 <sup>1</sup> Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
