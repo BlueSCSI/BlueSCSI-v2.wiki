@@ -2,9 +2,7 @@ BlueSCSI can support the Ultra SCSI Fast20 SCSI timings with an overclock.
 
 ## Prerequisites
 
-You will need an SCSI card that supports Ultra SCSI (Fast20) with a 50 pin connector or an HD68 to 50 pin adapter. 
-
-Flash the Beta uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/2025-June-PreRel>
+You will need an SCSI card that supports Ultra SCSI (Fast20) with a 50 pin connector or an HD68 to 50 pin adapter.
 
 ### Enable
 
