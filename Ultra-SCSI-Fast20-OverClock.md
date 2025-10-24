@@ -6,7 +6,15 @@ You will need an SCSI card that supports Ultra SCSI (Fast20) with a 50 pin conne
 
 Flash the Beta uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/2025-June-PreRel>
 
-### Working
+### Enable
+
+```ini
+[SCSI]
+SpeedGrade="TurboMax"
+MaxSyncSpeed=20
+```
+
+## Working
 
 * Adaptec 2940W PCI (Mac, Pico1)
   - 16MB/sec Read, 10MB/sec Write
@@ -25,16 +33,7 @@ Flash the Beta uf2 file here: <https://github.com/BlueSCSI/BlueSCSI-v2/releases/
 * SGI O2 via 50p CDROM connector (IRIX 6.5.30, Pico2)
   - 16MB/sec Read, 8MB/sec Write
 
-### Unstable
+## Unstable
 * Adaptec 2940U2B PCI (WinXP, Pico2)
 
-### Not working
-
-
-## Enable
-
-```ini
-[SCSI]
-SpeedGrade="TurboMax"
-MaxSyncSpeed=20
-```
+## Not working
