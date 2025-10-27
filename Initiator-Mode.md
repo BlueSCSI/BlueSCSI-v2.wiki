@@ -63,6 +63,12 @@ To use BlueSCSI as a Target again, the two jumpers must be moved back.  Remove t
 
 Removable devices such as CD's or Zip disks will eject after imaging. New media can be inserted and will be imaged.
 
+### Adapters
+
+Many times you may need to adapt the 50 pin SCSI cable to something that matches your target device:
+
+* [40 to 50 pin SCSI adapter](40-Pin-to-50-Pin-SCSI-Adapter-wiring)
+
 ### Compatibility
 
 Expect broad compatibility with SCSI Hard Disks. If you find one that doesn't work please open an [issue](https://github.com/BlueSCSI/BlueSCSI-v2/issues) with a debug log.
