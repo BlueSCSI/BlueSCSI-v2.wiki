@@ -25,7 +25,6 @@
   * [WiFi Amiga](WiFi-Amiga)
   * [Buttons](Buttons)
   * [Initiator Mode](Initiator-Mode)
-    * [40 to 50 pin SCSI adapter](40-Pin-to-50-Pin-SCSI-Adapter-wiring)
   * [ROM Drive](ROM-Drive)
 * Developers
   * [Developer Notes](Developers-(Advanced))
