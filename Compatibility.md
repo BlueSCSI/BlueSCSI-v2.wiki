@@ -14,7 +14,9 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 
 * Power Macintosh 4400, 6100, 6300/160, 6500/300, 7300, 7600, 8100, 8500, 8600, 9600, G3, TAM, ANS[*](#apple-network-server-ans)
 
-* PowerBook 140/170, 180, 520/540, Wallstreet
+* PowerBook 140/170, 180, 520/540
+
+* PowerBook Wallstreet, via external SCSI port
 
 #### NuBus SCSI Cards
 
