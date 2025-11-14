@@ -7,7 +7,7 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 * [Atari](#atari)
 * [DOS](#dos)
 * [Windows](#windows)
-* [IRIX](#irix)
+* [Linux & IRIX](#linux-irix)
 
 ## In Progress
 
@@ -97,7 +97,7 @@ Please follow along here
 
 <https://tinkerdifferent.com/threads/bluescsi-toolbox-next-edition.3536/>
 
-# IRIX
+# Linux & IRIX
 
 <https://github.com/SonnyJim/bstoolbox>
 
