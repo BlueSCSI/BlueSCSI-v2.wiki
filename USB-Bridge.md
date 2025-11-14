@@ -18,4 +18,4 @@ EnableUSBMassStorage=false
 InitiatorMSCReadOnly=true
 ```
 
-This mode replaces expensive and hard to find vintage SCSI bridges such as Adaptech USBXchange,USB2Xchange, Iomega, XpressSCSI, Castlewood, Microtech, and Ratoc among others.
+This mode replaces expensive and hard to find vintage SCSI bridges such as Adaptech USBXchange, USB2Xchange, Iomega, XpressSCSI, Castlewood, Microtech, and Ratoc among others.
