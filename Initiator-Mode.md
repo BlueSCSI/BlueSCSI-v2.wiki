@@ -41,7 +41,7 @@ InitiatorMode=1
   * BlueSCSI has a built-in terminator that can terminate one side of the bus, set `TRM_ON` by the SCSI connector
 7. Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this, as they usually also include a floppy power connector)
 8. Apply Power to BlueSCSI
-  * Power can be via USB, SCSI Bus (if target device supplies TERM Power), or the Berg(floppy type) connector on the BlueSCSI
+  * Power can be via USB power adapter/battery (_do not_ use a computer USB port unless your cable is power only), SCSI Bus (if target device supplies TERM Power), or the Berg(floppy type) connector on the BlueSCSI
   * BlueSCSI will now scan the bus for Targets
   * During Target scan, the ACT LED will blink regularly
   * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
