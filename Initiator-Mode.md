@@ -29,19 +29,24 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
 ```ini
 [SCSI]
 InitiatorMode=1
+EnableUSBMassStorage=0
 ```
 
 2. Install the SD card into BlueSCSI
 3. Move the jumper labeled `Initiator` and `Target` to the `Initiator` side
+![Initiator](https://github.com/user-attachments/assets/c41bd5d8-8d2f-407c-b47f-48d4726b0bda)
 4. Install a jumper on the standalone `Initiator` jumper near a screw hole toward the middle of the board (by C21, C15)
+![Initiator_Mode](https://github.com/user-attachments/assets/388ed4aa-2caa-4667-86a9-1c0da92def77)
 5. Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
-6. Remember termination considerations, both ends of the bus need to be terminated
+6. **NOTE:** Remember termination considerations, both ends of the bus need to be terminated
   * Some Target devices can terminate the bus, but require Termination Power to do so
   * BlueSCSI can send power to the Termination Power line with the `Back Feed` jumper set, when powered via the floppy power connector or USB-C (2023.09a only).  2023.10a can be powered via MicroUSB on the Pico.
   * BlueSCSI has a built-in terminator that can terminate one side of the bus, set `TRM_ON` by the SCSI connector
+![Termination_On](https://github.com/user-attachments/assets/b1c2e72d-d072-4593-a350-b744f6aa45f6)
 7. Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this, as they usually also include a floppy power connector)
+![Full_Setup](https://github.com/user-attachments/assets/dc58f905-d7d6-4525-b80f-e747e0703403)
 8. Apply Power to BlueSCSI
-  * Power can be via USB power adapter/battery (_do not_ use a computer USB port unless your cable is power only), SCSI Bus (if target device supplies TERM Power), or the Berg(floppy type) connector on the BlueSCSI
+  * Power can be via USB power, SCSI Bus (if target device supplies TERM Power), or the Berg(floppy type) connector on the BlueSCSI
   * BlueSCSI will now scan the bus for Targets
   * During Target scan, the ACT LED will blink regularly
   * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
