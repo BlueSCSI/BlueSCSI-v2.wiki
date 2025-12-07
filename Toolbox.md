@@ -2,12 +2,24 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 
 # Platforms
 
+## Retro Systems
+
 * [Classic Macintosh](#Classic-Macintosh)
 * [Amiga](#amiga)
 * [Atari](#atari)
 * [DOS](#dos)
 * [Windows](#windows)
 * [Linux & IRIX](#linux--irix)
+
+## Emulators
+### Macintosh
+
+> [!NOTE] 
+> As of 1.1.0 beta 1 of the BlueSCSI Macintosh Toolbox app works in popular emulators as well for transferring files to and from the emulated machine to the host.
+
+* [SnowEMU](https://snowemu.com/)
+* [DingusPPC](https://github.com/mihaip/dingusppc) (In Progress)
+* [MAME](https://wiki.mamedev.org)
 
 ## In Progress
 
