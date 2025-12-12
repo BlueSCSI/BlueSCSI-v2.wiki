@@ -6,6 +6,10 @@
 
 The Initiator can be a Mac, PC, Amiga, SCSI add-in card, etc.  It can even be SCSI hard drives on occasion in later versions of SCSI.
 
+> [!NOTE]
+> Initiator mode is available on the 50 pin **`2023.09a` or later**. 
+> Please check your board version before continuing. 
+
 ### Why is it useful?
 
 This allows you to directly connect your 2023.09a later 50 pin Desktop version BlueSCSI to a vintage SCSI drive and copy data from it without needing a bootable "Host Device".  So you can directly take a "Drive Image" so to speak, straight onto BlueSCSI.  Significant changes were necessary to enable Initiator Mode, and it does not work with older hardware versions.  It is not expected for Initiator Mode support to be added to other hardware styles due to the higher complexity and manufacturing cost.
