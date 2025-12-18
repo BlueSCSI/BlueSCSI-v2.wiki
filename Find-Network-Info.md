@@ -49,7 +49,7 @@ $ ipconfig getoption en0 domain_name_server
 Start->Run->cmd
 
 Run: 
-`ifconfig /all`
+`ipconfig /all`
 
 ## Finding a free static IP on your network
 
