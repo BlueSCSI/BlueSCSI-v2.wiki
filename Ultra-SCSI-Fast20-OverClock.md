@@ -6,6 +6,8 @@ You will need an SCSI card that supports Ultra SCSI (Fast20) with a 50 pin conne
 
 ### Enable
 
+Add this to your `bluescsi.ini` file to enable FAST20 timings:
+
 ```ini
 [SCSI]
 SpeedGrade="TurboMax"
