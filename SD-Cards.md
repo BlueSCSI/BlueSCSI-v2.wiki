@@ -1,4 +1,4 @@
-The choice of SD card is important to get the most out of your BlueSCSI, especially if you are trying to achieve 5 or 10MB/sec performance.
+The choice of SD card is important to get the most out of your BlueSCSI, especially if you are trying to achieve sync 20-40MB/sec performance.
 
 ## First
 
@@ -8,7 +8,8 @@ The choice of SD card is important to get the most out of your BlueSCSI, especia
 
 ## Recommended cards
 
-Note: This is not meant to be an exhaustive list, but recommendations for known good (or bad) cards. Any SD card will work.
+> [!NOTE]
+> This is not meant to be an exhaustive list, but recommendations for known good (or bad) cards. Any SD card will work.
 
 ### High Endurance 
 
@@ -25,7 +26,4 @@ These have been tested without issue.
 * Microcenter SD
 * Amazon Basics
 * Walmart ONN. SD
-
-## Avoid
-
-All SanDisk cards. 
+* Newer SanDisk with the latest BlueSCSI FW.
