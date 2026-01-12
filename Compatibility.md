@@ -385,6 +385,21 @@ Pay attention to what is explained in the AW4416 manual, supplement (v1.2 1.3) a
 
 Used Initiator mode to dump a very loud Quantum Fireball ST and then target mode in place of the hard drive. 
 
+## IBM PowerSeries (PowerPC workstations)
+
+### Working
+* ThinkPad PowerSeries 820 laptop
+
+Uses unusual 512 byte block size for CD-ROM access, will work using
+```ini
+[SCSI]
+Quirks=0
+System=Generic
+
+[SCSI2]
+BlockSize=512
+```
+
 ## IBM PS/2
 
 ### Working
