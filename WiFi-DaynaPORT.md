@@ -180,6 +180,8 @@ Power the BlueSCSI via a USB wall plug (phone charger, etc) - the Pico-W may dra
 
 Delete the [MacTCP Prefs](http://users.erols.com/teammac/techinfo/corrupt_mactcp_prefs.html) file if it complains about the IP Address being invalid.
 
+Delete any duplicate of the `TCP/IP Preferences` file, especially when the installed OpenTransport uses a language different from that of the operating system. Such files are located in `System Folder:Preferences`.
+
 # Performance
 
 You will not want to use this on a Power Mac where an AAUI or built in ethernet is an option, but for many 68k machines it will allow you to get on to your favorite BBS, FTP site, or browse the web with FrogFind!
