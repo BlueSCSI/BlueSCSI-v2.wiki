@@ -46,7 +46,7 @@ From the IIsi service manual:
 
 #### Mac's with a replacement ROM SIMM
 
-If you are using a 3rd party ROM SIMM in you SE or SE/30 you may need to modify your System file to enable the machine to boot. If your machine stops at the initial logo review this page for instructions on how to apply the fix: https://www.bigmessowires.com/mac-se30-with-upgraded-rom 
+If you are using a 3rd party ROM SIMM in your SE, SE/30 or other Mac with a ROM SIMM slot you may need to modify your System file to enable the machine to boot. If your machine stops at the initial logo review this page for instructions on how to apply the fix: https://www.bigmessowires.com/mac-se30-with-upgraded-rom 
 
 #### Apple Network Server (ANS)
 
