@@ -141,6 +141,7 @@ Name of the file with image - ```HD60_C2203.hpi``` .
 * DEC AlphaServer 800, tested Windows NT 4, OpenVMS 8.4
 * Compaq Alphaserver DS10, tested OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
 * DEC 3000 600S, Tru64 UNIX 5.0 - installed via ISO and tested in multiuser mode. Internal as well as externally connected.
+* DEC MicroVAX 3100-85, OpenBSD/vax 5.8 - installed via ISO and tested in multiuser. Don't expect blazing performance.
 
 Use 512K sectors. Example for DEC-like CD-ROM emulation, which may be necessary on VAXen:
 
