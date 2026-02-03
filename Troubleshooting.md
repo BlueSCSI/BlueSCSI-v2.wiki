@@ -21,7 +21,7 @@ Try one of the premade hard drive images from the [[BlueSCSI Images]] page.
 * Remove all other SCSI devices from the chain. Confirm your SCSI cables and terminators are working and connected properly.
 * [Disable](ROM-Drive) the ROM drive if present. In some cases it may be necessary to erase the ROM drive and reflash BlueSCSI firmware.
 * Review your [board jumpers and configuration](Board-Jumpers-&-Config). If your model has a `PWR_ON` jumper, check if it is connected.
-* Check if termination is turned on. If your model has a `TRM_ON` jumper, check if it is enabled. In most cases termination should be set to on. However, you can try toggling it on or off.
+* Check if termination is turned on. If your model has a `TRM_ON` jumper, check if it is enabled. If BlueSCSI is the last or the only device on the SCSI cable, termination should be set to on. However, you can try toggling it on or off.
 
 
 ## The BlueSCSI isn’t being recognized by my computer or device:
