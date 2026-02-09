@@ -45,13 +45,13 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
   * Power can be via USB-C or the Molex / Berg(floppy type) connectors on the BlueSCSI
     * If using USB-C, the power adapter needs to be able to supply at least 2 amps
   * BlueSCSI will now scan the bus for Targets
-  * During Target scan, the ACT LED will blink regularly
+  * During Target scan, LED D6 will blink regularly
   * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
   * You can connect a USB-C cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
 8. When a Target device is discovered by BlueSCSI, the drive image process starts
-  * The ACT LED will blink more rapidly during data copy
+  * LED D6 will blink more rapidly during data copy
   * Data transfer speed will vary substantially per Target device
-9.  After data copy is complete, the ACT LED will blink slowly again and continue scanning the bus until power is removed
+9.  After data copy is complete, LED D6 will blink slowly again and continue scanning the bus until power is removed
 10. Assuming there is only one Target device on the bus (multiple are supported), after the fast blinking stops and slow blinking is seen again power can be removed at any time
   * If you have several Targets, it's best to wait for at least 30 seconds of slow blinking before removing power from everything to ensure that BlueSCSI has started and completed the copy process across all Targets
 
