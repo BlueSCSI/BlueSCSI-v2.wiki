@@ -19,6 +19,8 @@ Flash the the `.pio/build/BlueSCSI_Pico/firmware.uf2` file to the Pico following
 
 Connect the Pico via USB to your computer. Use a terminal program like [Tera Term](https://github.com/TeraTermProject/teraterm/releases) (Win) or [CoolTerm](https://freeware.the-meiers.org/) (Mac/Win) to view real time logs from the Pico. Note the first logs may go by faster than the USB Serial starts. You can start with the SD Card out then insert it to see the config log.
 
+You can control the device using a few simple commands, for instance you can reboot it by typing r. Type h to see the full list.
+
 ## Setting up PicoProbe
 
 ## Analyzing Crash
