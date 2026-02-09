@@ -7,12 +7,15 @@
 The Initiator can be a Mac, PC, Amiga, SCSI add-in card, etc.  It can even be SCSI hard drives on occasion in later versions of SCSI.
 
 > [!NOTE]
-> Initiator mode is available on the 50 pin **`2023.09a` or later**. 
+> Initiator mode is available on the following hardware versions:
+> * Ultra and Ultra Wide of any hardware version
+> * 50 Pin Desktop **`2023.09a` or later**
+>
 > Please check your board version before continuing. 
 
 ### Why is it useful?
 
-This allows you to directly connect your 2023.09a later 50 pin Desktop version BlueSCSI to a vintage SCSI drive and copy data from it without needing a bootable "Host Device".  So you can directly take a "Drive Image" so to speak, straight onto BlueSCSI.  Significant changes were necessary to enable Initiator Mode, and it does not work with older hardware versions.  It is not expected for Initiator Mode support to be added to other hardware styles due to the higher complexity and manufacturing cost.
+This allows you to directly connect your compatible Desktop version (See Note above) BlueSCSI to a vintage SCSI drive and copy data from it without needing a bootable "Host Device".  So you can directly take a "Drive Image" so to speak, straight onto BlueSCSI.  Significant changes were necessary to enable Initiator Mode, and it does not work with older hardware versions.  It is not expected for Initiator Mode support to be added to other hardware styles due to the higher complexity and manufacturing cost.
 
 ### Testing
 
@@ -20,7 +23,7 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
 
 ### Instructions
 
-* Initiator Mode **requires** a Desktop BlueSCSI version 2023.09a or 2023.10a or later.
+* Initiator Mode **requires** BlueSCSI Ultra, BlueSCSI Ultra Wide, or a Desktop BlueSCSI version 2023.09a, 2023.10a, or later.
 * Use the latest firmware.
 
 > [!NOTE]
@@ -28,6 +31,31 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
 >
 > The Pico-W LED will not work during SCSI communication. Use the ACT LED/LED headers to monitor if no Serial USB is available.
 
+
+## Follow These Steps for BlueSCSI Ultra and Ultra Wide:
+1.  Install the SD card you would like to use for making backup images
+2.  Set the DIP switch labeled "Initiator Mode" to "ON" (this means the switch is closer to the words "Initiator Mode" on the PCB)
+3.  Ensure the PWR_ON jumper is installed
+4.  Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
+5.  **NOTE:** Remember termination considerations, both ends of the bus need to be terminated
+  * Some Target devices can terminate the bus, but require Termination Power to do so
+  * BlueSCSI Ultra and Ultra Wide can send power to the Termination Power line with the `Back Feed` jumper set
+6.  Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this)
+7.  Apply Power to BlueSCSI
+  * Power can be via USB-C or the Molex / Berg(floppy type) connectors on the BlueSCSI
+    * If using USB-C, the power adapter needs to be able to supply at least 2 amps
+  * BlueSCSI will now scan the bus for Targets
+  * During Target scan, the ACT LED will blink regularly
+  * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
+  * You can connect a USB-C cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
+8. When a Target device is discovered by BlueSCSI, the drive image process starts
+  * The ACT LED will blink more rapidly during data copy
+  * Data transfer speed will vary substantially per Target device
+9.  After data copy is complete, the ACT LED will blink slowly again and continue scanning the bus until power is removed
+10. Assuming there is only one Target device on the bus (multiple are supported), after the fast blinking stops and slow blinking is seen again power can be removed at any time
+  * If you have several Targets, it's best to wait for at least 30 seconds of slow blinking before removing power from everything to ensure that BlueSCSI has started and completed the copy process across all Targets
+
+## Follow These Steps for BlueSCSI Desktop 50-pin:
 1.  On your SD card, create a file named `bluescsi.ini` with the following contents:
 
 ```ini
