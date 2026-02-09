@@ -1,6 +1,69 @@
-# BlueSCSI V2 Hardware
+# BlueSCSI Hardware
 
-This page exists to answer questions about what features exist in each version of BlueSCSI V2 hardware, to call out hardware design decisions, and to provide some hardware tweaks which can resolve issues that may appear.
+This page exists to answer questions about what features exist in each version of BlueSCSI hardware, to call out hardware design decisions, and to provide some hardware tweaks which can resolve issues that may appear.
+
+***
+# BlueSCSI Ultra
+
+## 2025.10a
+
+Features:
+* DIP Switches for common configuration instead of using an INI file
+* USB-C
+* Switchable Termination (via DIP)
+* Can back-feed the termination power rail
+* Both Molex and Berg Floppy power connectors
+* Integrated RP2350B chip
+* Onboard buttons for both RP2350B flash ("BOOT") and RP2350B reset ("RST")
+* GPIO Expansion Headers for WiFi, Front Panel Board, etc
+* Built in header for I2S audio output board
+* Drive activity LED header like BlueSCSI v2
+* Now using more efficient buck regulators for both 3.3v (RP2350B power) and SCSI Termination (2.85v)
+* Integrated polyfuses for over-current protection
+* Input over-voltage protection (turns power off to the whole board)
+* Ability to power the SD card off to reset communications
+* New transceiver-based SD card communication system that can reach 83MHz in testing
+* 4 layer PCB for better high speed signal integrity
+
+Design Decisions:
+* Talk to the SD card as fast as possible
+* Revamp the power system and include more protection than ever before
+* Expose every extra GPIO pin for additional use cases
+* Maintain the PCB size and mounting bracket hole positions from BlueSCSI v2
+* Power via Molex / Berg Floppy instead of termpower
+
+
+***
+# BlueSCSI Ultra Wide
+
+## 2025.10a
+
+Features:
+* 68 pin Wide SCSI
+* DIP Switches for common configuration instead of using an INI file
+* USB-C
+* Switchable Termination (via DIP)
+* Can back-feed the termination power rail
+* Both Molex and Berg Floppy power connectors
+* Integrated RP2350B chip
+* Onboard buttons for both RP2350B flash ("BOOT") and RP2350B reset ("RST")
+* GPIO Expansion via flex cable for Front Panel and other uses
+* Built in header for I2S audio output board
+* Drive activity LED header like BlueSCSI v2
+* Now using more efficient buck regulators for both 3.3v (RP2350B power) and SCSI Termination (2.85v)
+* Integrated polyfuses for over-current protection
+* Input over-voltage protection (turns power off to the whole board)
+* Ability to power the SD card off to reset communications
+* New transceiver-based SD card communication system that can reach 83MHz in testing
+* 4 layer PCB for better high speed signal integrity
+
+Design Decisions:
+* Talk to the SD card as fast as possible
+* Revamp the power system and include more protection than ever before
+* Expose every extra GPIO pin for additional use cases
+* Maintain the PCB size and mounting bracket hole positions from BlueSCSI v2
+* Wide SCSI
+* Power via Molex / Berg Floppy instead of termpower
 
 ***
 # Desktop 50 Pin
