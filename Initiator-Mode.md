@@ -106,6 +106,18 @@ Many times you may need to adapt the 50 pin SCSI cable to something that matches
 
 * [40 to 50 pin SCSI adapter](40-Pin-to-50-Pin-SCSI-Adapter-wiring)
 
+### What to do if sectors fail
+
+As of the 2026.02.08 firmware release, there is a new INI file option to assist with sector transfer failures.  BlueSCSI initiator mode normally just goes from sector 0 to the end of the drive when making a disk image.  But there may be cases where you want or need to start at a specific sector when imaging a hard drive.  This INI option allows you to start at a specified sector number.
+
+In the INI file, use the option "InitiatorStartSector" to tell BlueSCSI which sector to start at on the specific SCSI ID of the target drive (this is in decimal notation, not hex).
+```ini
+[SCSI4]
+InitiatorStartSector=57760
+```
+In this example, the target device is SCSI ID 4 and BlueSCSI will start at sector 57760 when imaging.
+Note that this option does *not* overwrite any existing image files.  It will make a new image file like usual and data will start at that point in the file.  You will need to manually splice the data together into an output file.
+
 ### Compatibility
 
 Expect broad compatibility with SCSI Hard Disks. If you find one that doesn't work please open an [issue](https://github.com/BlueSCSI/BlueSCSI-v2/issues) with a debug log.
