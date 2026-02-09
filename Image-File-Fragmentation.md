@@ -1,4 +1,10 @@
-## What?
+# NEW **FastSeek**
+
+As of release **[v2026.02.08](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/v2026.02.08)** we automatically enable FastSeek which virtually eliminates performance hit from using fragmented files. Please upgrade.
+
+
+## Old Information (prior to release v2026.02.08)
+### What?
 
 If the image file on your SD card is fragmented it can impact the performance. 
 
@@ -9,10 +15,9 @@ You will see a warning:
 
 which leads you to this page.
 
-## Solution
-
-### Copy files
-
+### Solution
+**Use release [v2026.02.08](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/v2026.02.08)**
+#### Copy files
 * Copy all files off your SD Card. 
 * Delete all files off the SD card or do a Full format of the card
 * Copy all the files over to your SD Card one at a time.
