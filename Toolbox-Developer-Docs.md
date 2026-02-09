@@ -118,13 +118,27 @@ Example Response:
 
 Transfers a file from the `ToolBoxSharedDir` (Default `/shared`) to the Host computer.
 
-`CDB[1]` contains the index of the file to transfer.
+**CDB Format:**
 
-`CDB[2..5]` contains the offset in the file in 4096 byte blocks. Big endian.
+| Byte | Description                                                |
+|------|------------------------------------------------------------|
+| 0    | Command (0xD1)                                             |
+| 1    | File index (from LIST_FILES)                               |
+| 2-5  | Block offset in file (4096-byte blocks, big endian)        |
+| 6    | Block count (0 = 1 for backward compatibility)             |
+| 7-8  | Reserved (set to 0)                                        |
+| 9    | Control                                                    |
 
-Example CDB:
+**Block Count (CDB[6]):** When `CAP_LARGE_TRANSFERS` capability is present, clients can request multiple 4KB blocks per command by setting `CDB[6]` to the desired count. For backwards compatibility, `CDB[6] = 0` is treated as 1 block.
+
+Example CDB (single block, legacy):
 ```
 D1:07:00:00:00:00:00:00:00:00
+```
+
+Example CDB (16 blocks = 64KB at offset 0):
+```
+D1:07:00:00:00:00:10:00:00:00
 ```
 
 Example response (This is some text in a test file):
@@ -177,15 +191,49 @@ newfile.txt\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0 # File name In SCSI Data
 
 ### BLUESCSI_TOOLBOX_SEND_FILE_10 `0xD4`
 
-Receive data from the host in blocks of 512 bytes.
+Receive data from the host and write to the file prepared by `BLUESCSI_TOOLBOX_SEND_FILE_PREP`.
 
-`CDB[1..2]` - Number of bytes sent in this request. Big endian. Minimum 1, maximum 512.
+**CDB Format:**
 
-`CDB[3..5]` - Block number in the file for these bytes. Big endian.
+| Byte | Description                                                    |
+|------|----------------------------------------------------------------|
+| 0    | Command (0xD4)                                                 |
+| 1-2  | Byte count (legacy mode, big endian) - see encoding modes below |
+| 3-5  | Block offset in file (512-byte blocks, big endian)             |
+| 6    | Block count (new mode) - 0 = use legacy CDB[1-2] encoding      |
+| 7-8  | Reserved (set to 0)                                            |
+| 9    | Control                                                        |
 
-If the file has a write error sense will be set as `CHECK_CONDITION` `ILLEGAL_REQUEST`. You may try to resend the block or fail and call `BLUESCSI_TOOLBOX_SEND_FILE_END`
+#### Encoding Modes
 
-**NOTE**: The number of bytes sent should be 512 in all but the final block of the file.
+This command supports two encoding modes for **backwards compatibility**:
+
+**Legacy Mode (CDB[6] = 0):**
+- Transfer size is specified in `CDB[1..2]` as a raw byte count (big endian)
+- Maximum transfer: 65,535 bytes per command
+- Used by older Toolbox clients
+
+**Block Mode (CDB[6] > 0):**
+- Transfer size = `CDB[6]` × 512 bytes
+- `CDB[1..2]` is ignored
+- Maximum transfer: 255 × 512 = 130,560 bytes (~127KB) per command
+- Recommended for new implementations when `CAP_LARGE_SEND` capability is present
+
+**Backwards Compatibility:** Firmware that supports block mode will automatically detect which mode the client is using based on `CDB[6]`. Old clients always send `CDB[6] = 0`, so they continue to work unchanged. New clients should check for `CAP_LARGE_SEND` capability before using block mode.
+
+If the file has a write error, sense will be set as `CHECK_CONDITION` `ILLEGAL_REQUEST`. You may try to resend the block or fail and call `BLUESCSI_TOOLBOX_SEND_FILE_END`.
+
+Example CDB (legacy mode, send 512 bytes at block offset 0):
+```
+D4:02:00:00:00:00:00:00:00:00
+```
+
+Example CDB (block mode, send 127 blocks = 65,024 bytes at block offset 0):
+```
+D4:00:00:00:00:00:7F:00:00:00
+```
+
+**NOTE**: For optimal performance, use `CAP_LARGE_SEND` capability detection and block mode encoding when available. This can significantly improve upload speeds on vintage hardware.
 
 ### BLUESCSI_TOOLBOX_SEND_FILE_END `0xD5`
 
@@ -274,9 +322,25 @@ NOTE: This operation is async.
 
 These APIs are not currently considered part of the major version of the API and may change before being added in.
 
-### BLUESCSI_TOOLBOX_LIST_DEVICES `0xD9`
+### BLUESCSI_TOOLBOX_METADATA `0xD9`
 
-Responds with 8 bytes. Each bytes index corresponds to an ID on the SCSI bus. The BlueSCSI device responding to the command will set the value for each device ID it emulates to the `S2S_CFG_TYPE` corresponding to the device type, and fill `0xFF` for the device IDs it is not emulating.
+The `0xD9` command is a metadata endpoint that uses subcommands in `CDB[1]` to provide various device information.
+
+**CDB Format:**
+
+| Byte | Description                                      |
+|------|--------------------------------------------------|
+| 0    | Command (0xD9)                                   |
+| 1    | Subcommand                                       |
+| 2-7  | Reserved (set to 0)                              |
+| 8    | Allocation length (0 = 8 for backward compat)    |
+| 9    | Control                                          |
+
+**NOTE**: The allocation length in `CDB[8]` specifies the maximum number of bytes to return. For backward compatibility, a value of 0 is treated as 8. Values greater than 8 will return CHECK_CONDITION with ILLEGAL_REQUEST.
+
+#### Subcommand `0x00` - List Devices
+
+Responds with up to 8 bytes (limited by allocation length). Each byte's index corresponds to an ID on the SCSI bus. The BlueSCSI device responding to the command will set the value for each device ID it emulates to the `S2S_CFG_TYPE` corresponding to the device type, and fill `0xFF` for the device IDs it is not emulating.
 
 The values possible for each byte are:
 
@@ -292,11 +356,9 @@ The values possible for each byte are:
 | 0x07         | ZIP100 disk                    |
 | 0xFF         | No device                      |
 
-**NOTE**: Currently, an unstable API and should not be relied on, will change in future versions.
-
-Example CDB:
+Example CDB (request 8 bytes):
 ```
-D9:00:00:00:00:00:00:00:00:00
+D9:00:00:00:00:00:00:00:08:00
 ```
 
 Example Response:
@@ -305,6 +367,46 @@ Example Response:
 ```
 
 This response indicates that the BlueSCSI responding is emulating a fixed disk at ID 1, an optical disc at ID 3, a DaynaPORT device at ID 4, a ZIP100 at ID 5, another fixed disk at ID 6, and will not respond on IDs 0, 2, and 7.
+
+#### Subcommand `0x01` - Get Capabilities
+
+Queries the device for its supported capabilities. This allows Toolbox applications to detect feature support without relying on version string parsing.
+
+Responds with up to 8 bytes (limited by allocation length):
+
+| Byte | Description                |
+|------|----------------------------|
+| 0    | API Version                |
+| 1    | Capability Flags           |
+| 2-7  | Reserved (set to 0)        |
+
+**Capability Flags (Byte 1):**
+
+| Bit | Flag                  | Description                                              |
+|-----|-----------------------|----------------------------------------------------------|
+| 0   | CAP_LARGE_TRANSFERS   | Supports transfers larger than 512 bytes for GET_FILE    |
+| 1   | CAP_LARGE_SEND        | Supports block-mode encoding for SEND_FILE_10 (see 0xD4) |
+| 2-7 | Reserved              | Reserved for future use                                  |
+
+**CAP_LARGE_TRANSFERS (bit 0):** When set, the device supports multi-block transfers for `BLUESCSI_TOOLBOX_GET_FILE` (`0xD1`). Clients can request multiple 4KB blocks per command using `CDB[6]`.
+
+**CAP_LARGE_SEND (bit 1):** When set, the device supports block-mode encoding for `BLUESCSI_TOOLBOX_SEND_FILE_10` (`0xD4`). Clients can use `CDB[6]` to specify the transfer size in 512-byte blocks, enabling transfers up to ~127KB per command. This significantly improves upload performance. See the `0xD4` command documentation for encoding details.
+
+Example CDB (request 8 bytes):
+```
+D9:01:00:00:00:00:00:00:08:00
+```
+
+Example Response (API version 0, supports large transfers and large sends):
+```
+00000000  00:03:00:00:00:00:00:00                          '........'
+```
+
+**NOTE**: If the device does not support this subcommand (returns CHECK_CONDITION), assume API version 0 and no capabilities (legacy device).
+
+**Usage**: Toolbox applications should call this command after device discovery to determine which optimizations can be used:
+- If `CAP_LARGE_TRANSFERS` is set, use multi-block requests for faster downloads
+- If `CAP_LARGE_SEND` is set, use block-mode encoding (`CDB[6] > 0`) for faster uploads
 
 ## Source
 
