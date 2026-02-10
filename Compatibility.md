@@ -103,7 +103,9 @@ System="Generic"
 
 ## IBM RS/6000
 
-* 43p-140 - AIX 5.1L
+* 43p-140 - AIX 4.3.3, 5.1L
+* 43p-150 - AIX 4.3.3, 5.1L, 5.3
+
 
 ## HP / Agilent
 
