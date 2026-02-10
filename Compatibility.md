@@ -105,6 +105,7 @@ System="Generic"
 
 * 43p-140 - AIX 4.3.3, 5.1L
 * 43p-150 - AIX 4.3.3, 5.1L, 5.3
+* 44p-170 - AIX 4.3.3, 5.1L, 5.3
 
 
 ## HP / Agilent
