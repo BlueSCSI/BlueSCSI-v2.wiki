@@ -132,7 +132,13 @@ HeadsPerCylinder=4
 ```
 Name of the file with image - ```HD60_C2203.hpi``` .
 
+## Dell
 
+### Working
+
+* PowerEdge 1800
+  * Via Motherboard SCSI Connector
+  * Tested with TurboMax config for high speed
 
 ## DEC / Compaq
 
