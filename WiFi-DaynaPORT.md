@@ -18,7 +18,7 @@ You’ll need the following to get started:
 
 3. Open this text file and enter the text shown below.
   - Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
-  - Wrap your password in double quotes `"` if your it contains `;` or `#` characters.
+  - Wrap your password in double quotes `"` if your password contains `;` or `#` characters.
 
 _Your text file should look like the example below:_
 
