@@ -243,6 +243,9 @@ There is a <a href="https://www.hddriver.net/en/news.html#hddriver_12_patch">pot
 
 ### Working
 
+* Amiga Blizzard 1230 IV with SCSI kit
+Tested with Blizzard 1230 firmware 8.2 and 8.5. Older firmware versions might have issues. You can update the firmware of the Blizzard 1230. Tested DB25 Mini and both V2 desktop and Ultra 50 pin versions (those desktop versions need an adapter to convert 25 pin to 50 pin). All work without any ini file adjustments.
+
 * Amiga 3000 - Motherboard SCSI
 1. Set `EnableSCSI2=0` in `bluescsi.ini`
 2. If BlueSCSI is not your lowest ID drive, boot from another disk to HDToolBox and save config. After that the Amiga will find it on boot.
