@@ -1,9 +1,9 @@
 # BlueSCSI v2 Wi-Fi Setup
 
-BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the Pico-W's Wi-Fi interface.
+BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the Ultra Expander Module's RM2 or Pico-W's Wi-Fi interface.
 
 You’ll need the following to get started:
-  - A BlueSCSI v2 with a Pico W board already installed
+  - A BlueSCSI v2 with a Pico W board already installed OR a BlueSCSI Ultra 50-pin plus Expander Module with RM2
   - The [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
   - A Macintosh with System 6 or 7 installed or Atari ST.
   - It has been [reported and confirmed](https://tinkerdifferent.com/threads/mac-os-8-1-on-se-30-and-rascsi-daynaport.1900/) that even System 8.1 will work but you have to choose "Custom" installation with the Daynaport Installer and select only the driver
@@ -11,7 +11,7 @@ You’ll need the following to get started:
 
 ## Hardware and Wi-Fi Configuration
 
-1. Download the [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases/) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI v2.
+1. Download the [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases/) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI.
 
 2. Create a new text file in the root of your SD card and name it `bluescsi.ini`
   - Ensure the file extension is .ini and not .txt or anything else.
@@ -29,6 +29,9 @@ WiFiPassword=pass123
 # Optional - Each Pico-W will generate its own MAC address, so only add this if needed.
 # WiFiMACAddress=00:80:19:C0:FF:EE
 ```
+
+> [!NOTE]
+> If using "SpeedGrade" ini options with BlueSCSI Ultra, currently only grades C and B work with WiFi.
 
 4. Create another new text file and rename it to `NE4.hda`
 
