@@ -173,7 +173,7 @@ Set the jumper to the ON position when installing into a laptop or other device 
 
 Now that your BlueSCSI is fully assembled you can perform a few quick tests to ensure it is functioning correctly. First, plug in a USB cable into your computer and the other end into the Raspberry Pico board. If the green light on the Raspberry Pico flashes, followed by the other LEDs on the BlueSCSI PCB, then your BlueSCSI is likely operating correctly. You can now unplug the USB cable.
 
-Next, insert a blank FAT32 or exFAT formatted MicroSD or SD card into your BlueSCSI. Again, plug in a USB cable into the Raspberry Pico board. The lights should come on again. Wait a few seconds and remove the USB cable. A **log file** will be created on your SD card, insert the SD card into your computer and look for this text file and open it.
+Next, insert a blank FAT32 or exFAT formatted MicroSD or SD card into your BlueSCSI. Now plug in just a simple USB charging cable into the Raspberry Pico board (Do not connect to a computer). The lights should come on again. Wait a few seconds and remove the USB cable. A **log file** will be created on your SD card, insert the SD card into your computer and look for this text file and open it.
 
 If you do not see the lights blink correctly, or the `log.txt` file is not appearing in the root directory of your SD card you may need to recheck your soldering work or try another SD card. Please see the [[Troubleshooting]] page for additional help.
 
