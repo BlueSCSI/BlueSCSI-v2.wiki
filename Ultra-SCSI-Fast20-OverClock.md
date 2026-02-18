@@ -1,8 +1,12 @@
-BlueSCSI can support the Ultra SCSI Fast20 SCSI timings with an overclock. 
+BlueSCSI can support the Ultra/Ultra Wide SCSI Fast20 SCSI timings. 
+
+With these settings 
+* BlueSCSI **v2/Ultra** can negotiate up to 20MB/sec
+* BlueSCSI **Ultra Wide** to negotiate up to 40MB/sec
 
 ## Prerequisites
 
-You will need an SCSI card that supports Ultra SCSI (Fast20) with a 50 pin connector or an HD68 to 50 pin adapter.
+You will need an SCSI card that supports Ultra SCSI (Fast20) and the appropriate BlueSCSI or adapter.
 
 ### Enable
 
@@ -11,11 +15,14 @@ Add this to your `bluescsi.ini` file to enable FAST20 timings:
 ```ini
 [SCSI]
 SpeedGrade="TurboMax"
-MaxSyncSpeed=20
+MaxSyncSpeed=20 ; MegaTransfers not MB/sec
 ```
 
 ## Working
 
+### Ultra Wide/SCA
+* Please report!
+### v2/Ultra
 * Adaptec 2940W PCI (Mac, Pico1)
   - 16MB/sec Read, 10MB/sec Write
 * Adaptec 2940W PCI (Win98 SE, Pico2)
