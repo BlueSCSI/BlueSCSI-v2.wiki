@@ -326,10 +326,11 @@ System="NeXT"
 * Castle 16/32bit SCSI II
 * Cumana 16bit
 * Cumana 16/32bit SCSI II
+* Lingenuity 8bit
 * Morley 16bit uncached
 * Morley 16bit cached
-* Oak Solutions
-* Power-Tec/AlSystems SCSI/1/2/3 v 2.01
+* Oak Solutions 16bit
+* Power-Tec/AlSystems SCSI/1/2/3 16/32bit
 * A680 motherboard
 
 Ensure `SCSIFSBuffers` is configured to 0 for Morley cards, or they throw all sorts of errors (not BlueSCSI specific).
