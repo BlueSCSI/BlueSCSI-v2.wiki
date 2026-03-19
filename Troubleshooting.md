@@ -128,7 +128,8 @@ Debug=1
 Save the file and ensure the file extension is `.ini` and **not** .txt or txt.ini or anything else. The next time the BlueSCSI is powered on a more detailed log file will be generated.
 
 # Reporting an issue
-If you need to report an issue it’s important to provide as much information as possible so others can better assist you. Take the following steps when reporting an issue or requesting support from others
+If you need to report an issue it’s important to provide as much information as possible so others can better assist you. Take the following steps when reporting an issue or requesting support from others:
+
 * Be calm, patient, and kind. This project is supported by a community of enthusiasts, **not** a paid staff or support team.
 * Specify your BlueSCSI hardware model (e.g. Desktop) and version (e.g. 2023.03a)
 * Detail the computer system or device you are using it with
