@@ -134,6 +134,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Digital RZ23 / Conner CP3100D
 * Fujitsu M2513A6 640MB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
 * Fujitsu MCJ3230SS 2.3GB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
+* Fujitsu M2681SAM aka M2681S-512
 * IBM 4GB OEM (Apple)
 * IBM DPSS-309170 (SCSI-3)
 * IBM Type DCHS
@@ -148,6 +149,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Quantum CTS80S
 * Quantum Fireball
 * Quantum ProDrive
+* Quantum ProDrive CTS160S
 * Quantum XP34300
 * SCSI2SD
 * Seagate ST-1096N
@@ -161,5 +163,6 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Seagate ST-296N
 * Seagate ST-32151N
 * Seagate ST-3283N
+* Seagate ST-5108N
 * SyQuest EZ135S 135MB removable platter harddrive
 * Toshiba MK2326FB 340MB 2.5" SCSI (40 pin, 2mm) harddrive
