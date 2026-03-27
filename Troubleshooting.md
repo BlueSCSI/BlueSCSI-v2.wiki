@@ -95,6 +95,20 @@ AddClockDelay=1
 * This setting should make BlueSCSI more able to tolerate electrically noisy environments
 * If adding some clock delay resolves the write CRC errors then consider adding EMI shielding around BlueSCSI to decrease electrical noise propagation from other components in your system
 
+### BlueSCSI doesn't recognize my files but they look correct on the SD card (Windows hidden file extensions)
+Windows hides known file extensions by default. This means a file you saved as `bluescsi.ini` may actually be `bluescsi.ini.txt`, or a disk image like `NE4.hda` may actually be `NE4.hda.txt`. Because the real extension is hidden, the files will appear correct in File Explorer but BlueSCSI will not recognize them.
+
+* **Check the log file first.** The firmware will warn you if it detects this problem. Look for messages like:
+```
+WARNING: Config file with incorrect file extension found: bluescsi.ini.txt
+```
+* **To fix this, make file extensions visible in Windows:**
+  1. Open File Explorer
+  2. Click **View** in the toolbar
+  3. Check **File name extensions** (on Windows 11, go to **View** → **Show** → **File name extensions**)
+  4. Rename any files that now show double extensions (e.g. rename `bluescsi.ini.txt` to `bluescsi.ini`)
+* **Tip:** When creating new files on Windows, such as `bluescsi.ini`, use Notepad and choose **Save As** with the **"All Files (\*.\*)"** file type selected instead of "Text Documents (.txt)". This prevents Windows from silently adding a `.txt` extension.
+
 # About the LED patterns on the BlueSCSI
 ![BlueSCSI_Ext_Blink](https://github.com/BlueSCSI/BlueSCSI-v2/assets/79212210/0868a5c1-4bd5-4be1-9211-60c7829e35b9)
 
