@@ -350,11 +350,12 @@ Set 'Quirks' to 'OMTI'. Boot image must be HD00.hda otherwise Caretaker complain
 ### Working
 
 #### Akai
+* MPC2000XL (tested with BlueSCSI v2 Pico 2W)
 * S1000
 * S2000
 * S3000XL
 
-Akai samplers often (always?) use SCSI ID 6 to identify the sampler itself, so avoid using images that use ID 6, or assign another ID to the sampler.
+Akai samplers and MPC units often (always?) use SCSI ID 6 to identify themselves, so avoid using images that use ID 6, or assign another ID to the device.
 
 #### E-mu
 * E5000
