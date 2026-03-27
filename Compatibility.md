@@ -239,6 +239,10 @@ BlockSize=512
 > With the MegaSTEs internal host adapter you cannot use the the DaynaPort emulation together with a bootable hard drive. The DaynaPort drivers for STiNG and MiNT require LUN 0, just like the bootable hard drive. This means that you cannot have both. Whether the authors of these drivers (both still active developers for the Atari) are going to improve this is not clear. Both are aware of this problem. Other software like ExtenDOS 4 might also be affected.
 There is a <a href="https://www.hddriver.net/en/news.html#hddriver_12_patch">potential makeshift</a>, though.
 
+* Atari Falcon 030 via HD50 SCSI port
+> [!NOTE]
+> The Falcon 030 has an HD50 SCSI port on the back. Use an HD50 to Desktop 50-pin adapter and HD50 cable to connect to a standard BlueSCSI v2 Desktop board.
+
 ## Amiga
 
 ### Working
