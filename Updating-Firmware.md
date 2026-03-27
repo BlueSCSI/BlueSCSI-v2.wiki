@@ -1,5 +1,21 @@
 You can easily update the BlueSCSI v2 firmware via a USB cable or through the SD card.
 
+### Which Firmware File to Use
+
+**For most users, choose the Universal firmware file.** It supports all standard BlueSCSI features.
+
+The Audio SPDIF files are only needed if you have a DAC connected for CD audio playback via SPDIF. Using Audio SPDIF firmware without a DAC is harmless but disables I2C support (used for OLED displays and Qwiic accessories).
+
+| Your Hardware | Firmware File |
+|---|---|
+| Pico 1 or Pico 1W | `BlueSCSI_Universal_Pico1_*.uf2` / `.bin` |
+| Pico 2 or Pico 2W | `BlueSCSI_Universal_Pico2_*.uf2` / `.bin` |
+| Pico 1/1W + DAC for SPDIF audio | `BlueSCSI_Pico1_Audio_SPDIF_*.uf2` / `.bin` |
+| Pico 2/2W + DAC for SPDIF audio | `BlueSCSI_Pico2_Audio_SPDIF_*.uf2` / `.bin` |
+
+> [!TIP]
+> If you're unsure which file to pick, **Universal** is almost certainly the right choice.
+
 ### SD Card Method
 
 Requires release **`v2025.07.07`** and later.
