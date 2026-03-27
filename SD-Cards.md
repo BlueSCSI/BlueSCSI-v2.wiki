@@ -27,3 +27,9 @@ These have been tested without issue.
 * Amazon Basics
 * Walmart ONN. SD
 * Newer SanDisk with the latest BlueSCSI FW.
+
+## Cards to Avoid
+
+### Kingston
+
+Kingston SD cards do not fully comply with SD communication standards. Logic analyzer testing has confirmed non-standard behavior on the SD bus, requiring special workaround code in the BlueSCSI firmware. While they may appear to work intermittently, Kingston cards are **not recommended**. Users have reported intermittent read failures (e.g., "General failure reading drive C") that resolved immediately after switching to a different brand.
