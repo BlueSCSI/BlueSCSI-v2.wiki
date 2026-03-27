@@ -3,6 +3,9 @@ Hard Disk image files are placed in the root directory of a `exFAT` (preferred, 
 > [!NOTE]
 > BlueSCSI images are also compatible with the [PiSCSI](https://piscsi.com) and other [[Emulators]].
 
+> [!WARNING]
+> If no image files are present on the SD card, BlueSCSI will operate in **[[RAW Mode]]**, presenting the entire SD card as a single hard drive. Your vintage system may then format the card in its native filesystem (e.g. Amiga FFS, Apple HFS), making it unreadable by modern computers. While raw mode is a valid configuration, most users will want to use image files instead. In raw mode, `bluescsi.ini` is not available and you cannot manage multiple disk images. To avoid raw mode, make sure at least one image file (e.g. `.hda`) is on the SD card before first boot. If you've entered raw mode unintentionally and have no important data on the card, reformat it with the [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) utility and start fresh with an image file.
+
 ### Premade BlueSCSI Images
 
 You can find a list of premade, blanks, and more under the [BlueSCSI Images](BlueSCSI-Images) page.
