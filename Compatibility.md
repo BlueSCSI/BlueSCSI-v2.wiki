@@ -148,6 +148,7 @@ Name of the file with image - ```HD60_C2203.hpi``` .
 * DEC AlphaServer 300 (_Melmac_), tested SRM console, OpenVMS 6.2-1H3, Windows NT 3.51 SP5
 * DEC Alpha PWS a-series, later revision (_MiataGL_) with onboard QLogic 1040 controller (tested in SRM)
 * DEC AlphaServer 800, tested Windows NT 4, OpenVMS 8.4
+* DEC Alphastation 500 400mhz, SRM Console 6.9 & 7.2, installed Tru64 UNIX 5.0
 * Compaq Alphaserver DS10, tested OpenVMS 8.4, Tru64 UNIX, Windows NT4, Windows 2000 RC
 * DEC 3000 600S, Tru64 UNIX 5.0 - installed via ISO and tested in multiuser mode. Internal as well as externally connected.
 * DEC MicroVAX 3100-85, OpenBSD/vax 5.8 - installed via ISO and tested in multiuser. Don't expect blazing performance.
