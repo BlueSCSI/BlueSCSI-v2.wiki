@@ -1,4 +1,4 @@
-BlueSCSI supports up to Fast SCSI up to UltraSCSI FAST20 (up to 18MB/sec synchronous) with overclock.
+BlueSCSI supports up to Fast SCSI up to UltraSCSI FAST20 (Negotiates up to 20MB/sec Narrow and 40MB/sec Wide synchronous) with overclock.
 
 > [!TIP]
 > More details of the FAST20 overclock are here: <https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Ultra-SCSI-Fast20-OverClock>
