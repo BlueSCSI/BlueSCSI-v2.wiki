@@ -32,7 +32,7 @@ That's it. The `System = AS400` preset automatically configures:
 
 AS/400 systems use non-standard sector sizes. Set the block size either in the image filename or in the INI file:
 
-### Via Filename
+### Via Filename (Preferred)
 
 Include the block size in the image filename:
 
@@ -41,19 +41,12 @@ HD0_520.img     # SCSI ID 0, 520-byte sectors
 HD1_522.img     # SCSI ID 1, 522-byte sectors
 ```
 
-### Via INI
+Or via bluescsi.ini file:
 
 ```ini
 [SCSI0]
 BlockSize = 520
 ```
-
-Common block sizes:
-
-| Block Size | Usage |
-|------------|-------|
-| 520 | Most common for AS/400 disk images |
-| 522 | Used by some AS/400 configurations |
 
 ## Configuration Reference
 
