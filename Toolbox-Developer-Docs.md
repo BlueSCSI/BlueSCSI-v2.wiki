@@ -30,6 +30,12 @@ Version `1` is in active development. All breaking changes will be documented in
 
 Below is a high level overview of the main features available with BlueSCSI Toolbox. See the Commands section for detailed information on each command.
 
+### Shared Directory
+
+All file transfer operations (count, list, get, send) operate on the `ToolBoxSharedDir` configured in `bluescsi.ini` (default `/shared`). If the directory does not exist, BlueSCSI will automatically create it on the first file operation. If the directory cannot be created, the command returns `CHECK_CONDITION` with `ILLEGAL_REQUEST`.
+
+The working directory can be overridden at runtime using the `SET_WORKING_DIR` subcommand (see `0xD9` Metadata below).
+
 ### Receiving Files
 
 The Host machine can read files directly off the SD card and write them to the Host.
@@ -386,20 +392,23 @@ Responds with up to 8 bytes (limited by allocation length):
 |-----|-----------------------|----------------------------------------------------------|
 | 0   | CAP_LARGE_TRANSFERS   | Supports transfers larger than 512 bytes for GET_FILE    |
 | 1   | CAP_LARGE_SEND        | Supports block-mode encoding for SEND_FILE_10 (see 0xD4) |
-| 2-7 | Reserved              | Reserved for future use                                  |
+| 2   | CAP_SET_WORKING_DIR   | Supports SET_WORKING_DIR subcommand (see 0xD9 subcommand 0x02) |
+| 3-7 | Reserved              | Reserved for future use                                  |
 
 **CAP_LARGE_TRANSFERS (bit 0):** When set, the device supports multi-block transfers for `BLUESCSI_TOOLBOX_GET_FILE` (`0xD1`). Clients can request multiple 4KB blocks per command using `CDB[6]`.
 
 **CAP_LARGE_SEND (bit 1):** When set, the device supports block-mode encoding for `BLUESCSI_TOOLBOX_SEND_FILE_10` (`0xD4`). Clients can use `CDB[6]` to specify the transfer size in 512-byte blocks, enabling transfers up to ~127KB per command. This significantly improves upload performance. See the `0xD4` command documentation for encoding details.
+
+**CAP_SET_WORKING_DIR (bit 2):** When set, the device supports the `SET_WORKING_DIR` subcommand (`0xD9` subcommand `0x02`), allowing the client to change the working directory for file operations at runtime.
 
 Example CDB (request 8 bytes):
 ```
 D9:01:00:00:00:00:00:00:08:00
 ```
 
-Example Response (API version 0, supports large transfers and large sends):
+Example Response (API version 0, supports large transfers, large sends, and set working dir):
 ```
-00000000  00:03:00:00:00:00:00:00                          '........'
+00000000  00:07:00:00:00:00:00:00                          '........'
 ```
 
 **NOTE**: If the device does not support this subcommand (returns CHECK_CONDITION), assume API version 0 and no capabilities (legacy device).
@@ -407,6 +416,66 @@ Example Response (API version 0, supports large transfers and large sends):
 **Usage**: Toolbox applications should call this command after device discovery to determine which optimizations can be used:
 - If `CAP_LARGE_TRANSFERS` is set, use multi-block requests for faster downloads
 - If `CAP_LARGE_SEND` is set, use block-mode encoding (`CDB[6] > 0`) for faster uploads
+- If `CAP_SET_WORKING_DIR` is set, use `SET_WORKING_DIR` to target a specific directory for file operations (e.g., `/` for firmware uploads)
+
+#### Subcommand `0x02` - Set Working Directory
+
+Changes the working directory for all file operations (count, list, get, send). This allows Toolbox applications to upload files to a specific directory on the SD card (e.g., `/` for firmware updates) instead of the default shared directory.
+
+**NOTE**: This subcommand uses `CDB[8]` as the **data length** (not allocation length). The directory path is sent as SCSI DATA_OUT, not in the CDB.
+
+**CDB Format:**
+
+| Byte | Description                                      |
+|------|--------------------------------------------------|
+| 0    | Command (0xD9)                                   |
+| 1    | Subcommand (0x02)                                |
+| 2-7  | Reserved (set to 0)                              |
+| 8    | Path length in bytes (max 64)                    |
+| 9    | Control                                          |
+
+The path is sent as a DATA_OUT transfer of `CDB[8]` bytes, null-terminated.
+
+- Sending a non-empty path sets the override directory for all subsequent file operations.
+- Sending an empty path (length 0 or empty string) resets to the default `ToolBoxSharedDir`.
+- The override persists until reset or until the BlueSCSI is rebooted.
+
+Example CDB (set directory to `/`, 1 byte path):
+```
+D9:02:00:00:00:00:00:00:01:00
+```
+Data: `/`
+
+Example CDB (reset to default, 0 byte path):
+```
+D9:02:00:00:00:00:00:00:00:00
+```
+
+#### Subcommand `0x03` - Get Working Directory
+
+Returns the current effective working directory for file operations as a null-terminated string. If an override has been set via `SET_WORKING_DIR`, that path is returned. Otherwise, the default `ToolBoxSharedDir` (typically `/shared`) is returned.
+
+**CDB Format:**
+
+| Byte | Description                                      |
+|------|--------------------------------------------------|
+| 0    | Command (0xD9)                                   |
+| 1    | Subcommand (0x03)                                |
+| 2-7  | Reserved (set to 0)                              |
+| 8    | Allocation length (max bytes to return, max 256) |
+| 9    | Control                                          |
+
+The response is a DATA_IN transfer of `CDB[8]` bytes containing the null-terminated path, zero-padded to the allocation length.
+
+Example CDB (request up to 64 bytes):
+```
+D9:03:00:00:00:00:00:00:40:00
+```
+
+Example Response (default directory):
+```
+00000000  2f:73:68:61:72:65:64:00                          '/shared.'
+```
 
 ## Source
 

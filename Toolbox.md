@@ -39,7 +39,7 @@ You can download the BlueSCSI toolbox from [bluescsi.com/toolbox](https://bluesc
 
 This utility allows you to transfer files to and from your SD card to and from your Mac. 
 
-* Create a folder on the root of the SD card called `shared`
+* The `shared` folder on the root of the SD card is created automatically by BlueSCSI when needed. You can also create it manually.
 * Use your modern computer and place files in the `shared` folder of your SD card. You can try this with files downloaded from such sites as [macintoshgarden.org](https://macintoshgarden.org/)
 * Use the Transfer Utility to copy them to your vintage computer.
 * To transfer files from your Mac to the SD card go to `File -> Upload`
