@@ -12,20 +12,6 @@ The simplest way to use RAW mode is to place no image files and one partition on
 
 In this mode here will be no log file - logs will only be available via [[USB Serial|Developers-(Advanced)#usb-serial-debug]] logging. 
 
-## Automated Partition Discovery on MBR Cards
-
-> [!WARNING] 
-> This is a work in progress and not in a release yet!
-
-> [!NOTE]
-> It is useful to create a small initial FAT32 partition of at least 32MB for configuration and log files used by BlueSCSI.
-
-BlueSCSI will automatically find the partitions configured on your drive.
-
-If you would like to use the first partition for configuration and logs you may set `SkipFirstPartition=true` in `bluescsi.ini`.
-
-MBR is limited to 4 partitions.
-
 ## Manual Partitions
 
 > [!NOTE] 
