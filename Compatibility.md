@@ -44,6 +44,10 @@ From the IIsi service manual:
 
 > "The 85C80 [SCSI controller] does not provide the internal SCSI disk drive with termination power; the drive provides the termination power.”
 
+#### Clones
+
+* Power Computing PowerCenter Pro - Adaptec UltraSCSI PCI
+
 #### Mac's with a replacement ROM SIMM
 
 If you are using a 3rd party ROM SIMM in your SE, SE/30 or other Mac with a ROM SIMM slot you may need to modify your System file to enable the machine to boot. If your machine stops at the initial logo review this page for instructions on how to apply the fix: https://www.bigmessowires.com/mac-se30-with-upgraded-rom 
