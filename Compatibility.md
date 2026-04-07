@@ -260,6 +260,9 @@ Tested with Blizzard 1230 firmware 8.2 and 8.5. Older firmware versions might ha
 2. If BlueSCSI is not your lowest ID drive, boot from another disk to HDToolBox and save config. After that the Amiga will find it on boot.
 3. Download [SCSI-Prefs](https://aminet.net/package/driver/media/SCSIPrefs) and enable Synchronous Transfer. You need a clock battery to save settings. 
 
+* Amiga 3000 - ReSDMAC (internal SCSI)
+Tested with BlueSCSI v2 (Pico W). WiFi works. Negotiates synchronous mode at 5 MB/s.
+
 * Amiga A3000/A4000 CyberStorm Mk2 with SCSI module
 1. Use RDBFlags on Aminet to set synchronous mode for a speed boost. Do not use the P5 tools as they do not understand large disks.
 Example: RDBFlags Device cybscsi.device UNIT 1 SYNC
