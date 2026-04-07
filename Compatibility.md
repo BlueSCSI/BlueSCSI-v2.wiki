@@ -451,7 +451,13 @@ BlockSize=512
 
 ### Working
 
-IBM PS/2 Model 56SX type 8556 and Model 56SCL2 type 9556. Internal SCSI on the motherboard, supplies term/bus power. <br>
+IBM PS/2 Model 56SX type 8556 and Model 56SCL2 type 9556. Internal SCSI on the motherboard, supplies term/bus power. Set the system type in `bluescsi.ini`:
+
+```ini
+[SCSI]
+System="Generic"
+```
+<br>
 
 > [!NOTE]
 > The boot drive must be set up from scratch - Reference disk, FDISK, Format, and always set to ID 6. <del> The _System Partition_ on the boot drive appears to have some kind of check that makes the drive setup hardware specific.</del> the BIOS is stored by the _Reference Diskette_ during the initial setup in special HDD partition called IML - _Initial Microcode Load_ - and as that name suggests the BIOS is loaded from there, i.e. from the HDD and not from ROM on the mainboard. IML partition location and size depend on the exact HDD drive parameters, which prevents using image from one drive with another drive having different parameters (for more details: https://ardent-tool.com/IBM_SCSI/SCSI_over_1GB.html). Hence, you don't seem to be able to use an image (with System Partition) from a real harddrive and put it on the BlueSCSI and expect to boot from it. Also, **never ever** open a bootable image on a modern computer (use .hda in the image file name instead of .img which a modern OS might scan or preview)
@@ -462,8 +468,9 @@ For accessing emulated CD-ROM drive images use and install "SCSI CD-ROM Driver D
 
 * The Reference Disk may show the drive size as `???MB` — this appears to be a limitation of the Reference Disk utility with non-IBM drives and does not prevent operation.
 * Keep disk images at or below the largest drive IBM sold for your specific model (e.g., 400MB for the Model 56SX) to avoid potential issues with the Reference Disk utility.
-* IML error `99912` / `19990022` indicates the System Partition is missing or invalid. Use the Reference Disk's _Backup/Restore System Partition_ option to install it.
+* IML error `99912` / `19990022` indicates the System Partition is missing or invalid. Use the Reference Disk's _Backup/Restore System Partition_ option to install it — note that restoring the System Partition may not fully resolve the IML error in all cases.
 * The drive will still boot via _Start Operating System_ even if IML errors appear during POST.
+* ELKS `fdisk` reports the correct drive geometry, which can be useful for verifying the image is presented properly to the host.
 
 ## Intel Professional Workstation LP486E
 
