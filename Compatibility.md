@@ -451,6 +451,13 @@ IBM PS/2 Model 56SX type 8556 and Model 56SCL2 type 9556. Internal SCSI on the m
 
 For accessing emulated CD-ROM drive images use and install "SCSI CD-ROM Driver Disk" (SCSICDRM.EXE) available at https://www.ardent-tool.com/storage/CDROM.html#Instal_IBMCDROM.
 
+#### Additional setup notes
+
+* The Reference Disk may show the drive size as `???MB` — this appears to be a limitation of the Reference Disk utility with non-IBM drives and does not prevent operation.
+* Keep disk images at or below the largest drive IBM sold for your specific model (e.g., 400MB for the Model 56SX) to avoid potential issues with the Reference Disk utility.
+* IML error `99912` / `19990022` indicates the System Partition is missing or invalid. Use the Reference Disk's _Backup/Restore System Partition_ option to install it.
+* The drive will still boot via _Start Operating System_ even if IML errors appear during POST.
+
 ## Intel Professional Workstation LP486E
 
 ### Working
