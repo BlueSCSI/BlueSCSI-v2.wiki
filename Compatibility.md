@@ -305,9 +305,12 @@ Works out of the box! :))
 * DataFlyer Plus (Revision 2.3) SCSI
 
 * Amiga 2000 with TRUMPCARD SCSI Interface
-Make an Amiga disk image 100Mb with Disk Jockey, and put the following in the bluescsi.ini file on the SD card. Make a fresh copy of the TRUMPCARD setup utilities disk. Boot from the TRUMPCARD disk, and manually select the Conner 100Mb drive in the types menu. Follow the TRUMPCARD instructions as written from there, and it should boot Workbench!
+Use a 100MB Amiga disk image. You must use a fresh copy of the TRUMPCARD setup utilities floppy, as it auto-installs only the first time. Boot Workbench from floppy, then select the Conner 100MB drive in the TRUMPCARD drive type menu. Follow the TRUMPCARD instructions from there and it will boot independently.
+
+```ini
 [SCSI]
-EnableSCSI2=0 ; 
+EnableSCSI2=0
+```
 
 ## Commodore 8-bit
 
