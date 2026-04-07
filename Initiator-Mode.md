@@ -100,6 +100,17 @@ To use BlueSCSI as a Target again, the two jumpers must be moved back.  Remove t
 
 Removable devices such as CD's or Zip disks will eject after imaging. New media can be inserted and will be imaged.
 
+### Migrating from SCSI2SD
+
+If you have an existing SCSI2SD setup and want to migrate to BlueSCSI, Initiator Mode is the easiest way to copy your disk images across:
+
+1. Connect the SCSI2SD to BlueSCSI's SCSI bus (mind termination as described above)
+2. Put BlueSCSI in Initiator Mode following the steps for your hardware version
+3. BlueSCSI will scan the bus and copy each detected SCSI image to its SD card
+4. The resulting `HDX0_imaged.hda` files are in native BlueSCSI format and can be used directly in Target Mode
+
+This is generally easier than extracting and converting images with desktop tools, especially on Windows where raw disk access utilities are limited.
+
 ### Adapters
 
 Many times you may need to adapt the 50 pin SCSI cable to something that matches your target device:
