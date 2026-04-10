@@ -10,6 +10,7 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 * [DOS](#dos)
 * [Windows](#windows)
 * [Linux & IRIX](#linux--irix)
+* [FM Towns](#fm-towns)
 
 ## Emulators
 ### Macintosh
@@ -112,6 +113,10 @@ Please follow along here
 # Linux & IRIX
 
 <https://github.com/SonnyJim/bstoolbox>
+
+# FM Towns
+
+<https://github.com/lecariboumasque/fmtownscdmenu> 
 
 # Web
 
