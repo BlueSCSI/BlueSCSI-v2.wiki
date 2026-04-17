@@ -1,5 +1,7 @@
 ## Initiator Mode
 
+*This is the guide to cloning physical SCSI drives - hard drives, CD-ROMs, Zip/Jaz, MO, and other SCSI devices - to image files using BlueSCSI.*
+
 ### What Is Initiator Mode?
 
 "Initiator" is the SCSI term for a "Host Device", or "The device which initiates communication on the SCSI bus".  For reference, "Target" is the SCSI term for a device like a Hard Drive, CD-ROM, Tape Drive, etc.  A Target is the device which the Initiator is attempting to communicate with. 
