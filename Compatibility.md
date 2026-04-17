@@ -528,7 +528,8 @@ HeadsPerCylinder=4 ; Any small value should work such as 4, 6, 8
 
 ### Working
 
-FM Towns II FRESH E
+* FM Towns II FRESH E
+* FM Towns UX - external via the rear Centronics 50 port, using an IDC-to-Centronics cable to a BlueSCSI v2 Desktop
 
 ## X68000
 
