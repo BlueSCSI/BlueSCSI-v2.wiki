@@ -467,6 +467,11 @@ System="Generic"
 
 For accessing emulated CD-ROM drive images use and install "SCSI CD-ROM Driver Disk" (SCSICDRM.EXE) available at https://www.ardent-tool.com/storage/CDROM.html#Instal_IBMCDROM.
 
+IBM PS/2 Model 80 with a Tribble SCSI adapter card, OS/2 3.x — tested with the CD changer workflow (cycling through multiple CD images via the eject command).
+
+> [!NOTE]
+> When using the CD changer feature on OS/2 3.x, set `ReinsertAfterEject` on the CD-ROM's per-device section in `bluescsi.ini`.
+
 #### Additional setup notes
 
 * The Reference Disk may show the drive size as `???MB` — this appears to be a limitation of the Reference Disk utility with non-IBM drives and does not prevent operation.
