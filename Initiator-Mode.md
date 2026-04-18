@@ -172,10 +172,11 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Seagate ST-1480N
 * Seagate ST-150176LC
 * Seagate ST-157N
-* Seagate ST-19101W (with adapter)
+* Seagate ST-19101W (with adapter; original drive was corrupted, but vintage OS recognized some data on the image)
 * Seagate ST-296N
 * Seagate ST-32151N
 * Seagate ST-3283N
+* Seagate ST-39173W (with adapter; original drive was corrupted, but vintage OS recognized some data on the image)
 * Seagate ST-5108N
 * SyQuest EZ135S 135MB removable platter harddrive
 * Toshiba MK2326FB 340MB 2.5" SCSI (40 pin, 2mm) harddrive
