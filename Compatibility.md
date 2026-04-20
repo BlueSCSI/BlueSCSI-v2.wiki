@@ -417,6 +417,9 @@ Akai samplers and MPC units often (always?) use SCSI ID 6 to identify themselves
 
 ### Working
 
+#### Roland
+* VS-880 Digital Studio Workstation (BlueSCSI v2 DB25 powered directly from the SCSI bus)
+
 #### Yamaha
 * AW4416 - Hard disk multitrack recorder
 
