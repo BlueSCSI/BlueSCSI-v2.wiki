@@ -7,7 +7,8 @@ BlueSCSI can emulate a SCSI Printer device, specifically a LaserWriter IISC. Thi
 
 ### BlueSCSI
 
-Create a folder on the root of the SD card named `PR#` where `#` is the SCSI ID, eg: `PR4` would be a printer on SCSI ID 4.
+Create a folder on the root of the SD card named `PR#` where `#` is the SCSI ID.
+* `PR4` would be a printer on SCSI ID 4.
 
 This folder will be used as the "spooler" folder where print jobs will land. Each page will be it's own file `print_0000.bin`.
 
