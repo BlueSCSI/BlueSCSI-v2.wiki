@@ -4,7 +4,7 @@
 * [Apple IIe PDS card](#AppleII)
 * [Apple IIgs](#IIGS)
 * [PC Compatible](#PC)
-* [Sharp X68000](X68000)
+* [Sharp X68000](#X68000)
 * [A/UX](#AUX)
 * [DIY Disk Images](#Custom)
 
