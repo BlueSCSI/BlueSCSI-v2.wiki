@@ -16,6 +16,8 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 
 * PowerBook 140/170, 180, 520/540
 
+* PowerBook Duo 2300, when configured for SCSI mode (Duo 2300 is IDE-native)
+
 * PowerBook Wallstreet, via external SCSI port
 
 #### NuBus SCSI Cards
