@@ -53,3 +53,12 @@ If you just spent hours making a disk image and your BlueSCSI says it's Not a Va
 ### WinUAE
 
 WinUAE is able to load images and create them - <https://www.winuae.net/>
+
+### HDF (UAE hardfile) vs full disk images
+
+BlueSCSI does not check file extensions, but the contents matter. UAE produces two kinds of `.hdf`:
+
+* **Hardfile** (UAE default): contains only the filesystem, with no RDB or partition table. Will not boot on real Amigas via BlueSCSI.
+* **RDB / whole-disk image**: contains the full disk layout including RDB. Works on BlueSCSI.
+
+If your `.hdf` won't boot, check whether it's a hardfile. To convert, mount it under WinUAE and copy the contents into a fresh RDB-formatted image.
