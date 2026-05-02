@@ -176,6 +176,7 @@ BlockSize=512
 * Sun SPARCstation IPX, tested in firmware (PROM v2.4), SunOS 4.1.4, and Solaris 2.6
 * Sun SPARCstation 20, tested in firmware and Solaris 8
 * RDI PowerLite 50 (SPARC Laptop, 50MHZ SuperSPARC CPU, Solaris 2.6, Powerbook BlueSCSI version emulating two drives that were previously imaged via initiator mode)
+* SPARCengine Ultra AXi (BlueSCSI Ultra Wide), tested with Solaris 7. Requires firmware v2026.04.19-dev or later for hard disk and CD-ROM enumeration.
 
 #### Hard drives
 
