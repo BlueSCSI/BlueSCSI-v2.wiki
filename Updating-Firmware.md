@@ -40,7 +40,7 @@ Requires release **`v2025.07.07`** and later.
 > [!NOTE]
 > **Windows users:** Windows may display an error message (often around 40% progress) such as "An unexpected error is keeping you from copying the file" when copying the `.uf2` file. **This is normal and expected.** The Pico ejects itself as soon as the firmware is received, which Windows interprets as a copy failure. The flash has completed successfully — check the `log.txt` file on your SD card to confirm the new version.
 
-* If you're still having an issue you can use the [flash_nuke.uf2](https://github.com/dwelch67/raspberrypi-pico/blob/main/flash_nuke.uf2) file to completely wipe the Pico and start over. This is usually unnecessary but easy to try if you are experiencing an odd issue.
+* If you're still having an issue you can use the [flash_nuke.uf2](https://datasheets.raspberrypi.com/soft/flash_nuke.uf2) file to completely wipe the Pico and start over. This is usually unnecessary but easy to try if you are experiencing an odd issue.
 
 > **Note**: There are many power-only USB cables that will **not** work as they do not transmit data. If you have an issue please try a different cable.
 
