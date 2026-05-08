@@ -84,6 +84,7 @@ These macs have a Fast SCSI 10MB/sec bus and can take full advantage of BlueSCSI
 * Apple Hi-Speed SCSI Card
 * CMS II SCSI Card
 * GG Labs SCSI Card
+* [DosFox's FoxSCSI](https://github.com/DosFox1/FoxSCSI---An-Apple-ii-SCSI-Card-) - clone of Apple Rev C SCSI Card, with termination power
 
 ## Pippin Prototype
 
