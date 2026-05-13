@@ -107,7 +107,7 @@ System="Generic"
 
 * O2 - IRIX 6.5.30
 * Fuel - IRIX 6.5.30
-* Indigo 2 - IRIX 6.5.30 - with 'PhaseChangeDelay = 15' in bluescsi.ini when SCSI2 is enabled
+* Indigo 2 - IRIX 6.5.30 - with 'PhaseChangeDelay = 15' in bluescsi.ini when EnableSCSI2=1 is enabled (Otherwise disable SCSI2)
 
 ## IBM RS/6000
 
