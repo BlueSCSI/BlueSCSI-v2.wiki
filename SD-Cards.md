@@ -1,5 +1,8 @@
 The choice of SD card is important to get the most out of your BlueSCSI, especially if you are trying to achieve sync 20-40MB/sec performance.
 
+> [!TIP]
+> A bad SD card often does not look like an SD card problem. If your BlueSCSI is producing no `log.txt`, an empty `log.txt`, refusing to enumerate as USB serial, dropping off the SCSI bus, or throwing CRC errors, swap in a card from the **Recommended cards** list below before troubleshooting further. Users routinely cycle through several cards from the same brand without success; trying a different brand is more useful than trying another card from the same line. See also the [[Troubleshooting]] page.
+
 ## First
 
 * Always format a new card with the [SD Card Formatter](https://www.sdcard.org/downloads/formatter/) tool - full overwrite format.

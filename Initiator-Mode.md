@@ -25,8 +25,13 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
 
 ### Instructions
 
+> [!IMPORTANT]
+> Update to the latest firmware before starting. See [[Updating Firmware]].
+
 * Initiator Mode **requires** BlueSCSI Ultra, BlueSCSI Ultra Wide, or a Desktop BlueSCSI version 2023.09a, 2023.10a, or later.
-* Use the latest firmware.
+
+> [!TIP]
+> Start with a known-good, short (under 1 meter) SCSI cable. Old or marginal cables are the single most common cause of imaging failures in Initiator Mode, and they typically show up as `scsiHostWrite: sent N bytes, expected M` lines in `log.txt`. If you see that signature, swap the cable before suspecting the drive or firmware.
 
 > [!NOTE]
 > It is recommended you monitor the [USB Serial](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial) output on your computer to see progress and inspect errors while the image process is running.
@@ -35,30 +40,32 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
 
 
 ## Follow These Steps for BlueSCSI Ultra and Ultra Wide:
-1.  Install the SD card you would like to use for making backup images
-2.  Set the DIP switch labeled "Initiator Mode" to "ON" (this means the switch is closer to the words "Initiator Mode" on the PCB)
-3.  Ensure the PWR_ON jumper is installed
-4.  Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
-5.  **NOTE:** Remember termination considerations, both ends of the bus need to be terminated
+1.  Update to the latest firmware. See [[Updating Firmware]].
+2.  Install the SD card you would like to use for making backup images
+3.  Set the DIP switch labeled "Initiator Mode" to "ON" (this means the switch is closer to the words "Initiator Mode" on the PCB)
+4.  Ensure the PWR_ON jumper is installed
+5.  Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
+6.  **NOTE:** Remember termination considerations, both ends of the bus need to be terminated
   * Some Target devices can terminate the bus, but require Termination Power to do so
   * BlueSCSI Ultra and Ultra Wide can send power to the Termination Power line with the `Back Feed` jumper set
-6.  Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this)
-7.  Apply Power to BlueSCSI
+7.  Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this)
+8.  Apply Power to BlueSCSI
   * Power can be via USB-C or the Molex / Berg(floppy type) connectors on the BlueSCSI
     * If using USB-C, the power adapter needs to be able to supply at least 2 amps
   * BlueSCSI will now scan the bus for Targets
   * During Target scan, LED D6 will blink regularly
   * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
   * You can connect a USB-C cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
-8. When a Target device is discovered by BlueSCSI, the drive image process starts
+9. When a Target device is discovered by BlueSCSI, the drive image process starts
   * LED D6 will blink more rapidly during data copy
   * Data transfer speed will vary substantially per Target device
-9.  After data copy is complete, LED D6 will blink slowly again and continue scanning the bus until power is removed
-10. Assuming there is only one Target device on the bus (multiple are supported), after the fast blinking stops and slow blinking is seen again power can be removed at any time
+10.  After data copy is complete, LED D6 will blink slowly again and continue scanning the bus until power is removed
+11. Assuming there is only one Target device on the bus (multiple are supported), after the fast blinking stops and slow blinking is seen again power can be removed at any time
   * If you have several Targets, it's best to wait for at least 30 seconds of slow blinking before removing power from everything to ensure that BlueSCSI has started and completed the copy process across all Targets
 
 ## Follow These Steps for BlueSCSI Desktop 50-pin:
-1.  On your SD card, create a file named `bluescsi.ini` with the following contents:
+1. Update to the latest firmware. See [[Updating Firmware]].
+2. On your SD card, create a file named `bluescsi.ini` with the following contents:
 
 ```ini
 [SCSI]
@@ -66,30 +73,30 @@ InitiatorMode=1
 EnableUSBMassStorage=0
 ```
 
-2. Install the SD card into BlueSCSI
-3. Move the jumper labeled `Initiator` and `Target` to the `Initiator` side
+3. Install the SD card into BlueSCSI
+4. Move the jumper labeled `Initiator` and `Target` to the `Initiator` side
 ![Initiator](https://github.com/user-attachments/assets/c41bd5d8-8d2f-407c-b47f-48d4726b0bda)
-4. Install a jumper on the standalone `Initiator` jumper near a screw hole toward the middle of the board (by C21, C15)
+5. Install a jumper on the standalone `Initiator` jumper near a screw hole toward the middle of the board (by C21, C15)
 ![Initiator_Mode](https://github.com/user-attachments/assets/388ed4aa-2caa-4667-86a9-1c0da92def77)
-5. Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
-6. **NOTE:** Remember termination considerations, both ends of the bus need to be terminated
+6. Connect your BlueSCSI to the Target device of your choosing (probably a hard drive), using any necessary SCSI connector adapters
+7. **NOTE:** Remember termination considerations, both ends of the bus need to be terminated
   * Some Target devices can terminate the bus, but require Termination Power to do so
   * BlueSCSI can send power to the Termination Power line with the `Back Feed` jumper set, when powered via the floppy power connector or USB-C (2023.09a only).  2023.10a can be powered via MicroUSB on the Pico.
   * BlueSCSI has a built-in terminator that can terminate one side of the bus, set `TRM_ON` by the SCSI connector
 ![Termination_On](https://github.com/user-attachments/assets/b1c2e72d-d072-4593-a350-b744f6aa45f6)
-7. Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this, as they usually also include a floppy power connector)
+8. Power your Target with whatever setup is necessary (Old ATX power supplies are handy for this, as they usually also include a floppy power connector)
 ![Full_Setup](https://github.com/user-attachments/assets/dc58f905-d7d6-4525-b80f-e747e0703403)
-8. Apply Power to BlueSCSI
+9. Apply Power to BlueSCSI
   * Power can be via USB power, SCSI Bus (if target device supplies TERM Power), or the Berg(floppy type) connector on the BlueSCSI
   * BlueSCSI will now scan the bus for Targets
   * During Target scan, the ACT LED will blink regularly
   * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
   * You can connect a USB cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
-9. When a Target device is discovered by BlueSCSI, the drive image process starts
+10. When a Target device is discovered by BlueSCSI, the drive image process starts
   * The ACT LED will blink more rapidly during data copy
   * Testing has achieved up to 3 megabytes per second of transfer speed during data copy, but this will vary substantially per Target device
-10. After data copy is complete, the ACT LED will blink slowly again and continue scanning the bus until power is removed
-11. Assuming there is only one Target device on the bus (multiple are supported), after the fast blinking stops and slow blinking is seen again power can be removed at any time
+11. After data copy is complete, the ACT LED will blink slowly again and continue scanning the bus until power is removed
+12. Assuming there is only one Target device on the bus (multiple are supported), after the fast blinking stops and slow blinking is seen again power can be removed at any time
   * If you have several Targets, it's best to wait for at least 30 seconds of slow blinking before removing power from everything to ensure that BlueSCSI has started and completed the copy process across all Targets
 
 ### After The Copy
@@ -118,6 +125,16 @@ This is generally easier than extracting and converting images with desktop tool
 Many times you may need to adapt the 50 pin SCSI cable to something that matches your target device:
 
 * [40 to 50 pin SCSI adapter](40-Pin-to-50-Pin-SCSI-Adapter-wiring)
+
+### What to do if imaging fails or stalls
+
+Before debugging deeper, treat cabling as the prime suspect. Old SCSI ribbon and IDC cables degrade with age and corrosion, and a marginal cable that worked years ago in a different machine is often the root cause of "weird" imaging errors today.
+
+* Replace the cable with a known-good, short (under 1 meter) SCSI cable.
+* Re-seat both connectors and verify the keying / pin 1 orientation.
+* Verify termination on both ends of the bus.
+* Re-check the `log.txt` file. The signature `scsiHostWrite: sent N bytes, expected M` almost always indicates a cable problem (the target dropped out of the DATA_OUT phase mid-transfer), not a firmware or drive bug.
+* Only after a fresh cable still fails should you suspect the target drive itself.
 
 ### What to do if sectors fail
 
