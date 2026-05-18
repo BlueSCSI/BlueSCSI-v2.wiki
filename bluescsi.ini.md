@@ -151,7 +151,7 @@ Make the SD card appear as a USB drive when connected to a computer.
 
 When enabled and BlueSCSI is connected via USB to a computer, the SD card appears as a removable USB drive. This allows easy file transfer and management of disk images. Warning: Make sure the vintage computer is powered off before connecting USB, as simultaneous access can corrupt the SD card.
 
-**Default:** `disabled`
+**Default:** `enabled`
 
 ## EnableUnitAttention
 
