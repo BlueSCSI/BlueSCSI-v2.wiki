@@ -12,9 +12,7 @@ The Audio SPDIF files are only needed if you have a DAC connected for CD audio p
 | Pico 2 or Pico 2W | `BlueSCSI_Universal_Pico2_*.uf2` / `.bin` |
 | Pico 1/1W + DAC for SPDIF audio | `BlueSCSI_Pico1_Audio_SPDIF_*.uf2` / `.bin` |
 | Pico 2/2W + DAC for SPDIF audio | `BlueSCSI_Pico2_Audio_SPDIF_*.uf2` / `.bin` |
-
-> [!TIP]
-> If you're unsure which file to pick, **Universal** is almost certainly the right choice.
+| Ultra/Ultra Wide | `BlueSCSI_Ultra*.uf2` / `BlueSCSI_Ultra_Wide*.uf2` |
 
 ### SD Card Method
 
