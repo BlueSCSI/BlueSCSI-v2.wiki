@@ -12,9 +12,9 @@ For selecting Initiator/Target mode. Jumper must be installed for desired role, 
 
 **Note:** This setting is only present on Desktop style BlueSCSI hardware, versions 2023.09a and later.  It is not present on DB25, PowerBook, or C50.
 
-## BOOTSEL (Located on the Raspberry Pi Pico board)
+## BOOT/BOOTSEL
 
-Use this button to enter flashing mode. Hold the button and plug in a USB cable from your computer into the Pico's USB port. The Pico module will appear as a USB drive on your computer. You can now flash the Pico board by copying or dragging `.uf2` files onto this drive. Once a file has been copied the Pico will automatically eject and restart. You can find these `.uf2` files and additional details on the [[Updating Firmware]].
+Use this button to enter flashing mode. Hold the button and plug in a USB cable from your computer into the USB port. The BlueSCSI will appear as a USB drive on your computer. You can now flash the BlueSCSI by copying or dragging `.uf2` files onto this drive. Once a file has been copied the BlueSCSI will automatically eject and restart. You can find these `.uf2` files and additional details on the [[Updating Firmware]].
 
 ## SW1
 
