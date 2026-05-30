@@ -255,6 +255,9 @@ There is a <a href="https://www.hddriver.net/en/news.html#hddriver_12_patch">pot
 
 ## Amiga
 
+> [!NOTE]
+> If you have an `33c93` series SCSI chip and having issues please see [this note](#a-note-on-the-amwd-33c93-ab-scsi-chips)
+
 ### Working
 
 * Amiga Blizzard 1230 IV with SCSI kit - 
