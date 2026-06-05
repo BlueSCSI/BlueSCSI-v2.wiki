@@ -11,7 +11,7 @@ There are two paths depending on your board:
 
 BlueSCSI Ultra uses the dedicated **Ultra Audio Board** for I2S audio output. This board only works with Ultra and is not compatible with the Pico based BlueSCSI v2.
 
-Flash the standard Ultra firmware (`BlueSCSI_Ultra*.uf2`); audio support is included in the Ultra build. CD audio is then controlled by the same `EnableCDAudio` setting in [bluescsi.ini](bluescsi.ini).
+Flash the standard Ultra firmware (`BlueSCSI_Ultra*.uf2`); audio support is included in the Ultra build.
 
 ## BlueSCSI v2 (S/PDIF)
 
