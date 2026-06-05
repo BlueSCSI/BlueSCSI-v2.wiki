@@ -26,6 +26,7 @@
   * [Buttons](Buttons)
   * [Initiator Mode](Initiator-Mode)
   * [ROM Drive](ROM-Drive)
+  * [CD Audio Output](Audio)
   * [Ultra Expansion Hats](Ultra-Expansion-Hats)
 * Developers
   * [Developer Notes](Developers-(Advanced))
