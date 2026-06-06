@@ -16,7 +16,7 @@ The BlueSCSI uses a Raspberry Pi Pico 1 (RP2040) or Pico 2 (RP2350) board and a 
 
 You can use premade image files created by members of the community or create your own, check out the [BlueSCSI Images](BlueSCSI-Images) page for details. Disk image files must be named using a **special naming convention** so the BlueSCSI understands what type of device the image file is emulating (hard drive, optical disc, removable disk, etc). These file names also designate the SCSI ID, LUN and sector size of the disk image. Please see the [[Usage]] page for helpful examples of how to name your disk images.
 
-The BlueSCSI can be **powered** by the SCSI termination power provided by your computer's SCSI controller. In some cases you may only need to plug in the SCSI connection for your BlueSCSI to work. However, if your system doesn't have termination power, you can instead power the BlueSCSI via a Berg power cable _(Desktop model only)_ or via a USB cable connected to the Raspberry Pico Board. The `log.txt` file on the BlueSCSI's SD card will record the voltage detected on the Pico board to help you troubleshoot any low power problems.
+The BlueSCSI can be **powered** by the SCSI termination power provided by your computer's SCSI controller. In some cases you may only need to plug in the SCSI connection for your BlueSCSI to work. However, if your system doesn't have termination power, you can instead power the BlueSCSI via a Berg (floppy drive) power cable _(Desktop model only)_ or via a USB cable connected to the Raspberry Pico Board. The `log.txt` file on the BlueSCSI's SD card will record the voltage detected on the Pico board to help you troubleshoot any low power problems.
 
 ## Looking for Support?
 
