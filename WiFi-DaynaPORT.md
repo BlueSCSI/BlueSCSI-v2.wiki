@@ -8,7 +8,10 @@ You’ll need the following to get started:
   - A Macintosh with System 6 or 7 installed or Atari ST
   - At least **2.5 MB of RAM** — the DaynaPORT installer and drivers will not run on a 1 MB Mac (e.g. a stock Mac SE). Upgrade to at least 4 MB before attempting WiFi setup.
   - It has been [reported and confirmed](https://tinkerdifferent.com/threads/mac-os-8-1-on-se-30-and-rascsi-daynaport.1900/) that even System 8.1 will work but you have to choose "Custom" installation with the Daynaport Installer and select only the driver
-  - There are drivers for [DOS](https://github.com/mbbrutman/daynaport-dos-packet-driver) and [Amiga](WiFi-Amiga)  is available as well - 
+
+## Non-Macintosh Systems
+
+There are drivers for [DOS](https://github.com/mbbrutman/daynaport-dos-packet-driver), [Amiga](WiFi-Amiga), and [Linux 2.0](https://github.com/jflitton/daynaport-scsilink-linux-driver).
 
 ## Hardware and Wi-Fi Configuration
 
