@@ -12,7 +12,7 @@ You can find a list of premade, blanks, and more under the [BlueSCSI Images](Blu
 
 ### Image Files
 
-The naming convention is as follows (file name max 64 characters). Note you may use multiple images at a time with different SCSI ID's.
+The naming convention is as follows (file name max 64 characters). Note you may use multiple images at a time with different SCSI IDs.
 
 `HDxy_512.hda`, `CDxy_2048.iso`
 
@@ -51,7 +51,7 @@ Other examples:
 
 `HD10_512.hda` - Hard Disk at SCSI ID 1, LUN 0, sector size of 512.
 
-`HD6 - System 7 Quada 700.hda` - HD at SCSI ID 6, LUN 0, and 512 sector size.
+`HD6 - System 7 Quadra 700.hda` - HD at SCSI ID 6, LUN 0, and 512 sector size.
 
 `HD50_512 System 6.0.8L LC.hda` - Hard Disk at SCSI ID 5, LUN 0, sector size of 512. Text between block size and .hda is ignored.
 
