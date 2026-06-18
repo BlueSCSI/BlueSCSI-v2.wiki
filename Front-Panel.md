@@ -1,0 +1,19 @@
+BlueSCSI front panel is an option hardware add-on that includes a Web interface for managing your BlueSCSI along with buttons and a screen for managing the BlueSCSI. 
+
+> [!NOTE]
+> This front-panel and web interface is in beta, so feedback is welcome!
+
+The front panel works on all BlueSCSI models - very early BlueSCSI models or models without a QWIIC connector will need one soldered on. Models from 2023.10a+ have this connector. 
+
+## Features
+
+* Upload files to the SD card over Wi-Fi
+* Download files from the SD card
+* Update firmware (BlueSCSI firmware and front panel)
+* Edit the .ini file
+* Eject/Inject CD's
+* and more!
+
+## Updating
+
+Currently you will need to flash either the `*-v2.bin` or `*-ultra.bin` file depending on which BlueSCSI you want to use it with. The front panel has both I2C and SPI ports for both v2 and Ultra models.
