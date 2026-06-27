@@ -581,7 +581,7 @@ Note the AM33C93A, AM33C93B, WD33C93A, WD33C93B which are common on Amiga and ot
 
 A longer phase change delay is needed (longer than the SCSI spec) for these chips. You can set this via the .ini file:
 
-``ini
+```ini
 [SCSI]
 PhaseChangeDelay = 15 ; if still having issues bump it by 5-10 till stable
 ```
@@ -594,7 +594,8 @@ Users were using `EnableSCSI2=false` but that should be avoided and was just mas
 
 ### Working
 
-CPS3
+* CPS3
+* Konami GV - Requires CD images to be placed within a folder called CD4 as the system BIOS will not boot from any other SCSI ID.
 
 ## PC-9801
 
