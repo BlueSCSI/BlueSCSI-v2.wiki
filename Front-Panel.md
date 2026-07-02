@@ -22,5 +22,7 @@ Currently you will need to flash either the `*-v2.bin` or `*-ultra.bin` file dep
 Please note that usage with BlueSCSI v2 requires the addition of an option line in your bluescsi.ini file to enable communications with the front panel. Under the [SCSI] section, add the line EnableFrontPanel=true
 
 `[SCSI]`
+  
 `...`
+  
 `EnableFrontPanel=true`
