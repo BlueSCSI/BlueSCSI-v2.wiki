@@ -34,9 +34,9 @@ The front panel includes WiFi capability for remote management through a web bro
 Initial WiFi Setup
 On first boot (or after a WiFi reset), the front panel creates its own WiFi access point:
 
-SSID: BlueSCSI-FrontPanel
-Password: frontpanel123
-IP Address: 192.168.4.1
-Hostname (Zeroconf/mDNS): bluescsi.local
+SSID: BlueSCSI-FrontPanel<br>
+Password: frontpanel123<br>
+IP Address: 192.168.4.1<br>
+Hostname (Zeroconf/mDNS): bluescsi.local<br>
 
 Once you have connected using the above details you can then enter your own WiFi details so the front panel connects to your personal WiFi on every boot.
