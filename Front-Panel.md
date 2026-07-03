@@ -26,3 +26,17 @@ Please note that usage with BlueSCSI v2 requires the addition of an option line 
 `...`
   
 `EnableFrontPanel=true`
+
+## Wifi
+
+The front panel includes WiFi capability for remote management through a web browser.
+
+Initial WiFi Setup
+On first boot (or after a WiFi reset), the front panel creates its own WiFi access point:
+
+SSID: BlueSCSI-FrontPanel
+Password: frontpanel123
+IP Address: 192.168.4.1
+Hostname (Zeroconf/mDNS): bluescsi.local
+
+Once you have connected using the above details you can then enter your own WiFi details so the front panel connects to your personal WiFi on every boot.
