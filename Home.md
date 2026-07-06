@@ -2,7 +2,7 @@
 
 BlueSCSI is an open source, open hardware, and open design SCSI solution for vintage computers. It's designed to replace a SCSI hard drive inside of your vintage computer or device, but it can also do so much more! 
 
-It is built by a community of makers, and you! Checkout the announcements for the [BlueSCSI v2](https://bluescsi.com/v2) and [BlueSCSI Ultra](https://bluescsi.com/ultra).
+It is built by a community of makers, and you! Check out the announcements for the [BlueSCSI v2](https://bluescsi.com/v2) and [BlueSCSI Ultra](https://bluescsi.com/ultra).
 
 ## Just received a BlueSCSI?
 
