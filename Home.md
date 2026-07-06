@@ -2,14 +2,14 @@
 
 BlueSCSI is an open source, open hardware, and open design SCSI solution for vintage computers. It's designed to replace a SCSI hard drive inside of your vintage computer or device, but it can also do so much more! 
 
-It is built by a community of makers, and you! Checkout the BlueSCSI v2 announcement [here.](https://bluescsi.com/v2)
+It is built by a community of makers, and you! Checkout the announcements [BlueSCSI v2](https://bluescsi.com/v2) and [BlueSCSI Ultra](https://bluescsi.com/ultra)
 
 ## Just received a BlueSCSI?
 
 > [!NOTE] 
 > If you received a BlueSCSI kit, please refer to these [[Kit Assembly Instructions]].
 
-This section will help get you started using your BlueSCSI. This wiki has plenty of helpful pages located on the sidebar of this page, in addition you can use the search function to help find a topic.
+This section will help get you started with using your BlueSCSI. This wiki has plenty of helpful pages located on the sidebar of this page, in addition you can use the search function to help find a topic.
 
 ### How does it work?
 The BlueSCSI uses a Raspberry Pi Pico 1 (RP2040) or Pico 2 (RP2350) board and a SD card to emulate the functionality of a hard drive, CD drive, removable storage drive, or even a floppy drive! This is accomplished by using **disk image files** on your SD card. These image files are presented to your vintage computer or device as a real SCSI drive, so your system is unaware it's actually using a modern BlueSCSI. You can even use multiple disk images and disk types (hard drive, CD, etc.) at the same time.
