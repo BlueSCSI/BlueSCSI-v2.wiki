@@ -15,7 +15,8 @@ While it is possible to hand assemble them, we recommend having a vendor like JL
 
 The BOM (Bill of Materials) and PNP (Pick and Place) files for each board are in the `cc-nc-hardware` folder as well.
 
-**Note**: If you are using a service like JLCPCB to assemble and find something out of stock please head over to the [Build It Yourself Discussions](https://github.com/BlueSCSI/BlueSCSI-v2/discussions/categories/build-it-yourself) for possible substitutions.
+> [!NOTE]
+> If you are using a service like JLCPCB to assemble and find something out of stock please head over to the [Build It Yourself Discussions](https://github.com/BlueSCSI/BlueSCSI-v2/discussions/categories/build-it-yourself) for possible substitutions.
 
 ### Through hole components:
 
@@ -26,7 +27,8 @@ The BOM (Bill of Materials) and PNP (Pick and Place) files for each board are in
 * 50 pin right angle connector(2x25, 2.54 pitch)
 * Right angle berg connector
 
-> **Note:** You can substitute berg connector and 50pin connector with normal pin headers, but attention to polarity is required.
+> [!NOTE]
+> You can substitute berg connector and 50pin connector with normal pin headers, but attention to polarity is required.
 
 #### Part Numbers from various vendors
 
