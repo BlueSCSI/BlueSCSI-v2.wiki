@@ -39,4 +39,4 @@ Password: frontpanel123<br>
 IP Address: 192.168.4.1<br>
 Hostname (Zeroconf/mDNS): bluescsi.local<br>
 
-Once you have connected using the above details you can then enter your own WiFi details so the front panel connects to your personal WiFi on every boot.
+Once you have connected using the above details you can then enter your own WiFi details so the front panel connects to your personal WiFi on every boot. If you need to reset your WiFi status (back to the default AP mode) for any reason you can use the front buttons to navigate the settings menu. Then choose the WiFi Submenu and then choose Reset WiFi.
