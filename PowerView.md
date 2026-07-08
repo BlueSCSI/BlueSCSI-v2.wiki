@@ -48,14 +48,14 @@ Patched: (url coming soon)
 Unpatched version 2.1 - <https://macintoshgarden.org/apps/radius-powerview-driver-101> - A more limited set of computers.
 
 
-## Compatibility
+### Compatibility
 
 As you test please fill in compatibility below
 
-### Patched
+#### Patched
 * Quadra 700
 
-### Unpatched
+#### Unpatched
 * SE/30
 
 ## History
