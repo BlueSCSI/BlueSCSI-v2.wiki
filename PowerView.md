@@ -2,7 +2,8 @@ Any BlueSCSI v2 or Ultra can emulate a PowerView SCSI Video card for Macintosh.
 
 The PowerView SCSI Video card allowed many Macintosh computers to have a second monitor over SCSI.
 
-NOTE: This feature is in private beta till we get a few more testers.
+> [!NOTE]
+> This feature is in private beta till we get a few more testers.
 
 ## Setup
 
@@ -22,9 +23,10 @@ Create a file on the root of your SD card named `VD3.hda` for a PowerView on SCS
 
 ### Vintage Mac
 
-Install the PowerView extension. For links see below.
+Install the PowerView Control Panel. For links see below.
 
-NOTE: If you want wider support you must use the BlueSCSI Patched PowerView extension (Download link coming soon)
+> [!NOTE]
+> If you want wider support you must use the BlueSCSI Patched PowerView extension (Download link coming soon)
 
 Reboot
 
