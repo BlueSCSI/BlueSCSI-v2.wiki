@@ -24,6 +24,7 @@
   * [USB Thumb Drive Mode](USB-Thumb-Drive-Mode)
   * [WiFi DaynaPORT](WiFi-DaynaPORT)
   * [WiFi Amiga](WiFi-Amiga)
+  * [PowerView SCSI Video](PowerView)
   * [Buttons](Buttons)
   * [Initiator Mode](Initiator-Mode)
   * [ROM Drive](ROM-Drive)
