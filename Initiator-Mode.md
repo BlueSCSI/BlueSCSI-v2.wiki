@@ -178,6 +178,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Plextor CD-RW Model PX-W4012TS
 * Quantum CTS80S
 * Quantum Fireball
+* Quantum LPS52S
 * Quantum ProDrive
 * Quantum ProDrive CTS160S
 * Quantum XP34300
