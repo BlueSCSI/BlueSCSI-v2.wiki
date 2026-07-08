@@ -6,9 +6,21 @@ NOTE: This feature is in private beta till we get a few more testers.
 
 ## Setup
 
-Create a file on the root of your SD card named `VD3.hda` for a PowerView on SCSI ID 3.
+### Physical
 
 Connect your BlueSCSI via USB to the modern computer you'd like to use as a screen. BlueSCSI does not (yet) have a direct to VGA solution so you will use a modern laptop, desktop, phone, or tablet as your second screen.
+
+eg:
+
+```
+Vintage Mac <SCSI Cable> BlueSCSI <USB> Modern device with screen
+```
+
+### BlueSCSI SD
+
+Create a file on the root of your SD card named `VD3.hda` for a PowerView on SCSI ID 3.
+
+### Vintage Mac
 
 Install the PowerView extension.
 
@@ -20,7 +32,7 @@ Reboot
 
 On your modern device goto <https://bluescsi.com/powerview/> and hit connect. If all went right you'll see your second monitor!
 
-#### Native Client
+### Native Client
 
 If you'd like to run a native (Mac/Win/Linux) app instead of using WebUSB you can use the BlueSCSI PowerView app here (Coming soon).
 
