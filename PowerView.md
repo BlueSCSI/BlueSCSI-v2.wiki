@@ -20,9 +20,9 @@ Reboot
 
 On your modern device goto <https://bluescsi.com/powerview/> and hit connect. If all went right you'll see your second monitor!
 
-#### Thick Client
+#### Native Client
 
-If you'd like to run an app instead of using WebUSB you can use the BlueSCSI PowerView app here (Coming soon).
+If you'd like to run a native (Mac/Win/Linux) app instead of using WebUSB you can use the BlueSCSI PowerView app here (Coming soon).
 
 ## History
 
