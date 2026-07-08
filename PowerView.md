@@ -22,7 +22,7 @@ Create a file on the root of your SD card named `VD3.hda` for a PowerView on SCS
 
 ### Vintage Mac
 
-Install the PowerView extension.
+Install the PowerView extension. For links see below.
 
 NOTE: If you want wider support you must use the BlueSCSI Patched PowerView extension (Download link coming soon)
 
@@ -35,6 +35,28 @@ On your modern device goto <https://bluescsi.com/powerview/> and hit connect. If
 ### Native Client
 
 If you'd like to run a native (Mac/Win/Linux) app instead of using WebUSB you can use the BlueSCSI PowerView app here (Coming soon).
+
+
+## PowerView Control Panel
+
+We've patched the PowerView extension to allow it to be used on any 68k Mac, PowerPC is untested, so please test!
+
+When in doubt use the Patched driver.
+
+Patched: (url coming soon)
+
+Unpatched version 2.1 - <https://macintoshgarden.org/apps/radius-powerview-driver-101> - A more limited set of computers.
+
+
+## Compatibility
+
+As you test please fill in compatibility below
+
+### Patched
+* Quadra 700
+
+### Unpatched
+* SE/30
 
 ## History
 
