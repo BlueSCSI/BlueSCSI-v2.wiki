@@ -31,16 +31,16 @@ EnableFrontPanel=true
 
 The front panel includes Wi-Fi capability for remote management through a web browser.
 
-### Initial WiFi Setup
+### Initial Wi-Fi Setup
 
-On first boot (or after a WiFi reset), the front panel creates its own WiFi access point:
+On first boot (or after a Wi-Fi reset), the front panel creates its own Wi-Fi access point:
 
-> SSID: BlueSCSI-FrontPanel
-> Password: frontpanel123
-> IP Address: 192.168.4.1
-> Hostname (Zeroconf/mDNS): bluescsi.local
+* SSID: BlueSCSI-FrontPanel<br/>
+* Password: frontpanel123<br/>
+* IP Address: <http://192.168.4.1><br/>
+* Hostname (Zeroconf/mDNS): <http://bluescsi.local>
 
-Once you have connected using the above details you can then enter your own WiFi details so the front panel connects to your personal WiFi on every boot. If you need to reset your WiFi status (back to the default AP mode) for any reason you can use the front buttons to navigate the settings menu. Then choose the WiFi Submenu and then choose Reset WiFi.
+Once you have connected using the above details you can then enter your own Wi-Fi details so the front panel connects to your personal Wi-Fi on every boot. If you need to reset your Wi-Fi status (back to the default AP mode) for any reason you can use the front buttons to navigate the settings menu. Then choose the Wi-Fi sub menu and then choose Reset Wi-Fi.
 
 ## Button Layout
 
