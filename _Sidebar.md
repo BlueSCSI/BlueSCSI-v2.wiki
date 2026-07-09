@@ -16,8 +16,8 @@
   * [Compatibility](Compatibility)
   * [Board Jumpers & Config](Board-Jumpers-&-Config)
   * [Logging](Logging)
-  * [Front Panel](Front-Panel)
 * Features
+  * [Front Panel](Front-Panel)
   * [BlueSCSI Toolbox Apps](Toolbox)
   * [Transferring Files](Transferring-Files)
   * [USB Bridge](USB-Bridge)
@@ -25,11 +25,11 @@
   * [WiFi DaynaPORT](WiFi-DaynaPORT)
   * [WiFi Amiga](WiFi-Amiga)
   * [PowerView SCSI Video](PowerView)
-  * [Buttons](Buttons)
   * [Initiator Mode](Initiator-Mode)
   * [ROM Drive](ROM-Drive)
   * [CD Audio Output](Audio)
   * [Ultra Expansion Hats](Ultra-Expansion-Hats)
+  * [Buttons](Buttons)
 * Developers
   * [Developer Notes](Developers-(Advanced))
   * [bluescsi.ini](bluescsi.ini)
