@@ -99,17 +99,19 @@ Make sure your hard drive, the one you want to load an OS and boot from, has at 
 
 Different operating systems also have a limit on how large of a partition they can use _regardless_ of how big or small your hard drive is. For your convenience, here is a table showing the limitations:
 
-Operating System|Main File System Type|OS Addressable Size Limit|Can Also Read/Write|
-----------------|---------------------|-------------------------|-------------------|
-DOS 3.3|FAT12|32MB|N/A
-DOS 3.31|FAT12a|512MB|FAT12
-DOS 4.0 and higher|FAT16|2GB|FAT12, FAT12a
-Windows 95/95A|FAT16|4GB|FAT12, FAT12a
-Windows 95B/95C/98|FAT32|2TB|FAT16, FAT12, FAT12a
-Windows NT 3.5/3.51|NTFS 1.1|4GB boot/main, 2TB storage|FAT16
-Windows NT 4.0|NTFS 1.2|4GB boot/main, 2TB storage|FAT16, NTFS 1.1
-Windows 2000|NTFS 3.0|2TB*|FAT16, FAT32, all previous versions of NTFS
-Windows XP|NTFS 3.1|2TB*|FAT16, FAT32, all previous versions of NTFS
+Operating System|Main File System Type|OS Addressable Size Limit|Can Also Read/Write|Notes|
+----------------|---------------------|-------------------------|-------------------|-----|
+DOS 1.x|FAT12|NA|NA|Floppy disks only, no general hard drive support
+DOS 2.x|FAT12|32MB|N/A|First DOS to support hard drives
+DOS 3.0|FAT16|32MB|FAT12|"Original" FAT16, 16 bit cluster numbers w/ 16 bit partition sector count
+DOS 3.31|FAT16B|2GB|FAT12, FAT16|Introduced with Compaq OEM version of MS-DOS 3.31, 16 bit cluster numbers w/ 32 bit partition sector count
+DOS 4 and higher|FAT16B|2GB|FAT12 and FAT16|FAT16B widely available on other OEM MS-DOS and on PC-DOS
+Windows 95/95A|FAT16B|4GB|FAT12, FAT16
+Windows 95B/95C/98|FAT32|2TB|FAT12, FAT16, FAT16B
+Windows NT 3.5/3.51|NTFS 1.1|4GB boot/main, 2TB storage|FAT12, FAT16, FAT16B
+Windows NT 4.0|NTFS 1.2|4GB boot/main, 2TB storage|FAT12, FAT16, FAT16B, NTFS 1.1
+Windows 2000|NTFS 3.0|2TB*|All FAT versions, all previous versions of NTFS
+Windows XP|NTFS 3.1|2TB*|All FAT versions, all previous versions of NTFS
 
 NOTE: For NTFS version 3 and newer, larger partition sizes are possible with larger cluster sizes.
 ***
