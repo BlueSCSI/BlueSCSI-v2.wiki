@@ -3,7 +3,7 @@ BlueSCSI front panel is an option hardware add-on that includes a Web interface 
 > [!NOTE]
 > This front-panel and web interface is in beta, so feedback is welcome!
 
-The front panel works on all BlueSCSI models - very early BlueSCSI models or models without a QWIIC connector will need one soldered on. Models from 2023.10a+ have this connector. 
+
 
 ## Features
 
@@ -13,6 +13,13 @@ The front panel works on all BlueSCSI models - very early BlueSCSI models or mod
 * Edit the .ini file
 * Eject/Inject CD's
 * and more!
+
+### Supported BlueSCSI's
+
+The front panel works on all BlueSCSI models - very early BlueSCSI models or models without a QWIIC connector will need one soldered on. Models from 2023.10a+ have this connector.
+
+> [!NOTE]
+> Pico 1 based BlueSCSI's can only support _either_ front panel _or_ DaynaPORT networking at the same time due to limited RAM.
 
 ## Updating
 
