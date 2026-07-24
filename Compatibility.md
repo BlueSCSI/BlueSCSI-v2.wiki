@@ -514,10 +514,14 @@ IBM PS/2 Model 80 with a Tribble SCSI adapter card, OS/2 3.x — tested with the
 * BusLogic BT-542B 16-bit ISA card (term/bus power, tested in DOS)
 * SIIG SCSI Pro 16-bit ISA card (term/bus power, tested in DOS)
 
-
 * Iomega Zoom Zip SCSI Accelerator 16-bit ISA card (tested in DOS/Windows 3.11) <sup>1</sup>
 
 <sup>1</sup> Install Zip Tools software in DOS and Windows to install all SCSI drivers, then use a utility such as Trantor SCSIWorks to add HDD and CD ROM capability. Ensure drive images are filled with 0s. Fdisk refused to format, used TFormat utility on SCSIWorks to format disk.
+
+* Adaptec ASC-29160 64-bit PCI card (term/bus power, tested in DOS) <sup>2</sup>
+* Adaptec ASC-39160 64-bit PCI card (term/bus power, tested in DOS) <sup>2</sup>
+
+<sup>2</sup> v4.0a SP3 drivers from https://theretroweb.com/uploads/drivers/fms-on-cd-v40a-sp3a-662a42ea349d9509404853.zip CD-ROM support with SHSUCDX.COM https://github.com/adoxa/shsucd (NOTE: Setting up CD-ROM in DOS with MSCDEX.EXE has compatibility issues).
 
 ### Seagate ST02
 
