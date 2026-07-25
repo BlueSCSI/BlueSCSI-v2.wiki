@@ -1,7 +1,8 @@
 BlueSCSI front panel is an option hardware add-on that includes a Web interface for managing your BlueSCSI along with buttons and a screen for managing the BlueSCSI. 
 
 > [!NOTE]
-> This front-panel and web interface is in beta, so feedback is welcome!
+> This front-panel and web interface is in beta. Please flash the [Panel build](https://github.com/BlueSCSI/BlueSCSI-v2/releases/tag/panel) of the firmware.
+> Feedback is welcome!
 
 
 
