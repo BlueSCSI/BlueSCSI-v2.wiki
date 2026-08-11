@@ -11,7 +11,11 @@ You’ll need the following to get started:
 
 ## Non-Macintosh Systems
 
-There are drivers for [DOS](https://github.com/mbbrutman/daynaport-dos-packet-driver-asm), [Amiga](WiFi-Amiga), and [Linux 2.0](https://github.com/jflitton/daynaport-scsilink-linux-driver).
+There are drivers for:
+* [Amiga](WiFi-Amiga)
+* [DOS](https://github.com/mbbrutman/daynaport-dos-packet-driver-asm)
+* [IRIX](https://github.com/techomancer/irixdayna)
+* [Linux 2.0](https://github.com/jflitton/daynaport-scsilink-linux-driver)
 
 ## Hardware and Wi-Fi Configuration
 
