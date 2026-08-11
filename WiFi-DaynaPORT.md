@@ -3,15 +3,17 @@
 BlueSCSI allows you to emulate at DaynaPORT SCSI/Link network device using the Ultra Expander Module's RM2 or Pico-W's Wi-Fi interface.
 
 You’ll need the following to get started:
-  - A BlueSCSI v2 with a Pico W board already installed OR a BlueSCSI Ultra 50-pin plus Expander Module with RM2
-  - The [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
-  - A Macintosh with System 6 or 7 installed or Atari ST
-  - At least **2.5 MB of RAM** — the DaynaPORT installer and drivers will not run on a 1 MB Mac (e.g. a stock Mac SE). Upgrade to at least 4 MB before attempting WiFi setup.
-  - It has been [reported and confirmed](https://tinkerdifferent.com/threads/mac-os-8-1-on-se-30-and-rascsi-daynaport.1900/) that even System 8.1 will work but you have to choose "Custom" installation with the Daynaport Installer and select only the driver
+
+* A BlueSCSI v2 with a Pico W board already installed OR a BlueSCSI Ultra 50-pin plus Expander Module with RM2
+* The [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases) to enable Wi-Fi functionality
+* A Macintosh with System 6 or 7 installed or Atari ST
+* At least **2.5 MB of RAM** — the DaynaPORT installer and drivers will not run on a 1 MB Mac (e.g. a stock Mac SE). Upgrade to at least 4 MB before attempting WiFi setup.
+* It has been [reported and confirmed](https://tinkerdifferent.com/threads/mac-os-8-1-on-se-30-and-rascsi-daynaport.1900/) that even System 8.1 will work but you have to choose "Custom" installation with the Daynaport Installer and select only the driver
 
 ## Non-Macintosh Systems
 
 There are drivers for:
+
 * [Amiga](WiFi-Amiga)
 * [DOS](https://github.com/mbbrutman/daynaport-dos-packet-driver-asm)
 * [IRIX](https://github.com/techomancer/irixdayna)
@@ -62,6 +64,7 @@ MacTCP will work on System 6 or System 7. Open Transport will work on System 7 o
 > Do not move on till you have all this information for _your_ network!
 
 **You will need:**
+
 * An **unused IP address** on _your_ WiFi Network
 * The **Subnet Mask** of _your_ WiFi Network
 * The **Router IP address** of _your_ WiFi Network
