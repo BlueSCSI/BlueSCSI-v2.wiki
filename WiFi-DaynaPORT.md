@@ -22,13 +22,11 @@ There are drivers for:
 ## Hardware and Wi-Fi Configuration
 
 1. Download the [latest firmware](https://github.com/BlueSCSI/BlueSCSI-v2/releases/) and follow [these instructions](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Updating-Firmware) to update the firmware of your BlueSCSI.
-
 2. Create a new text file in the root of your SD card and name it `bluescsi.ini`
-  - Ensure the file extension is .ini and not .txt or anything else.
-
+   * Ensure the file extension is .ini and not .txt or anything else.
 3. Open this text file and enter the text shown below.
-  - Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
-  - Wrap your password in double quotes `"` if your password contains `;` or `#` characters.
+   * Replace `MyWiFi` with your wireless network name and `pass123` with your password. Save your file.
+   * Wrap your password in double quotes `"` if your password contains `;` or `#` characters.
 
 _Your text file should look like the example below:_
 
@@ -75,14 +73,14 @@ Find this info by using another computer or phone connected to your WiFi network
 ### Installing 
 
 1. Load [this .hda image](https://mega.nz/file/J8wykBxT#-QBYCwpgP8G8MNYxKW91RW3OhIbsGpavtZM04VxNNj8) to your BlueSCSI, it has the following software installers:
-  - MacTCP 2.1
-  - DaynaPORT Drivers
-  - MacTCP Ping
-  - Various other Internet utilities and Disk management tools. 
+   - MacTCP 2.1
+   - DaynaPORT Drivers
+   - MacTCP Ping
+   - Various other Internet utilities and Disk management tools. 
 
 2. Install MacTCP: 
-  - **System 6**: Install MacTCP 2.1 by dragging it to the System Folder. Restart your Mac.
-  - **System 7+**: drag it into the Control Panels folder. Restart your Mac.
+   - **System 6**: Install MacTCP 2.1 by dragging it to the System Folder. Restart your Mac.
+   - **System 7+**: drag it into the Control Panels folder. Restart your Mac.
 
 > [!NOTE]
 > If you try to install MacTCP in System 7 when you already have Open Transport installed, it will make the MacTCP control panel invisible. Uninstalling Open Transport will make the MacTCP control panel visible.
