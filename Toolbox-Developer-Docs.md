@@ -277,7 +277,17 @@ D8:07:00:00:00:00:00:00:00:00
 
 ### SCSI_NETWORK_WIFI_CMD `0x1C`
 
-All Toolbox Wi-Fi commands use sub-commands under `0x1C`. Subcommands are under `CDB[2]`
+All Toolbox Wi-Fi commands use sub-commands under `0x1C`. Subcommands are under `CDB[1]`.  You should set `CDB[3]` and `CDB[4]` to the length of the data to be returned as a 16 bit number:
+
+```
+    length = sizeof(struct wifi_network_entry);
+
+    cdb[0] = SCSI_NETWORK_WIFI_CMD;
+    cdb[1] = SCSI_NETWORK_WIFI_CMD_INFO;
+    cdb[3] = (unsigned char)((length >> 8) & 0xff);
+    cdb[4] = (unsigned char)(length & 0xff);
+```
+
 
 #### SCSI_NETWORK_WIFI_CMD_SCAN `0x01`
 
