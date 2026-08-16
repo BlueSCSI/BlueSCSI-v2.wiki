@@ -117,6 +117,7 @@ PhaseChangeDelay = 15
 or
 ```
 [SCSI]
+Quirks=0
 EnableSCSI2=0
 SpeedGrade="TurboMax"
 MaxSyncSpeed=20
