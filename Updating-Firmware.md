@@ -35,8 +35,10 @@ Requires release **`v2025.07.07`** and later.
 * The Pico will appear as a USB drive labeled "RPI-RP2". You can now release the button.
 * Copy the `.uf2` file to Pico's mounted USB drive. After the file has been copied the Pico will automatically eject and restart. If you inserted an SD card before starting the firmware update, you can verify your BlueSCSI has the new version by looking at the `log.txt` file on the SD card.
 
+#### Windows Users
+
 > [!NOTE]
-> **Windows users:** Windows may display an error message (often around 40% progress) such as "An unexpected error is keeping you from copying the file" when copying the `.uf2` file. **This is normal and expected.** The Pico ejects itself as soon as the firmware is received, which Windows interprets as a copy failure. The flash has completed successfully — check the `log.txt` file on your SD card to confirm the new version.
+> Windows may display an error message (often around 40% progress) such as "An unexpected error is keeping you from copying the file" when copying the `.uf2` file. **This is normal and expected.** The Pico ejects itself as soon as the firmware is received, which Windows interprets as a copy failure. The flash has completed successfully — check the `log.txt` file on your SD card to confirm the new version.
 
 * If you're still having an issue you can use the [flash_nuke.uf2](https://datasheets.raspberrypi.com/soft/flash_nuke.uf2) file to completely wipe the Pico and start over. This is usually unnecessary but easy to try if you are experiencing an odd issue.
 
