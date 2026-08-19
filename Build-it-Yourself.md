@@ -13,7 +13,7 @@ Gerbers for all models can be found in the [`hardware/`](https://github.com/Blue
 
 While it is possible to hand assemble them, we recommend having a vendor like JLCPCB assemble them for you.
 
-The BOM (Bill of Materials) and PNP (Pick and Place) files for each board are in the `hardware` folder as well.
+The BOM (Bill of Materials) and PNP (Pick and Place) files for each board are in the `[hardware](https://github.com/BlueSCSI/BlueSCSI-v2/tree/main/hardware)` folder as well.
 
 > [!NOTE]
 > If you are using a service like JLCPCB to assemble and find something out of stock please head over to the [Build It Yourself Discussions](https://github.com/BlueSCSI/BlueSCSI-v2/discussions/categories/build-it-yourself) for possible substitutions.
