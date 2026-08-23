@@ -245,7 +245,7 @@ D4:00:00:00:00:00:7F:00:00:00
 
 Once the file is completely sent this command will close the file.
 
-Example CDB (disable debug):
+Example CDB (send file end):
 ```
 D5:00:00:00:00:00:00:00:00:00
 ```
