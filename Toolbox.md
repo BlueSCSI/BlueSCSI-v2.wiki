@@ -12,6 +12,7 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 * [Linux & IRIX](#linux--irix)
 * [FM Towns](#fm-towns)
 * [Web](#front-panel)
+* [BeOS](#beos)
 
 ## Emulators
 ### Macintosh
@@ -121,3 +122,7 @@ Please follow along here
 # Front Panel
 
 [[Front Panel]]
+
+# BeOS
+
+BlueSCSI tool for BeOS R5 <https://github.com/jeremysrand/BeBlue/releases/tag/v1.0>
