@@ -13,7 +13,7 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 * [FM Towns](#fm-towns)
 * [Web](#front-panel)
 * [BeOS](#beos)
-* [[Apple IIgs GS/OS]](#gsos)
+* [Apple IIgs GS/OS](#gsos)
 
 ## Emulators
 ### Macintosh
