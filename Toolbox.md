@@ -27,7 +27,6 @@ BlueSCSI Toolbox is a set of utilities that interact with a BlueSCSI. It require
 ## In Progress
 
 * [NeXT](#next)
-* BeOS
 
 # Classic Macintosh
 ## Download
