@@ -2,7 +2,7 @@
 
 The `bluescsi.ini` file is for setting advanced configuration.
 
-> [!IMPORTANT]
+> [!WARNING]
 > Most users will **NOT** need to create this file, **_and should not unless you have a reason to_**.
 
 # .ini file generator
@@ -139,7 +139,7 @@ Some older systems like the Philips P2000C release the SEL (selection) signal be
 
 Enable BlueSCSI Toolbox features for file sharing and utilities.
 
-Activates the BlueSCSI Toolbox, which provides advanced features like file sharing between the host computer and SD card, configuration tools, and diagnostic utilities. The Toolbox appears as a special device that compatible software can access. Required for shared folder functionality on Macintosh systems.
+Activates the BlueSCSI Toolbox, which provides advanced features like file sharing between the host computer and SD card, configuration tools, and diagnostic utilities. More details here: [[Toolbox]]
 
 **Default:** `enabled`
 
