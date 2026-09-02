@@ -18,21 +18,21 @@ The Audio SPDIF files are only needed if you have a DAC connected for CD audio p
 
 Requires release **`v2025.07.07`** and later.
 
-* Download the latest `.bin` (Pico1 or Pico2) from the [releases page](https://github.com/BlueSCSI/BlueSCSI-v2/releases) and place the relevant (Pico or Pico2) `.bin` on the root of a FAT or ExFAT formatted SD Card. 
-* Insert the SD card into your BlueSCSI. The next time your BlueSCSI boots up it will flash the latest release and remove the bin file. Do not power off the device while it is updating!
+* Download the latest `.zip` from the [downloads page](https://bluescsi.com/downloads#sd) and place it on the root of the SD Card. 
+* Insert the SD card into your BlueSCSI. The next time your BlueSCSI boots up it will flash the latest release. Do not power off the device while it is updating!
 
 > [!NOTE] 
 > If you are having issues updating via the SD Card please use the USB method instead.
 
 ### USB Method
 
-* Download the latest universal `.uf2` from the [releases page](https://github.com/BlueSCSI/BlueSCSI-v2/releases).
+* Download the latest `.uf2` from the [downloads page](https://bluescsi.com/downloads#usb).
 * To have a log file for the firmware update, insert a properly formatted SD card into the BlueSCSI.
-* Hold the button on the Pico 1/1w or Pico 2/2w module while connecting the USB cable to your computer.
+* Hold the button on the Pico module, or BOOT on the Ultra/Ultra Wide/SCA while connecting the USB cable to your computer.
 
 <img alt="Location of the boot button on the Pico" src="https://user-images.githubusercontent.com/79212210/215590851-fab5f598-503d-46d5-96e9-367ead1a2051.jpg" width=50%>
 
-* The Pico will appear as a USB drive labeled "RPI-RP2". You can now release the button.
+* The BlueSCSI will appear as a USB drive labeled "RPI-RP2". You can now release the button.
 * Copy the `.uf2` file to Pico's mounted USB drive. After the file has been copied the Pico will automatically eject and restart. If you inserted an SD card before starting the firmware update, you can verify your BlueSCSI has the new version by looking at the `log.txt` file on the SD card.
 
 #### Windows Users
