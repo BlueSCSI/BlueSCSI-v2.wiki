@@ -1,3 +1,6 @@
+> [!NOTE]
+> This is for basic buttons, not the more feature [[Front Panel]]
+
 Buttons work like the eject/inject of a CD-ROM drive and will work across any removable device type such as floppy, Zip, MO, tape, etc. 
 
 Note: Some hosts after eject is pressed will try to re-insert the disk. To disable this and only rely solely on button presses set `ReinsertCDOnInquiry=false` and `ReinsertAfterEject=false` in the `bluescsi.ini` file.
