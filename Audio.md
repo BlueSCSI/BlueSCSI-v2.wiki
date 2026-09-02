@@ -44,7 +44,7 @@ Make the following three connections between the BlueSCSI and the S/PDIF adapter
 
 | S/PDIF adapter board | BlueSCSI |
 |---|---|
-| S/PDIF In | Pico GPIO 16 (S/PDIF output pin) |
+| S/PDIF In | Pico GPIO 17 (SCL) (S/PDIF output pin) |
 | GND (one or both) | Any ground pin |
 | +5V | VBUS on the Pico |
 
