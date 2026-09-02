@@ -1,5 +1,5 @@
 > [!NOTE]
-> This is for basic buttons, not the more feature [[Front Panel]]
+> This is for basic buttons, not the more featured [[Front Panel]]
 
 Buttons work like the eject/inject of a CD-ROM drive and will work across any removable device type such as floppy, Zip, MO, tape, etc. 
 
