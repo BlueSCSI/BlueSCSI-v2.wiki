@@ -42,5 +42,6 @@ Requires release **`v2025.07.07`** and later.
 
 * If you're still having an issue you can use the [flash_nuke.uf2](https://datasheets.raspberrypi.com/soft/flash_nuke.uf2) file to completely wipe the Pico and start over. This is usually unnecessary but easy to try if you are experiencing an odd issue.
 
-> **Note**: There are many power-only USB cables that will **not** work as they do not transmit data. If you have an issue please try a different cable.
+> [!NOTE]
+> There are many power-only USB cables that will **not** work as they do not transmit data. If you have an issue please try a different cable.
 
