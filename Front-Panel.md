@@ -24,7 +24,7 @@ The front panel works on all BlueSCSI models - very early BlueSCSI models or mod
 
 ## Updating
 
-Currently you will need to flash either the `*-v2.bin` or `*-ultra.bin` file depending on which BlueSCSI you want to use it with. The front panel has both I2C and SPI ports for both v2 and Ultra models.
+In the Web-UI upload the latest compatible `bluescsi-frontpanel.bin` file from <https://github.com/polpo/open-retro-storage-frontpanel/releases/latest> 
 
 ## Enabling use with BlueSCSI v2
 
