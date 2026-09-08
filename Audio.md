@@ -7,11 +7,13 @@ There are two paths depending on your board:
 * **BlueSCSI v2 (Pico based)** uses an external **S/PDIF adapter board** wired to the Pico.
 * **BlueSCSI Ultra** uses the **Ultra Audio Board**, which only works with Ultra.
 
-## BlueSCSI Ultra
+## BlueSCSI Ultra/Ultra Wide
 
-BlueSCSI Ultra uses the dedicated **Ultra Audio Board** for I2S audio output. This board only works with Ultra and is not compatible with the Pico based BlueSCSI v2.
+BlueSCSI Ultra & Ultra Wide uses the dedicated **Ultra Audio Board** for I2S audio output. This board only works with Ultra and is not compatible with the Pico based BlueSCSI v2. Audio support is included in the Ultra build.
 
-Flash the standard Ultra firmware (`BlueSCSI_Ultra*.uf2`); audio support is included in the Ultra build.
+The audio connectors point the same diretion as the SCSI connector: 
+
+<img width="1384" height="669" alt="image" src="https://github.com/user-attachments/assets/df8f490b-f496-4540-8186-8f866a82dc87" />
 
 ## BlueSCSI v2 (S/PDIF)
 
