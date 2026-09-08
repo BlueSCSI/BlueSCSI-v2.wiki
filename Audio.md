@@ -11,7 +11,7 @@ There are two paths depending on your board:
 
 BlueSCSI Ultra & Ultra Wide uses the dedicated **Ultra Audio Board** for I2S audio output. This board only works with Ultra and is not compatible with the Pico based BlueSCSI v2. Audio support is included in the Ultra build.
 
-The audio connectors point the same diretion as the SCSI connector: 
+The audio connectors point the same direction as the SCSI connector: 
 
 <img width="1384" height="669" alt="image" src="https://github.com/user-attachments/assets/df8f490b-f496-4540-8186-8f866a82dc87" />
 
