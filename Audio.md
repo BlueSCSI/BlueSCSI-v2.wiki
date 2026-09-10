@@ -36,15 +36,25 @@ The audio connectors point the same direction as the SCSI connector:
 <img width="700" alt="image" src="https://github.com/user-attachments/assets/d14d8fe5-c48f-43d0-a7ae-53b67a8e57e5" />
 
 #### Input A
+
 Use these connectors with the BlueSCSI Desktop 50 Pin hardware, version 2023.09a or later (including 2023.10a).  Get a QWIIC cable and hook up to the port labeled QWIIC on your BlueSCSI.
 
 #### Input B
+
 Use these header pins with most other BlueSCSI hardware versions (including Desktop, PowerBook, DB25, and C50 - but not the Ultra series).  You'll need to hook up the header pins to the correct points on your BlueSCSI as noted below.
 
 #### Audio Out
-* 3.5mm jack
-* Standard CDROM/Sound card
 
+* 3.5mm jack
+* Standard CDROM
+* Sound card
+
+#### Power
+
+Power is provided over the Inputs.
+
+> [!WARNING]
+> The Audio Out may look like a power connector, but it is not.
 
 ### 1. Flash the Audio SPDIF firmware
 
