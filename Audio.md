@@ -26,7 +26,7 @@ The audio connectors point the same direction as the SCSI connector:
 ### What you need
 
 * A BlueSCSI v2 with a Pico 1/1W or Pico 2/2W module.
-* The **S/PDIF Qwiic adapter board** avalible from most distributors.
+* The **S/PDIF Qwiic adapter board** available from most distributors.
   - Or wire up your own S/PDIF DAC.
 * The **Audio SPDIF firmware** build for your Pico (see below).
 * A S/PDIF capable amplifier or DAC.
