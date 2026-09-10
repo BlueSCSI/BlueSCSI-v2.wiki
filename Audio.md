@@ -13,7 +13,7 @@ BlueSCSI Ultra & Ultra Wide uses the dedicated **Ultra Audio Board** for I2S aud
 
 The audio connectors point the same direction as the SCSI connector: 
 
-<img width="1384" height="669" alt="image" src="https://github.com/user-attachments/assets/df8f490b-f496-4540-8186-8f866a82dc87" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/df8f490b-f496-4540-8186-8f866a82dc87" />
 
 ## BlueSCSI v2 (S/PDIF)
 
@@ -33,7 +33,7 @@ The audio connectors point the same direction as the SCSI connector:
 
 ### 0. The board
 
-<img width="2040" height="1483" alt="image" src="https://github.com/user-attachments/assets/d14d8fe5-c48f-43d0-a7ae-53b67a8e57e5" />
+<img width="700" alt="image" src="https://github.com/user-attachments/assets/d14d8fe5-c48f-43d0-a7ae-53b67a8e57e5" />
 
 #### Input A
 
