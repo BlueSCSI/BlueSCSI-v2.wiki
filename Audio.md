@@ -40,8 +40,8 @@ The audio connectors point the same direction as the SCSI connector:
 #### Input B
 
 #### Audio Out
-3.5mm jack
-Standard CDROM/Sound card
+* 3.5mm jack
+* Standard CDROM/Sound card
 
 
 ### 1. Flash the Audio SPDIF firmware
