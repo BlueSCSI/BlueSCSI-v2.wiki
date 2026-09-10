@@ -61,6 +61,9 @@ See [Updating Firmware](Updating-Firmware) for how to flash.
 
 ### 2. Wire the S/PDIF adapter board
 
+For BlueSCSI Desktop 50 Pin versions 2023.09a or later, just use a QWIIC cable.
+
+*The below is only necessary when using Input B as your audio source.*
 Make the following three connections between the BlueSCSI and the S/PDIF adapter board:
 
 | S/PDIF adapter board | BlueSCSI |
