@@ -17,7 +17,11 @@ The audio connectors point the same direction as the SCSI connector:
 
 ## BlueSCSI v2 (S/PDIF)
 
-NOTE: This will work on any BlueSCSI rev even if it doesn't have a Qwiic connector, see wiring below.
+> [!NOTE]
+> This will work on any BlueSCSI rev even if it doesn't have a Qwiic connector, see wiring below.
+
+> [!NOTE] 
+> With v2 you can use either Audio OR Front Panel at the same time, not both. Upgrade to Ultra if you need both.
 
 ### What you need
 
@@ -26,6 +30,19 @@ NOTE: This will work on any BlueSCSI rev even if it doesn't have a Qwiic connect
   - Or wire up your own S/PDIF DAC.
 * The **Audio SPDIF firmware** build for your Pico (see below).
 * A S/PDIF capable amplifier or DAC.
+
+### 0. The board
+
+<img width="2040" height="1483" alt="image" src="https://github.com/user-attachments/assets/d14d8fe5-c48f-43d0-a7ae-53b67a8e57e5" />
+
+#### Input A
+
+#### Input B
+
+#### Audio Out
+3.5mm jack
+Standard CDROM/Sound card
+
 
 ### 1. Flash the Audio SPDIF firmware
 
