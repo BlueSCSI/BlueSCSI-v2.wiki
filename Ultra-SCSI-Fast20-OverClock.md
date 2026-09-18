@@ -21,7 +21,9 @@ MaxSyncSpeed=20 ; MegaTransfers not MB/sec
 ## Working
 
 ### Ultra Wide/SCA
-* Please report!
+* Adaptec 2940W PCI (Win XP SP3)
+  - 20MB/sec Read, 8MB/sec Write
+
 ### v2/Ultra
 * Adaptec 2940W PCI (Mac, Pico1)
   - 16MB/sec Read, 10MB/sec Write
