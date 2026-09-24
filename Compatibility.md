@@ -484,6 +484,7 @@ IBM PS/2 Model 56SX type 8556 and Model 56SCL2 type 9556. Internal SCSI on the m
 ```ini
 [SCSI]
 System="Generic"
+;PhaseChangeDelay=275 ; optional, if you get an IML error
 ```
 <br>
 
