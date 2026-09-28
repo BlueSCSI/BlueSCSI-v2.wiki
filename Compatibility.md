@@ -403,8 +403,10 @@ Akai samplers and MPC units often (always?) use SCSI ID 6 to identify themselves
 * E5000
 * Emax
 * Emulator E4K
+* ESI-32
 * ESI-2000
 * ESI-4000
+The ESI samplers must have firmware 3.02 installed (it's on a pair of EPROMs). Previous versions of the firmware cause incompatibilities and no amount of fiddling in the bluescsi.ini will do. 3.02 works flawlessly.
 
 #### Ensoniq
 * ASR-10
