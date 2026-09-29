@@ -197,4 +197,5 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Seagate ST-39173W (with adapter; original drive was corrupted, but vintage OS recognized some data on the image)
 * Seagate ST-5108N
 * SyQuest EZ135S 135MB removable platter harddrive
+* SyQuest RMD-270 270MB removable media drive
 * Toshiba MK2326FB 340MB 2.5" SCSI (40 pin, 2mm) harddrive
