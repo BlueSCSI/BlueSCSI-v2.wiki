@@ -169,6 +169,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * IBM DPSS-309170 (SCSI-3)
 * IBM Type DCHS
 * Insite I325VM Floptical (tested with 1.44MB floppy)
+* Iomega Jaz 1GB Removable Media Drive Model# V1000S 
 * Iomega Jaz 2GB Model number V2000S (tested with 1GB Jaz disk)
 * Iomega Zip 100 (Power the drive on after the BlueSCSI is powered)
 * Iomega Zip 250 Model Number Z250S (We found we had to remove BlueSCSI termination and terminate the Zip drive for it to work)
