@@ -55,7 +55,7 @@ Initiator Mode has been tested to copy data between BlueSCSI devices, and a few 
   * BlueSCSI will now scan the bus for Targets
   * During Target scan, LED D6 will blink regularly
   * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
-  * You can connect a USB-C cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
+  * You can connect a USB-C cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial) to see realtime output.
 9. When a Target device is discovered by BlueSCSI, the drive image process starts
   * LED D6 will blink more rapidly during data copy
   * Data transfer speed will vary substantially per Target device
@@ -91,7 +91,7 @@ EnableUSBMassStorage=0
   * BlueSCSI will now scan the bus for Targets
   * During Target scan, the ACT LED will blink regularly
   * It can take some time to scan for Targets, especially older hard drives which take awhile to respond
-  * You can connect a USB cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial-debug) to see realtime output.
+  * You can connect a USB cable and open a [Terminal](https://github.com/BlueSCSI/BlueSCSI-v2/wiki/Developers-(Advanced)#usb-serial) to see realtime output.
 10. When a Target device is discovered by BlueSCSI, the drive image process starts
   * The ACT LED will blink more rapidly during data copy
   * Testing has achieved up to 3 megabytes per second of transfer speed during data copy, but this will vary substantially per Target device

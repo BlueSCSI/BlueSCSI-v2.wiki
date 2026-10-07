@@ -10,7 +10,7 @@
 
 The simplest way to use RAW mode is to place no image files and one partition on the SD card. Upon startup the entire SD card will be presented as a Fixed Disk at SCSI ID `1` with a `512` block size.
 
-In this mode here will be no log file - logs will only be available via [[USB Serial|Developers-(Advanced)#usb-serial-debug]] logging. 
+In this mode here will be no log file - logs will only be available via [USB Serial](Developers-(Advanced)#usb-serial) logging. 
 
 ## Manual Partitions
 

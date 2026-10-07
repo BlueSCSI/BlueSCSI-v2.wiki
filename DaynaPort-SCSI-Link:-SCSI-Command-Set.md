@@ -44,7 +44,7 @@ Host then sends: `00 09 00 07 FF FF FF 00` (The last 00 might not actually be th
 
 Note: The AppleTalk broadcast address is 09:00:07:ff:ff:ff.
 
-This is configuring the Multicast Address Registers of the [DP83902A Ethernet receiver](./docs/DP83902A.pdf) inside the DaynaPort SCSI Link
+This is configuring the Multicast Address Registers of the DP83902A Ethernet receiver inside the DaynaPort SCSI Link
 
     10.9 MULTICAST ADDRESS REGISTERS (MAR0 –MAR7)
     
