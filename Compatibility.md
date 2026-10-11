@@ -108,6 +108,7 @@ System="Generic"
 * O2 - IRIX 6.5.30
 * Fuel - IRIX 6.5.30
 * Indigo 2 - IRIX 6.5.30
+* Indigo - IRIX 5.3
 ```
 [SCSI]
 EnableSCSI2=1
