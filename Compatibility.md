@@ -484,7 +484,8 @@ BlockSize=512
 
 ### Working
 
-IBM PS/2 Model 56SX type 8556 and Model 56SCL2 type 9556. Internal SCSI on the motherboard, supplies term/bus power. Set the system type in `bluescsi.ini`:
+* IBM PS/2 Model 57SX, Model 77 486SLC2, Model 95XP 486 using below settings
+* IBM PS/2 Model 56SX type 8556 and Model 56SCL2 type 9556. Internal SCSI on the motherboard, supplies term/bus power. Set the system type in `bluescsi.ini`:
 
 ```ini
 [SCSI]
