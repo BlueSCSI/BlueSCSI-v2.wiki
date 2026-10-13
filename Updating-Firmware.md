@@ -1,5 +1,7 @@
 You can easily update the BlueSCSI v2 firmware via a USB cable or through the SD card.
 
+Get the latest firmware from the [downloads page](https://bluescsi.com/downloads).
+
 ### Which Firmware File to Use
 
 **For most users, choose the Universal firmware file.** It supports all standard BlueSCSI features.
