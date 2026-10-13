@@ -16,7 +16,7 @@ The Audio SPDIF files are only needed if you have a DAC connected for CD audio p
 | Ultra | `BlueSCSI_Ultra_*.uf2` |
 | Ultra Wide | `BlueSCSI_Ultra_Wide_*.uf2` |
 
-The `.bin` for your board can be extracted from the `.zip` and used on its own.
+Optionally the `.bin` can be extracted from the `.zip` and used on its own.
 
 ### SD Card Method
 
