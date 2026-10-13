@@ -10,11 +10,13 @@ The Audio SPDIF files are only needed if you have a DAC connected for CD audio p
 
 | Your Hardware | Firmware File |
 |---|---|
-| Any board, SD card update | `BlueSCSI_v*.zip` |
+| Any board, SD card update | `BlueSCSI_v*.zip`[^bin] |
 | V2 (Pico 1/1W or Pico 2/2W) | `BlueSCSI_V2_Universal_*.uf2` |
 | V2 + DAC for SPDIF audio | `BlueSCSI_V2_Audio_SPDIF_*.uf2` |
 | Ultra | `BlueSCSI_Ultra_*.uf2` |
 | Ultra Wide | `BlueSCSI_Ultra_Wide_*.uf2` |
+
+[^bin]: The `.bin` for your board can be extracted from the `.zip` and used on its own.
 
 ### SD Card Method
 
