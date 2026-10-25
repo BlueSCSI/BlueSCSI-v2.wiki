@@ -165,6 +165,7 @@ The following drives have been imaged with Initiator Mode successfully.  Reports
 * Fujitsu M2513A6 640MB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
 * Fujitsu MCJ3230SS 2.3GB 3.5-inch Magneto Optical Drive (tested with 128MB and 230MB MO Disks)
 * Fujitsu M2681SAM aka M2681S-512
+* IBM WDS-280 80MB OEM (Apple/PowerBook Duo 210)
 * IBM 4GB OEM (Apple)
 * IBM DPSS-309170 (SCSI-3)
 * IBM Type DCHS
