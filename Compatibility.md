@@ -403,6 +403,7 @@ Akai samplers and MPC units often (always?) use SCSI ID 6 to identify themselves
 
 #### E-mu
 * E5000
+* E6400 (see note below)
 * Emax
 * Emulator E4K
 * ESI-32
@@ -410,6 +411,8 @@ Akai samplers and MPC units often (always?) use SCSI ID 6 to identify themselves
 * ESI-4000
 
 The ESI samplers must have firmware 3.02 installed (it's on a pair of EPROMs). Previous versions of the firmware cause incompatibilities and no amount of fiddling in the bluescsi.ini will do. 3.02 works flawlessly.
+
+⚠️🔥⚠️ E6400, mostly with BlueSCSI Ultra: The Molex connector in the E6400 has its 5V and 12V pins swapped! Do NOT power a BlueSCSI Desktop using the Molex connector coming from the sampler without somehow swapping the 2 wires first!
 
 #### Ensoniq
 * ASR-10
