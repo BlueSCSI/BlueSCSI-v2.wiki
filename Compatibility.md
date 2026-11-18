@@ -636,3 +636,9 @@ System="Generic"
 SectorsPerTrack=8
 HeadsPerCylinder=32
 ```
+
+## Harris Computer Systems
+
+### Working
+
+* NightHawk 4800 - CX/UX 6.2 (BlueSCSI Ultra 50 pin)
