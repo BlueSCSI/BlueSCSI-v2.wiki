@@ -1,52 +1,68 @@
-This page contains a list of software emulators for various vintage systems that are known to work with images used in BlueSCSI.
+This page lists emulators for vintage systems that work with BlueSCSI disk images.
 
 * [Macintosh](#macintosh-emulators)
 * [Amiga](#amiga)
 
 ## Macintosh Emulators
 
-Macintosh emulators are a convenient way to run a vintage Mac OS on your modern system. However, the disk images created by these emulators are often not designed for real Macs and do not emulate SCSI. Therefore, they may not contain the SCSI driver partition that real Macs require and won’t be of any use on a BlueSCSI.
+A real Mac needs a disk image with a partition map and a SCSI driver. Some emulators make images like that. Others only make a bare volume that a real Mac can't use, but they can still open an image that already has a driver.
 
-Thankfully, there is an easy solution that lets you use a BlueSCSI compatible disk image with most of these emulators to quickly load software, transfer files, or install an operating system onto that disk image.
+| Emulator | Opens BlueSCSI images | Makes BlueSCSI images |
+| --- | --- | --- |
+| Infinite Mac | ✅ | ✅ |
+| Snow | ✅ | ✅ |
+| PCE / MAME | ✅ | ✅ |
+| DingusPPC | ✅ | ✅ |
+| QEMU | ✅ | ✅ |
+| Mini vMac | ✅ patched build only | ❌ |
+| Basilisk II / SheepShaver | ✅ | ❌ |
 
-Refer to the list of emulators below for specific compatibility information.
+If your emulator can't make one, start from a blank image on the [BlueSCSI Images](BlueSCSI-Images) page or from [Disk Jockey](https://diskjockey.onegeekarmy.eu/). Already made one? [Convert it](#converting-an-image-with-disk-jockey).
 
-### Infinite Mac
+### Recommended
 
-[Infinite Mac](https://infinitemac.org/) is an emulator that runs in your browser and backed by Mini vMac, Basilisk, and Sheepshaver (depending on your choice of OS). You can import or export files as well as use BlueSCSI disk images.
+#### Infinite Mac
+
+[Infinite Mac](https://infinitemac.org/) runs in your browser. It mostly uses Snow and DingusPPC, depending on the OS you pick. It opens BlueSCSI images, and its Export .hda function saves an image that works on a BlueSCSI.
 
 * Quick 3min overview: <https://www.youtube.com/watch?v=caHsAaqq024>
 * A video tutorial of how to use it by Ron: <https://www.youtube.com/watch?v=2KCb7tuE9Io>
 
-### Snow
+#### Snow
 
-Best for System 6 and System 7.
+Snow emulates Macs up to the 68040. It also emulates SCSI, so images made in it work on a BlueSCSI.
 
 <https://snowemu.com/>
 
-### Mini vMac
+#### PCE / MAME
 
-Good for System 6 an System 7.
+These emulate SCSI. Images move between them and a BlueSCSI in either direction.
 
-You must use a patched version of Mini vMac that will allow mounting of BlueSCSI images. It can be found here <https://github.com/erichelgeson/minivmac/releases/>
+#### DingusPPC
 
-### Basilisk II / Sheep Shaver
+Emulates PowerPC Macs. It may be hard to use if you're new to emulators, and may require the command line.
 
-Best for System 7.5+ through 9.
+<https://github.com/dingusdev/dingusppc>
 
-These emulators don’t emulate SCSI, but they can use a BlueSCSI image that was created outside of the emulator.
+#### QEMU
 
-You **MUST** create the image from [Disk Jockey](https://diskjockey.onegeekarmy.eu/) _(choose "BlueSCSI" or "PiSCSI" under the "use with" section)_ or use one of the **pre-made** blanks on the [BlueSCSI Images](BlueSCSI-Images) page for this to work properly.
+Emulates PowerPC Macs. It may be hard to use if you're new to emulators, and may require the command line.
 
-Those images will include the SCSI driver partition needed for real Macintosh systems, but will also work fine in these emulators.
+<https://www.qemu.org/>
 
-### PCE / MAME
+### Not recommended
 
-These emulators DO emulate SCSI! You can use images created from these emulators with the BlueSCSI and vice versa without issue.
+#### Mini vMac
 
-### Fixing a disk to work with BlueSCSI
+Use [Snow](#snow) instead. Only this patched build opens BlueSCSI images: <https://github.com/erichelgeson/minivmac/releases/>
 
-If you just spent hours making a disk image and your BlueSCSI says it's Not a Valid Macintosh disk - fret not. Drag it on top of [Disk Jockey](https://diskjockey.onegeekarmy.eu/) to convert it to a 'drive' image. 
+#### Basilisk II / SheepShaver
+
+Use [Snow](#snow), [DingusPPC](#dingusppc) or [QEMU](#qemu) instead. If you do use them, start from a blank image from [BlueSCSI Images](BlueSCSI-Images) or one made in [Disk Jockey](https://diskjockey.onegeekarmy.eu/) with "BlueSCSI" or "PiSCSI" chosen under "use with".
+
+### Converting an image with Disk Jockey
+
+If you built an image in Basilisk II, SheepShaver or Mini vMac, or your BlueSCSI says it's Not a Valid Macintosh disk, drag it onto [Disk Jockey](https://diskjockey.onegeekarmy.eu/) and choose "BlueSCSI" under "use with". The converted image works on a BlueSCSI and in every emulator above.
 
 ## Amiga
 
