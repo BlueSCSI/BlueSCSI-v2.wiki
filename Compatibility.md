@@ -24,6 +24,7 @@ See the speed of your Macintosh's bus [here](https://mac84.net/web/vintage-macin
 
 * PLI QuickSCSI-F
 * MicroNet NuPort III (Hard Disk images only, CD images will cause a crash on boot)
+* FWB SCSI JackHammer, including Wide with the BlueSCSI Ultra Wide. Requires JackHammer driver 3.2.6.
 
 ### Working with caveats
 

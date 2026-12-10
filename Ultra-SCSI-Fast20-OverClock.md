@@ -23,6 +23,8 @@ MaxSyncSpeed=20 ; MegaTransfers not MB/sec
 ### Ultra Wide/SCA
 * Adaptec 2940W PCI (Win XP SP3)
   - 20MB/sec Read, 8MB/sec Write
+* FWB SCSI JackHammer NuBus (Mac)
+  - Requires JackHammer driver 3.2.6
 
 ### v2/Ultra
 * Adaptec 2940W PCI (Mac, Pico1)
