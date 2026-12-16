@@ -83,6 +83,9 @@ Design Decisions:
 * Moves Pico to the edge to use built-in micro USB port (Pi Foundation really needs to upgrade this to USB-C)
 
 ## 2023.09a
+
+[Interactive BOM](https://bluescsi.com/boms/2023.09a-50pin)
+
 Features Added:
 
 * Initiator Mode
@@ -101,6 +104,9 @@ Design Decisions:
 * The termination switch chip was discontinued, changed to using LVTH245 plus a discrete mosfet switch.  LVTH handles 8 lines of termination and the mosfet handles the last one (SCSI uses two banks of 9 signals, and most chips these days only do 8 or 16 bits at a time).
 
 ## 2023.03a
+
+[Interactive BOM](https://bluescsi.com/boms/2023.03a-50pin)
+
 Features Added:
 
 * Configurable external LED brightness
@@ -110,6 +116,9 @@ Design Decisions:
 * People were having issues making all LEDs work with the included LED output (too dim).  This change makes LED brightness configurable.
 
 ## 2022.12a
+
+Interactive BOM: [2022.11b](https://bluescsi.com/boms/2022.11b-50pin), [2022.12a](https://bluescsi.com/boms/2022.12a-50pin)
+
 Features:
 
 * External LED jumpers
@@ -147,6 +156,9 @@ Design Decisions:
 * Micro SD slot moved further into the PCB, less of the card sticks out now
 
 ## 2023.06a
+
+[Interactive BOM](https://bluescsi.com/boms/2023.06a-DB25)
+
 Features Added:
 
 * About 30% shorter
@@ -161,6 +173,9 @@ Design Decisions:
 * Many people commented that the prior DB25 was too long.  This version removes some features, but decreases the length substantially.
 
 ## 2022.11a
+
+Interactive BOM: [2022.11b](https://bluescsi.com/boms/2022.11b-DB25), [2022.12a](https://bluescsi.com/boms/2022.12a-DB25)
+
 Features:
 
 * Switchable Termination
@@ -195,6 +210,9 @@ Design Decisions:
 * Termination switch chip was discontinued, same design decision as Desktop in that regard
 
 ## 2022.11a
+
+[Interactive BOM](https://bluescsi.com/boms/2022.11b-PowerBook)
+
 Features:
 
 * Onboard Power and Activity LEDs
@@ -212,6 +230,8 @@ Design Decisions:
 # Centronics 50 Pin
 
 ## 2024.03a
+
+[Interactive BOM](https://bluescsi.com/boms/2024.03a-Centronics)
 
 Features Added:
 
@@ -235,7 +255,7 @@ Design Decisions:
 
 ## 2023.03a
 
-[Interactive BOM](https://bluescsi.com/boms/2023.10a-Centronics.html)
+[Interactive BOM](https://bluescsi.com/boms/2023.03a-Centronics)
 
 Features:
 
