@@ -275,6 +275,9 @@ There is a <a href="https://www.hddriver.net/en/news.html#hddriver_12_patch">pot
 > [!NOTE]
 > If you have an `33c93` series SCSI chip and having issues please see [this note](#a-note-on-the-amwd-33c93-ab-scsi-chips)
 
+> [!NOTE]
+> **PFS3 / DirectSCSI users:** Use **[pfs3aio](https://github.com/tonioni/pfs3aio) v3.1 or newer** (available on Aminet as `disk/misc/pfs3aio.lha`). Older PFS3 / PFS3DS and `pfs3aio` < v3.0 have a DirectSCSI write bug ([fixed in `pfs3aio` commit `a1558b0`](https://github.com/tonioni/pfs3aio/commit/a1558b0c0410e47077fc6b8e3568b62fc7ef604d)) where writes larger than `MaxTransfer` send the total transfer size as `scsi_Length` while clamping the `WRITE(10)` CDB to `MaxTransfer` — causing DMA SCSI controllers (such as Phase5 CyberStorm/Blizzard/Fastlane) to hang in STATUS until BlueSCSI's watchdog resets the bus (*"Unexpected Phasechange"* / *"Disk update failed"*).
+
 ### Working
 
 * Amiga Blizzard 1230 IV with SCSI kit - 
