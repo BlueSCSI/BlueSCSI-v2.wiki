@@ -1,11 +1,11 @@
 
-A driver for the Amiga has been created by @RobSmithDev to use the DaynaPORT emulation in BlueSCSI. You will need to install the Amiga driver from [https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release](https://github.com/RobSmithDev/daynaport-amiga/releases/tag/release).
+A driver for the Amiga has been created by @RobSmithDev to use the DaynaPORT emulation in BlueSCSI. You will need to install the Amiga driver from [https://github.com/RobSmithDev/daynaport-amiga/releases](https://github.com/RobSmithDev/daynaport-amiga/releases).
 
-Note: Use the [v2024.10.26](https://github.com/BlueSCSI/BlueSCSI-v2/releases) or newer.
+Note: Use the [v2026.03.01](https://github.com/BlueSCSI/BlueSCSI-v2/releases) or newer.
 
 ## BlueSCSI Configuration
 
-Create a blank file on the BlueSCSI SD card called `NE4.hda`. If you are already using device number 4, then change this to a number you aren't using.
+Create a blank file on the BlueSCSI SD card called `AM4.hda`. If you are already using device number 4, then change this to a number you aren't using.
 
 ## Driver Installation
 
