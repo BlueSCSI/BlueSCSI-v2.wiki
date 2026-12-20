@@ -2,6 +2,13 @@ This page lists tools and options for transfering files from BlueSCSI image file
 
 ## Macintosh HFS
 
+
+### What the SIT!
+
+An online image building utility that will extract and change image formats. Works with **all** classic mac files.
+
+<https://bluescsi.com/what-the-sit/>
+
 ### Using the BlueSCSI SD Transfer Utility
 
 You can use the BlueSCSI [[Toolbox]] SD Transfer Utility to transfer files to and from your SD card to your vintage Macintosh.
