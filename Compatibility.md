@@ -472,6 +472,12 @@ Used Initiator mode to dump a very loud Quantum Fireball ST and then target mode
   * Connection: DB25 BlueSCSI via CN50-to-male-DB25 cable with female DB25 gender changer
   * Factory DD images boot identically to physical drives
 
+## Motorola VME Systems
+
+### Working
+
+* MVME147 - UNIX System V (mid 1990s)
+
 ## IBM PowerSeries (PowerPC workstations)
 
 ### Working
