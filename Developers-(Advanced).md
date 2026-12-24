@@ -1,6 +1,107 @@
-## Development Environment
+## Building Firmware
 
-See <https://github.com/BlueSCSI/BlueSCSI-v2/blob/main/BUILDING.md>
+### Option 1: Nix Development Shell (Recommended)
+
+The Nix flake provides the exact toolchain, Pico SDK, and dependencies used for official builds.
+
+#### Prerequisites
+
+- [Nix](https://nixos.org/download/) with [flakes enabled](https://nixos.wiki/wiki/Flakes)
+
+> **Tip:** If you get an error about experimental features, add this to `~/.config/nix/nix.conf`:
+> ```
+> experimental-features = nix-command flakes
+> ```
+
+#### Enter the Shell
+
+```bash
+nix develop
+```
+
+This sets `PICO_SDK_PATH`, `PICO_EXTRAS_PATH`, and provides GCC ARM 14, CMake, `picotool`, and `pioasm` automatically.
+
+If you use [direnv](https://direnv.net/), the environment loads automatically when you `cd` into the project (run `direnv allow` once).
+
+#### Build
+
+```bash
+./build.sh              # all default targets
+./build.sh Ultra        # specific target
+./build.sh clean        # remove all build artifacts
+./build.sh clean Ultra  # clean specific target
+```
+
+### Option 2: Manual CMake Setup
+
+#### Prerequisites
+
+- **GCC ARM Embedded 14.x** — [arm-gnu-toolchain-14.x](https://developer.arm.com/downloads/-/arm-gnu-toolchain-downloads) (`arm-none-eabi-gcc` on your `PATH`)
+- **CMake 3.20+**
+- **Python 3**
+- **Git**
+- **Zip**
+
+#### Clone the Pico SDK
+
+BlueSCSI uses a forked Pico SDK with Ultra hardware support. Check `flake.nix` for the exact pinned revision if it has moved ahead:
+
+```bash
+git clone --recurse-submodules https://github.com/bluescsi/pico-sdk-internal.git -b v2.2.0-UltraSupport-rel3
+git clone --recurse-submodules https://github.com/raspberrypi/pico-extras.git -b sdk-2.2.0
+```
+
+Set the environment variables:
+
+```bash
+export PICO_SDK_PATH=/path/to/pico-sdk-internal
+export PICO_EXTRAS_PATH=/path/to/pico-extras
+```
+
+#### Build with build.sh
+
+```bash
+./build.sh              # all default targets
+./build.sh Ultra        # specific target
+```
+
+#### Build a Single Target Manually
+
+Each target needs its own build directory. Configure once, then build:
+
+```bash
+mkdir -p build/Ultra && cd build/Ultra
+cmake ../.. -DPICO_BOARD=bluescsi_ultra -DBLUESCSI_TARGET=Ultra -DCMAKE_BUILD_TYPE=Release
+cmake --build . --parallel
+```
+
+After the initial configure, subsequent builds only need `cmake --build . --parallel` (re-run `cmake ../..` after changing `CMakeLists.txt` or linker script templates).
+
+### Available Targets
+
+| `BLUESCSI_TARGET` | `PICO_BOARD` | Description |
+|---|---|---|
+| `Pico` | `pico` | RP2040, no WiFi |
+| `Pico_DaynaPORT` | `pico_w` | RP2040 + WiFi/DaynaPORT |
+| `Pico_Audio_SPDIF` | `pico_w` | RP2040 + WiFi + SPDIF audio |
+| `Pico_2` | `pico2` | RP2350, no WiFi |
+| `Pico_2_DaynaPORT` | `pico2_w` | RP2350 + WiFi/DaynaPORT |
+| `Pico_2_Audio_SPDIF` | `pico2_w` | RP2350 + WiFi + SPDIF audio |
+| `Ultra` | `bluescsi_ultra` | RP2350B + I2S audio + WiFi |
+| `Ultra_Wide` | `bluescsi_ultra_wide` | RP2350B + I2S audio + Wide SCSI |
+
+Default targets built by `./build.sh`: all except `Pico` and `Pico_2`. `build.sh` maps target names to `PICO_BOARD` automatically.
+
+### Build Artifacts
+
+Built firmware lands in `build/output/`:
+
+| File | Description |
+|---|---|
+| `BlueSCSI_<target>.uf2` | Flashable firmware via USB bootloader |
+| `BlueSCSI_v<version>_<hash>.zip` | Universal firmware zip for SD card update |
+
+Per-target `.elf` files (with debug symbols) and `BlueSCSI_bootloader.elf` are in `build/<target>/`. See [Updating Firmware](Updating-Firmware) for flashing instructions.
 
 ## USB Serial
 
@@ -8,18 +109,24 @@ Connect the Pico via USB to your computer. Use a terminal program like [Tera Ter
 
 You can control the device using a few simple commands, for instance you can reboot it by typing r. Type h to see the full list.
 
-## Setting up PicoProbe
+## Debugging / PicoProbe
+
+```bash
+# GDB (requires CMSIS-DAP debugger)
+utils/run_gdb_rp2040.sh
+```
+
+Use `hbreak` in GDB for hardware breakpoints — RAM breakpoints can be unreliable on RP2040 since the boot routine overwrites them.
 
 ## Analyzing Crash
 
-`arm-none-eabi-addr2line` is needed and not installed by default on PlatformIO.
- 
+`arm-none-eabi-addr2line` is included in `nix develop` (from `gcc-arm-embedded-14`). Without Nix on macOS:
+
 ```bash
-# Mac
-$ brew install gcc-arm-embedded
+brew install gcc-arm-embedded
 ```
 
-```
+```bash
 # Usage:
 #    utils/analyze_crashlog.sh                # paste log to console, press ctrl-D to end
 #    utils/analyze_crashlog.sh log.txt        # read log from file
