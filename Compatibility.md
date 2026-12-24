@@ -431,7 +431,7 @@ The ESI samplers must have firmware 3.02 installed (it's on a pair of EPROMs). P
 * K2500
 
 > [!NOTE]
-> The SCSI cable may need to be plugged in backwards(!) See this [Discussion](https://github.com/erichelgeson/BlueSCSI/discussions/155#discussioncomment-10806902) for details.
+> The internal 50-pin SCSI cable may need to be plugged in backwards(!) See this [Discussion](https://github.com/erichelgeson/BlueSCSI-v1/discussions/155#discussioncomment-10799847) for details.
 
 #### Peavey
 * SP
